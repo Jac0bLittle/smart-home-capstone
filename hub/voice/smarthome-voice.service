@@ -1,0 +1,20 @@
+[Unit]
+Description=Smart Home Computer voice interface
+After=network-online.target mosquitto.service sound.target
+Wants=network-online.target
+Requires=mosquitto.service
+
+[Service]
+Type=simple
+User=smarthome
+SupplementaryGroups=audio
+WorkingDirectory=/opt/smarthome/voice
+EnvironmentFile=/etc/smarthome/voice.env
+ExecStart=/opt/smarthome/voice/.venv/bin/python -u voice.py --config config.json --wake porcupine --live --speak
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
