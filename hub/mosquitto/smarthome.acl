@@ -27,3 +27,19 @@ topic read home/hub/jarvis/status
 # Test bench (RPi 4B / laptop). Disable this login for the final demo.
 user tester
 topic readwrite home/#
+
+# Voice interface (hub/voice). Exact topics only: lights on/off, arm the alarm,
+# climate setpoint, and reading temperature. No heater, silence or solar topics.
+# Note: ACLs do not filter payloads, so cmd/mode technically allows "disarmed";
+# the voice grammar never sends it (see hub/voice/README.md).
+user voice
+topic read home/lighting/node1/state/power
+topic read home/alarm/node1/state/mode
+topic read home/climate/node1/state/setpoint_c
+topic read home/climate/node1/tele/temp_c
+topic write home/lighting/node1/cmd/power
+topic write home/lighting/node1/cmd/publish_all
+topic write home/alarm/node1/cmd/mode
+topic write home/alarm/node1/cmd/publish_all
+topic write home/climate/node1/cmd/setpoint_c
+topic write home/climate/node1/cmd/publish_all

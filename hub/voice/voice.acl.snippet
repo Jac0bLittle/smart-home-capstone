@@ -1,0 +1,13 @@
+# Append once to /etc/mosquitto/smarthome.acl, the file selected by hub/install.sh.
+# Retain all existing users and permissions.
+user voice
+topic read home/lighting/node1/state/power
+topic read home/alarm/node1/state/mode
+topic read home/climate/node1/state/setpoint_c
+topic read home/climate/node1/tele/temp_c
+topic write home/lighting/node1/cmd/power
+topic write home/lighting/node1/cmd/publish_all
+topic write home/alarm/node1/cmd/mode
+topic write home/alarm/node1/cmd/publish_all
+topic write home/climate/node1/cmd/setpoint_c
+topic write home/climate/node1/cmd/publish_all

@@ -1,0 +1,59 @@
+{
+  "vosk_model": "models/vosk-model-small-en-us-0.15",
+  "input_device": null,
+  "mqtt": {
+    "host": "127.0.0.1",
+    "port": 1883,
+    "tls": false,
+    "ca_file": null
+  },
+  "confirmation_timeout_s": 4,
+  "bindings": {
+    "lights_on": {
+      "state_topic": "home/lighting/node1/state/power",
+      "state_encoding": "json",
+      "state_path": "",
+      "command_topic": "home/lighting/node1/cmd/power",
+      "command_encoding": "text",
+      "payload": "1",
+      "expected": 1,
+      "refresh_topic": "home/lighting/node1/cmd/publish_all"
+    },
+    "lights_off": {
+      "state_topic": "home/lighting/node1/state/power",
+      "state_encoding": "json",
+      "state_path": "",
+      "command_topic": "home/lighting/node1/cmd/power",
+      "command_encoding": "text",
+      "payload": "0",
+      "expected": 0,
+      "refresh_topic": "home/lighting/node1/cmd/publish_all"
+    },
+    "alarm_arm": {
+      "state_topic": "home/alarm/node1/state/mode",
+      "state_encoding": "text",
+      "state_path": "",
+      "command_topic": "home/alarm/node1/cmd/mode",
+      "command_encoding": "text",
+      "payload": "armed",
+      "expected": "armed",
+      "refresh_topic": "home/alarm/node1/cmd/publish_all"
+    },
+    "temperature_set": {
+      "state_topic": "home/climate/node1/state/setpoint_c",
+      "state_encoding": "json",
+      "state_path": "",
+      "command_topic": "home/climate/node1/cmd/setpoint_c",
+      "command_encoding": "text",
+      "payload": "{value}",
+      "expected": "{value}",
+      "refresh_topic": "home/climate/node1/cmd/publish_all"
+    },
+    "temperature_read": {
+      "state_topic": "home/climate/node1/tele/temp_c",
+      "state_encoding": "json",
+      "state_path": ""
+    }
+  },
+  "temperature_max_age_s": 65
+}

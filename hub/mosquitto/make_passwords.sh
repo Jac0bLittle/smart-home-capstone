@@ -5,7 +5,7 @@
 set -euo pipefail
 PASSWD=/etc/mosquitto/passwd
 ENVFILE=/etc/smarthome/hub.env
-USERS=(hub climate alarm lighting solar tester)
+USERS=(hub climate alarm lighting solar voice tester)
 
 [[ $EUID -eq 0 ]] || { echo "Run with sudo"; exit 1; }
 mkdir -p /etc/smarthome

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+models/
+# Local copy of config.example.json with your mic index and model path
+config.json
+# Real credentials (also covered by the repo-wide *.env rule)
+voice.env
