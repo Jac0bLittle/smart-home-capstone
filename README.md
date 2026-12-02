@@ -22,7 +22,8 @@ alarm arming and climate setpoint over the same MQTT topics. See `hub/voice/READ
 | `hub/node-red` | Exported flows and dashboard |
 | `hub/voice` | Offline voice control on the hub ("Computer, turn on the lights"): Vosk + Porcupine, talks to the nodes over MQTT |
 | `docs` | Topic map, wiring notes, reports |
-| `hardware` | Schematics and wiring diagrams |
+| `hardware/3d-prints` | 3D-printed parts (STL files and their parametric source) |
+| `hardware/house` | Preliminary 3D concept model of the scale-model house (OpenSCAD) |
 
 ## Building a node
 
