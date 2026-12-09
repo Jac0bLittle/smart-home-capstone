@@ -24,6 +24,9 @@ alarm arming and climate setpoint over the same MQTT topics. See `hub/voice/READ
 | `docs` | Topic map, wiring notes, reports |
 | `hardware/3d-prints` | 3D-printed parts (STL files and their parametric source) |
 | `hardware/house` | Preliminary 3D concept model of the scale-model house (OpenSCAD) |
+| `hardware/fritzing` | Fritzing hardware connection diagrams for the four nodes (`.fzz` + PNG) |
+| `docs/circuits` | Schematics and block diagrams (PNG/SVG/PDF) and the Python source that draws them |
+| `docs/reports` | December 3, 2026 design presentation |
 
 ## Building a node
 

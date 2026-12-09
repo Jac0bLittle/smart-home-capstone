@@ -16,7 +16,7 @@ def draw(fn):
     rt = box(ax, 8.8, 7.15, 2.6, 0.95, 'TP-Link Archer AX10', 'router', fc='#e8f5e9')
     line(ax, [rt_ps['r'], rt['l']], USB, label='12 V barrel', fs=8)
     # Pi accessories
-    jab = box(ax, 12.2, 9.15, 2.3, 0.7, 'Jabra Speak 510', 'USB-A, bus powered', fc='#fff8e1', fs=9)
+    jab = box(ax, 12.2, 9.15, 2.3, 0.7, 'Jabra Speak 410', 'USB-A, bus powered', fc='#fff8e1', fs=9)
     clr = box(ax, 12.2, 8.35, 2.3, 0.6, 'Active Cooler', 'Pi FAN header', fc='#fff8e1', fs=9)
     rtc = box(ax, 12.2, 7.6, 2.3, 0.6, 'RTC battery', 'Pi BAT (JST-SH)', fc='#fff8e1', fs=9)
     for b in (jab, clr, rtc):

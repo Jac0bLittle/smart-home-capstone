@@ -7,7 +7,7 @@ def draw(fn):
     pi = box(ax, 6.0, 1.0, 3.8, 2.4, 'Raspberry Pi 5 4 GB  "jarvis"', '192.168.0.10 (DHCP reservation)\nPi OS Lite 64-bit, 64 GB microSD\nMosquitto :1883 (per-device logins, ACL)\nNode-RED :1880 + /dashboard\nSQLite logger · alerter (ntfy) · voice', fc='#e3f2fd', fs=11)
     line(ax, [rt['b'], pi['t']], NET, lw=3, label='Cat6 Ethernet (LAN port)', loff=(1.3, 0), fs=9)
     # Pi peripherals
-    jab = box(ax, 11.2, 2.55, 3.0, 0.8, 'Jabra Speak 510', 'USB-A: mic + speaker (voice)', fc='#fff8e1', fs=10)
+    jab = box(ax, 11.2, 2.55, 3.0, 0.8, 'Jabra Speak 410', 'USB-A: mic + speaker (voice)', fc='#fff8e1', fs=10)
     clr = box(ax, 11.2, 1.6, 3.0, 0.7, 'Active Cooler', 'FAN header', fc='#fff8e1', fs=10)
     rtc = box(ax, 11.2, 0.7, 3.0, 0.7, 'RTC battery', 'BAT connector (keeps time)', fc='#fff8e1', fs=10)
     for b in (jab, clr, rtc): line(ax, [(pi['x']+pi['w'], b['l'][1]), b['l']], USB, lw=1.8)
