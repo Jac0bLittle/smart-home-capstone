@@ -21,6 +21,8 @@
   #define MQTT_PASS MQTT_PASS_SOLAR
 #endif
 
+void halHwInit();   // hal_esp32_hw.cpp
+
 static WiFiClient wifiClient;
 static const int LED_CH = 0, SERVO_CH0 = 2;
 
@@ -47,11 +49,13 @@ void halInit() {
   pwmSetup(PIN_SERVO_TILT, SERVO_CH0 + 1, 50, 16);
 #endif
   analogReadResolution(12);
+  halHwInit();   // final-circuit parts (hal_esp32_hw.cpp)
 }
 
 bool halBootButton() { return digitalRead(PIN_BOOT_BTN) == LOW; }
 bool halDigital(int pin) { return digitalRead(pin) == HIGH; }
 void halInputPulldown(int pin) { pinMode(pin, INPUT_PULLDOWN); }
+void halInputPlain(int pin) { pinMode(pin, INPUT); }
 int halAnalogMv(int pin) { return (int)analogReadMilliVolts(pin); }
 void halLed(int pct) { pwmWrite(PIN_LED, LED_CH, (uint32_t)clampi(pct, 0, 100) * 255 / 100); }
 uint32_t halFreeHeap() { return ESP.getFreeHeap(); }

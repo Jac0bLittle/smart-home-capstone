@@ -7,6 +7,7 @@ min / median / p95 / max and loss, and writes every sample to a CSV.
   python3 latency_test.py --node climate --count 200 --interval 0.5
 """
 import csv
+import os
 import statistics
 import threading
 import time
@@ -25,7 +26,7 @@ def main():
 
     base = f"home/{a.node}/node1/"
     sent, rtts, lock = {}, {}, threading.Lock()
-    c, ok, rc = connect(a, f"latency-{int(time.time())}")
+    c, ok, rc = connect(a, f"latency-{a.node}-{os.getpid()}")
     if not ok:
         raise SystemExit(f"connect failed (rc {rc})")
 

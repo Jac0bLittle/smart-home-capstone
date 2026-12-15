@@ -86,6 +86,35 @@ def main():
         c.loop_stop()
         c.disconnect()
 
+    # Voice login (only when PASS_VOICE is set, so the 21 node checks stay comparable).
+    vpw = os.environ.get("PASS_VOICE")
+    if vpw:
+        print("login 'voice'")
+        c, rc = try_connect(a, "voice", vpw + "x")
+        check("wrong password refused", c is None)
+        c, rc = try_connect(a, "voice", vpw)
+        check("correct password accepted", c is not None)
+        if c is not None:
+            got = []
+            c.on_message = lambda cl, u, m: got.append(m.topic)
+            c.subscribe("home/alarm/node1/tele/#", qos=1)
+            time.sleep(0.3)
+            seen.clear()
+            own_t = "home/voice/smarthome/event/acl_probe"
+            denied = ["home/alarm/node1/cmd/silence", "home/climate/node1/cmd/heater"]
+            c.publish(own_t, "1", qos=1)
+            for t in denied:
+                # Payloads the nodes ignore even if the rule were wrong.
+                c.publish(t, "acl_probe", qos=1)
+            ref.publish("home/alarm/node1/tele/acl_probe", "1", qos=1)
+            time.sleep(0.8)
+            check(f"can publish to own branch ({own_t})", own_t in seen)
+            for t in denied:
+                check(f"cannot publish {t}", t not in seen)
+            check("cannot read alarm telemetry", not got)
+            c.loop_stop()
+            c.disconnect()
+
     failed = [n for n, ok in results if not ok]
     print(f"\n{len(results) - len(failed)}/{len(results)} checks passed")
     fname = f"acl_test_{time.strftime('%Y%m%d_%H%M%S')}.csv"

@@ -3,6 +3,9 @@
 // alarm still sounds if the hub is down; the hub only sends the alerts.
 // Sim: BOOT button or "sim motion" = PIR; "sim door 1/0"; "sim gas <raw>";
 // GPIO27/26 also accept the Nano simulator (through a 5 V -> 3.3 V divider).
+// Hardware: PIR on GPIO27, MC-38 reed on GPIO26 with an external 10k pull-up
+// (HIGH = open), buzzer gate (Q3) on GPIO25. The on-board LED mirrors the buzzer.
+// Gas: no MQ-2 in the final circuit, so gas stays on sim (or the pot with SIM_POT=1).
 #include "node.h"
 #ifdef NODE_ALARM
 #include "hal.h"
@@ -44,6 +47,7 @@ static void setBuzzer(bool on, uint32_t now) {
   if (on == buzzer) return;
   buzzer = on;
   if (on) buzzerSince = now;
+  halBuzzer(on);
   if (!on) halLed(0);
   pubState("buzzer", on ? "1" : "0");
 }
@@ -116,7 +120,12 @@ static void readGas(uint32_t now) {
 
 void nodeSetup() {
   halInputPulldown(PIN_MOTION);
-  halInputPulldown(PIN_DOOR);
+#if SIM_INPUTS
+  halInputPulldown(PIN_DOOR);   // bare board: floating pin reads closed
+#else
+  halInputPlain(PIN_DOOR);      // external 10k pull-up to 3V3 on the reed
+#endif
+  halBuzzer(false);
   halLed(0);
 }
 

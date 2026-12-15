@@ -1,0 +1,52 @@
+time,type,target
+18:58:04.168,mosquitto_restart,run1
+18:58:25.070,mosquitto_restart,run2
+18:58:46.262,mosquitto_restart,run3
+18:59:07.579,mosquitto_restart,run4
+18:59:28.832,mosquitto_restart,run5
+18:59:50.083,mosquitto_restart,run6
+19:00:11.418,mosquitto_restart,run7
+19:00:32.293,mosquitto_restart,run8
+19:00:53.237,mosquitto_restart,run9
+19:01:13.764,mosquitto_restart,run10
+19:01:40.017,node_drop,climate run1
+19:02:00.024,node_drop,alarm run1
+19:02:20.030,node_drop,lighting run1
+19:02:40.036,node_drop,climate run2
+19:03:00.042,node_drop,alarm run2
+19:03:20.048,node_drop,lighting run2
+19:03:40.054,node_drop,climate run3
+19:04:00.060,node_drop,alarm run3
+19:04:20.066,node_drop,lighting run3
+19:04:40.072,node_drop,climate run4
+19:05:00.078,node_drop,alarm run4
+19:05:20.084,node_drop,lighting run4
+19:05:40.090,node_drop,climate run5
+19:06:00.096,node_drop,alarm run5
+19:06:20.102,node_drop,lighting run5
+19:06:40.108,node_drop,climate run6
+19:07:00.114,node_drop,alarm run6
+19:07:20.120,node_drop,lighting run6
+19:07:40.126,node_drop,climate run7
+19:08:00.132,node_drop,alarm run7
+19:08:20.138,node_drop,lighting run7
+19:08:40.144,node_drop,climate run8
+19:09:00.151,node_drop,alarm run8
+19:09:20.157,node_drop,lighting run8
+19:09:40.163,node_drop,climate run9
+19:10:00.169,node_drop,alarm run9
+19:10:20.175,node_drop,lighting run9
+19:10:40.181,node_drop,climate run10
+19:11:00.187,node_drop,alarm run10
+19:11:20.193,node_drop,lighting run10
+19:12:41.730,router_cycle,run1
+19:18:47.810,router_cycle,run2
+19:22:15.707,router_cycle,run3
+19:24:44.347,router_cycle_invalid,run4 (unplugged during boot)
+19:28:54.783,router_cycle,run5
+19:31:07.724,router_cycle,run6
+19:33:27.044,router_cycle,run7
+19:35:58.323,router_cycle,run8
+19:40:49.540,router_cycle,run9
+19:42:41.108,router_cycle,run10
+19:46:04.475,router_cycle,run11

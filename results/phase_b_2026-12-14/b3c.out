@@ -1,0 +1,19 @@
+-- climate
+pinging climate x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 9.8  median 14.5  p95 45.1  max 65.8
+one-way estimate (RTT/2): median 7.2 ms
+samples written to b3_concurrent_climate.csv
+-- alarm
+pinging alarm x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 9.5  median 15.4  p95 38.7  max 83.0
+one-way estimate (RTT/2): median 7.7 ms
+samples written to b3_concurrent_alarm.csv
+-- lighting
+pinging lighting x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 10.2  median 17.0  p95 48.7  max 165.6
+one-way estimate (RTT/2): median 8.5 ms
+samples written to b3_concurrent_lighting.csv
+B3C_DONE

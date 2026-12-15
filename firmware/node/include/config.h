@@ -25,7 +25,7 @@
 #define NODE_ID           "node1"
 #define TOPIC_PREFIX      "home/" NODE_SUB "/" NODE_ID "/"
 #define CLIENT_ID         NODE_SUB "-" NODE_ID      // fixed client ID, e.g. climate-node1
-#define HUB_STATUS_TOPIC  "home/hub/jarvis/status"
+#define HUB_STATUS_TOPIC  "home/hub/smarthome/status"
 #define MQTT_KEEPALIVE_S  15        // broker marks node offline ~1.5 x this after a drop
 #define MQTT_TIMEOUT_MS   2000      // max wait for CONNACK / PUBACK
 #define MQTT_BUF_BYTES    512
@@ -50,3 +50,20 @@
 #define PIN_DOOR       26   // reed switch (or Nano simulator D3 through a divider)
 #define PIN_SERVO_PAN  18
 #define PIN_SERVO_TILT 19
+
+// ---- Final circuit (breadboard) pins ----
+#define PIN_SDA        21   // I2C: SHT40 0x44, BME680 0x77/0x76, BH1750 0x23/0x5C, INA219 0x40/0x41
+#define PIN_SCL        22
+#define PIN_HEATER     25   // climate: heater D4184 gate (Q1), HIGH = on
+#define PIN_FAN        26   // climate: fan D4184 gate (Q2), PWM
+#define PIN_BUZZER     25   // alarm: buzzer D4184 gate (Q3), HIGH = on
+#define PIN_STRIP      16   // lighting: WS2812B data through the 74AHCT125
+#define PIN_LDR_TL     32   // solar: LDR dividers (10k to GND, more light = higher mV), ADC1 only
+#define PIN_LDR_TR     33
+#define PIN_LDR_BL     35
+#define PIN_LDR_BR     39
+
+#define STRIP_LEDS     120      // 2 strips x 60, chained
+#define STRIP_MAX_MA   3000     // TUNE: strip current cap (5 V supply rating minus margin)
+#define FAN_PWM_HZ     1000     // D4184 gate PWM, <= 1 kHz
+#define SENSOR_STALE_MS 10000UL // climate: real sensor silent this long = heater cut-off

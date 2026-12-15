@@ -1,0 +1,131 @@
+{
+ "lat": {
+  "climate alone": {
+   "min": 9.5,
+   "median": 13.95,
+   "p95": 34.9,
+   "max": 53.2,
+   "n": 200
+  },
+  "alarm alone": {
+   "min": 9.6,
+   "median": 14.0,
+   "p95": 28.1,
+   "max": 82.5,
+   "n": 200
+  },
+  "lighting alone": {
+   "min": 10.1,
+   "median": 14.75,
+   "p95": 34.5,
+   "max": 109.5,
+   "n": 200
+  },
+  "climate, all 3 at once": {
+   "min": 9.8,
+   "median": 14.45,
+   "p95": 45.1,
+   "max": 65.8,
+   "n": 200
+  },
+  "alarm, all 3 at once": {
+   "min": 9.5,
+   "median": 15.35,
+   "p95": 38.7,
+   "max": 83.0,
+   "n": 200
+  },
+  "lighting, all 3 at once": {
+   "min": 10.2,
+   "median": 16.95,
+   "p95": 48.7,
+   "max": 165.6,
+   "n": 200
+  },
+  "virtual node (no Wi-Fi)": {
+   "min": 0.3,
+   "median": 1.3,
+   "p95": 2.2,
+   "max": 2.4,
+   "n": 200
+  }
+ },
+ "reconn": {
+  "mosquitto_restart": {
+   "min": 2.051,
+   "median": 2.073,
+   "p95": 2.124,
+   "max": 2.128,
+   "n": 29
+  },
+  "node_drop": {
+   "min": 0.042,
+   "median": 0.0645,
+   "p95": 0.082,
+   "max": 0.098,
+   "n": 30
+  },
+  "router_cycle": {
+   "min": 73.855,
+   "median": 85.87299999999999,
+   "p95": 93.512,
+   "max": 93.574,
+   "n": 30
+  },
+  "router_cycle_invalid": {
+   "min": 140.801,
+   "median": 140.809,
+   "p95": 140.813,
+   "max": 140.813,
+   "n": 3
+  }
+ },
+ "offline": {
+  "mosquitto_restart": {
+   "min": 1.007,
+   "median": 2.048,
+   "p95": 2.074,
+   "max": 2.12,
+   "n": 30
+  },
+  "node_drop": {
+   "min": 0.02,
+   "median": 0.0325,
+   "p95": 0.051,
+   "max": 0.08,
+   "n": 30
+  },
+  "router_cycle": {
+   "min": 66.503,
+   "median": 74.06450000000001,
+   "p95": 79.285,
+   "max": 79.727,
+   "n": 30
+  },
+  "router_cycle_invalid": {
+   "min": 134.583,
+   "median": 134.585,
+   "p95": 134.585,
+   "max": 134.585,
+   "n": 3
+  }
+ },
+ "soak_h": 29.58861111111111,
+ "temp": {
+  "min": 28.5,
+  "median": 32.9,
+  "p95": 40.0,
+  "max": 41.7,
+  "n": 1776
+ },
+ "mem": {
+  "min": 358,
+  "median": 372.0,
+  "p95": 379,
+  "max": 399,
+  "n": 1776
+ },
+ "slope": 0.3241628968044111,
+ "samples": 1776,
+ "throttled": 0
+}
