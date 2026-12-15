@@ -1,7 +1,7 @@
 [
  {
   "type": "mqtt-broker",
-  "name": "jarvis broker",
+  "name": "smarthome broker",
   "broker": "localhost",
   "port": "1883",
   "clientid": "",
@@ -356,7 +356,7 @@
   "type": "mqtt in",
   "z": "sh0010",
   "name": "",
-  "topic": "home/hub/jarvis/status",
+  "topic": "home/hub/smarthome/status",
   "qos": "1",
   "datatype": "auto-detect",
   "broker": "sh0001",
@@ -763,7 +763,7 @@
   "type": "mqtt in",
   "z": "sh0010",
   "name": "",
-  "topic": "home/hub/jarvis/event/alert",
+  "topic": "home/hub/smarthome/event/alert",
   "qos": "1",
   "datatype": "auto-detect",
   "broker": "sh0001",
@@ -1762,7 +1762,7 @@
   "type": "mqtt out",
   "z": "sh0067",
   "name": "",
-  "topic": "home/hub/jarvis/cmd/test_alert",
+  "topic": "home/hub/smarthome/cmd/test_alert",
   "qos": "1",
   "retain": "false",
   "respTopic": "",
@@ -3011,5 +3011,126 @@
    ]
   ],
   "id": "sh0143"
+ },
+ {
+  "type": "ui-group",
+  "name": "Voice",
+  "page": "sh0004",
+  "width": "4",
+  "height": "1",
+  "order": 15,
+  "showTitle": true,
+  "className": "",
+  "visible": "true",
+  "disabled": "false",
+  "id": "sh0144"
+ },
+ {
+  "type": "ui-text",
+  "z": "sh0010",
+  "group": "sh0144",
+  "x": 410,
+  "y": 640,
+  "wires": [],
+  "label": "Last heard",
+  "order": 1,
+  "width": "0",
+  "height": "0",
+  "format": "{{msg.payload}}",
+  "layout": "row-spread",
+  "style": false,
+  "font": "",
+  "fontSize": 16,
+  "color": "#717171",
+  "wrapText": false,
+  "className": "",
+  "value": "payload",
+  "valueType": "msg",
+  "id": "sh0145"
+ },
+ {
+  "type": "mqtt in",
+  "z": "sh0010",
+  "name": "",
+  "topic": "home/voice/smarthome/event/heard",
+  "qos": "1",
+  "datatype": "auto-detect",
+  "broker": "sh0001",
+  "nl": false,
+  "rap": true,
+  "rh": 0,
+  "inputs": 0,
+  "x": 150,
+  "y": 700,
+  "wires": [
+   [
+    "sh0145"
+   ]
+  ],
+  "id": "sh0146"
+ },
+ {
+  "type": "ui-text",
+  "z": "sh0010",
+  "group": "sh0144",
+  "x": 410,
+  "y": 700,
+  "wires": [],
+  "label": "Last command",
+  "order": 2,
+  "width": "0",
+  "height": "0",
+  "format": "{{msg.payload}}",
+  "layout": "row-spread",
+  "style": false,
+  "font": "",
+  "fontSize": 16,
+  "color": "#717171",
+  "wrapText": false,
+  "className": "",
+  "value": "payload",
+  "valueType": "msg",
+  "id": "sh0147"
+ },
+ {
+  "type": "function",
+  "z": "sh0010",
+  "name": "format intent",
+  "func": "\nconst p = typeof msg.payload === 'string' ? JSON.parse(msg.payload) : msg.payload;\nconst what = p.action ? p.action.replace(/_/g, ' ') + (p.value !== null ? ' ' + p.value : '') : 'not a command';\nmsg.payload = what + ': ' + p.result + (p.result === 'rejected' ? '' : ' (' + p.latency_ms + ' ms)');\nreturn msg;",
+  "outputs": 1,
+  "timeout": 0,
+  "noerr": 0,
+  "initialize": "",
+  "finalize": "",
+  "libs": [],
+  "x": 410,
+  "y": 700,
+  "wires": [
+   [
+    "sh0147"
+   ]
+  ],
+  "id": "sh0148"
+ },
+ {
+  "type": "mqtt in",
+  "z": "sh0010",
+  "name": "",
+  "topic": "home/voice/smarthome/event/intent",
+  "qos": "1",
+  "datatype": "auto-detect",
+  "broker": "sh0001",
+  "nl": false,
+  "rap": true,
+  "rh": 0,
+  "inputs": 0,
+  "x": 150,
+  "y": 760,
+  "wires": [
+   [
+    "sh0148"
+   ]
+  ],
+  "id": "sh0149"
  }
 ]

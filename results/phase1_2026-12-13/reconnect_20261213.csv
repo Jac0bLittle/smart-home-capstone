@@ -1,0 +1,26 @@
+time,node,what,value
+12:35:45.603,hub/smarthome,status(ret),online
+12:35:45.603,climate/node1,status(ret),online
+12:35:45.603,alarm/node1,status(ret),online
+12:35:45.603,lighting/node1,status(ret),online
+12:35:45.603,solar/node1,status(ret),online
+12:35:49.505,hub/smarthome,OFFLINE,
+12:35:50.367,climate/node1,OFFLINE,
+12:35:50.368,alarm/node1,OFFLINE,
+12:35:50.368,lighting/node1,OFFLINE,
+12:35:50.368,solar/node1,OFFLINE,
+12:35:50.374,watcher,disconnected,broker unreachable
+12:35:51.375,watcher,connected,
+12:35:51.375,hub/smarthome,status(ret),online
+12:35:51.375,climate/node1,status(ret),offline
+12:35:51.375,alarm/node1,status(ret),offline
+12:35:51.375,lighting/node1,status(ret),offline
+12:35:51.375,solar/node1,status(ret),offline
+12:35:52.375,lighting/node1,ONLINE,after 2.0 s offline
+12:35:52.376,climate/node1,ONLINE,after 2.0 s offline
+12:35:52.376,solar/node1,ONLINE,after 2.0 s offline
+12:35:52.378,alarm/node1,ONLINE,after 2.0 s offline
+12:35:52.378,lighting/node1,reconnect_ms,2005
+12:35:52.379,climate/node1,reconnect_ms,2004
+12:35:52.379,solar/node1,reconnect_ms,2006
+12:35:52.381,alarm/node1,reconnect_ms,2005

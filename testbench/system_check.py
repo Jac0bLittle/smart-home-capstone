@@ -81,7 +81,7 @@ def climate(b, alerts):
     v = b.wait(P + "event/heater_cutoff", None, 3, m)
     check("climate", "over-temp (41 C) publishes heater_cutoff", v == "over_temp", f"got {v}")
     if alerts:
-        a = b.wait("home/hub/jarvis/event/alert", lambda v: "heater" in v.lower() or "temp" in v.lower(), 6, m)
+        a = b.wait("home/hub/smarthome/event/alert", lambda v: "heater" in v.lower() or "temp" in v.lower(), 6, m)
         check("climate", "hub sends over-temp alert", a is not None)
     sim("temp 30"); time.sleep(0.6)
     m = b.mark(); cmd("setpoint_c", "35"); time.sleep(0.8)
@@ -117,7 +117,7 @@ def alarm(b, alerts):
     check("alarm", "second detection triggers the alarm", b.wait(P + "state/mode", lambda v: v == "triggered", 3, m))
     check("alarm", "buzzer on", b.wait(P + "state/buzzer", lambda v: v == "1", 3, m))
     if alerts:
-        a = b.wait("home/hub/jarvis/event/alert", lambda v: "intru" in v.lower(), 6, m)
+        a = b.wait("home/hub/smarthome/event/alert", lambda v: "intru" in v.lower(), 6, m)
         check("alarm", "hub sends intruder alert", a is not None)
         if a:
             try:
@@ -137,7 +137,7 @@ def alarm(b, alerts):
     m = b.mark(); sim("gas 3000")
     check("alarm", "gas over threshold (3 samples) -> state/gas 1", b.wait(P + "state/gas", lambda v: v == "1", 8, m))
     if alerts:
-        check("alarm", "hub sends gas alert", b.wait("home/hub/jarvis/event/alert", lambda v: "gas" in v.lower(), 6, m))
+        check("alarm", "hub sends gas alert", b.wait("home/hub/smarthome/event/alert", lambda v: "gas" in v.lower(), 6, m))
     m = b.mark(); sim("gas 400")
     check("alarm", "gas clears -> state/gas 0", b.wait(P + "state/gas", lambda v: v == "0", 5, m))
     cmd("silence", "1")
@@ -211,7 +211,7 @@ def main():
     time.sleep(1.0)
     online = [s for s in SUBS if b.last.get(f"home/{s}/node1/status") == "online"]
     wanted = [s for s in a.nodes.split(",") if s] or online
-    alerts = not a.no_alerts and b.last.get("home/hub/jarvis/status") == "online"
+    alerts = not a.no_alerts and b.last.get("home/hub/smarthome/status") == "online"
     print(f"online: {online or 'none'}; testing: {wanted}; hub alerter {'on' if alerts else 'off'}")
     for s in wanted:
         print(f"\n[{s}]")

@@ -45,19 +45,19 @@ Arduino-ESP32 2.0.17 headers.
 **1. Router (AX21).** 2.4 GHz SSID and password, WPA2-Personal, DHCP reservations
 for the Pi (192.168.0.10) and the test Pi (192.168.0.11). Sheet section 1.
 
-**2. Hub (Pi 5 8 GB as a stand-in for jarvis).** Flash Raspberry Pi OS Lite 64-bit
-with Imager (hostname `jarvis`, your user, SSH key). Plug it into the router by
+**2. Hub (Pi 5 8 GB as a stand-in for smarthome).** Flash Raspberry Pi OS Lite 64-bit
+with Imager (hostname `smarthome`, your user, SSH key). Plug it into the router by
 Ethernet, then from your laptop:
 
 ```bash
-scp -r hub <user>@jarvis.local:~/
-ssh <user>@jarvis.local
+scp -r hub <user>@smarthome.local:~/
+ssh <user>@smarthome.local
 sudo bash ~/hub/install.sh        # asks for the 6 MQTT passwords once
 ```
 
-Then open `http://jarvis.local:1880`, choose Menu, then Import, and pick `hub/nodered/flows.json`.
-Double-click the **jarvis broker** config node, go to Security, enter user `hub` and its password, then Deploy.
-Dashboard: `http://jarvis.local:1880/dashboard`.
+Then open `http://smarthome.local:1880`, choose Menu, then Import, and pick `hub/nodered/flows.json`.
+Double-click the **smarthome broker** config node, go to Security, enter user `hub` and its password, then Deploy.
+Dashboard: `http://smarthome.local:1880/dashboard`.
 
 Alerts: put `NTFY_TOPIC` (long random name) and the Gmail app password in
 `/etc/smarthome/hub.env`, set `DRY_RUN=0`, then `sudo systemctl restart smarthome-alerter`.
@@ -95,9 +95,9 @@ The same sim commands work over MQTT on `home/<sub>/node1/cmd/sim` (tester or hu
 
 | Node | Sim commands | On-board LED shows |
 |---|---|---|
-| climate | `temp 28.5`, `temp auto`, `hum 55` | heater |
+| climate | `temp 28.5`, `hum 55`, `temp auto` (back to the sensors) | heater |
 | alarm | `motion` (or BOOT button), `door 1` / `door 0`, `gas 3000` | buzzer (fast blink) |
-| lighting | `lux 20`, `motion` (or BOOT button) | light level (PWM) |
+| lighting | `lux 20`, `lux auto` (back to the BH1750), `motion` (or BOOT button) | light level (PWM) |
 | solar | `sun 120 45`, `sun sweep`, `light 0.1` | (servo PWM on GPIO18/19) |
 
 Every node also answers `cmd/ping` with `event/pong` (latency), reports
@@ -108,6 +108,24 @@ output) is wired to GPIO34.
 
 Tuning values (hysteresis, exit delay, hold timer, dead band, limits) are at the top
 of each `src/node_<sub>.cpp`, marked TUNE.
+
+### Hardware (final circuit)
+
+Pins are in `include/config.h`; drivers are in `src/hal_esp32_hw.cpp`, and each env
+links only its own libraries. A sensor that does not answer at boot prints one
+`WARNING` line and the node falls back to its sim values, so a bare board still
+passes `system_check`. With `SIM_INPUTS=1`, sim commands override real readings.
+
+| Node | Parts and pins | Topics |
+|---|---|---|
+| climate | SHT40 0x44 + BME680 0x77 (I2C 21/22); heater gate GPIO25 (Q1); fan gate GPIO26 (Q2, 1 kHz PWM) | `temp_c`, `humidity_pct` (SHT40); `pressure_hpa`, `gas_kohm`, `temp2_c` (BME680) |
+| alarm | PIR GPIO27; reed GPIO26 with 10k pull-up (HIGH = open, plain INPUT when `SIM_INPUTS=0`); buzzer gate GPIO25 (Q3) | unchanged; gas stays on sim (no MQ-2 in the final circuit) |
+| lighting | BH1750 0x23 (I2C); PIR GPIO27; WS2812B x `STRIP_LEDS` (120) on GPIO16 via 74AHCT125 | `lux` from the BH1750; strip follows power/brightness/color, capped at `STRIP_MAX_MA` (3000 mA) |
+| solar | LDR TL/TR/BL/BR GPIO32/33/35/39; servos GPIO18/19; INA219 0x40 (tracked) + 0x41 (reference) | `panel_v`, `panel_ma`, `panel_mw` (0x40), `ref_mw` (0x41) |
+
+Climate also cuts the heater (`event/heater_cutoff` = `sensor_lost`) if a real
+temperature sensor stops answering for 10 s. `firmware/wiring_test` checks every part
+on the breadboard without Wi-Fi.
 
 ## Virtual nodes (no ESP32 needed)
 
@@ -124,6 +142,39 @@ PASS_CLIMATE=.. PASS_ALARM=.. PASS_LIGHTING=.. PASS_SOLAR=.. MQTT_HOST=192.168.0
 
 Stop a real ESP32 before running its virtual twin, since they share a client ID.
 
+## Energy meter
+
+`hub/services/energy_logger.py` reads an INA219 (0.1 Ω shunt, 32 V / 3.2 A range) on
+the Pi's own I2C bus. I2C is enabled on the hub (`dtparam=i2c_arm=on`, `i2c-tools`,
+`python3-smbus2`).
+
+| INA219 | Pi header |
+|---|---|
+| VCC | pin 1 (3V3) |
+| GND | pin 6 |
+| SDA | pin 3 (GPIO2) |
+| SCL | pin 5 (GPIO3) |
+| VIN+ | 5 V supply side of the branch being measured |
+| VIN− | load side of that branch |
+
+Measure one branch at a time and keep it under 3.2 A. Check the chip shows up with
+`sudo i2cdetect -y 1` (address 40), then:
+
+```bash
+python3 hub/services/energy_logger.py --csv ~/energy.csv          # 10 Hz CSV only
+python3 hub/services/energy_logger.py --csv ~/energy.csv --mqtt   # + 10 s averages
+```
+
+With `--mqtt` it publishes `home/hub/smarthome/tele/energy_mw`, `energy_ma` and
+`energy_v` using the hub login in `/etc/smarthome/hub.env`.
+
+`hub/systemd/smarthome-energy.service` is installed on the hub but disabled. Once the
+INA219 shows up at 40, start it (it logs to `/var/lib/smarthome/energy.csv`):
+
+```bash
+sudo systemctl enable --now smarthome-energy
+```
+
 ## Editing the dashboard
 
 Either edit in the Node-RED editor and export, or change `build_flows.py`, run it
@@ -138,4 +189,4 @@ This code uses one shared project with four envs instead, because all four nodes
 95% of the code. Either replace the four stubs with `firmware/node`, or keep the stubs
 and point each at the shared `src`. The repo's stub ACL uses a `nodered` login and
 `pattern readwrite home/%u/#`. This one uses a `hub` login (as in the device sheet),
-and each node can also read `home/hub/jarvis/status`.
+and each node can also read `home/hub/smarthome/status`.

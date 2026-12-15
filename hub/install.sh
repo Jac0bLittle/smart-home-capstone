@@ -49,6 +49,6 @@ free -h
 echo
 echo "Next:"
 echo "  - Open http://$(hostname).local:1880 and import nodered/flows.json (Menu > Import)."
-echo "  - Double-click the 'jarvis broker' config node and enter the hub MQTT password."
+echo "  - Double-click the 'smarthome broker' config node and enter the hub MQTT password."
 echo "  - Dashboard: http://$(hostname).local:1880/dashboard"
 echo "  - Edit /etc/smarthome/hub.env for ntfy/Gmail, then: sudo systemctl restart smarthome-alerter"

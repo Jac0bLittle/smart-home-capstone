@@ -1,6 +1,9 @@
 // Lighting node: auto mode turns the light on when it is dark and someone moved
 // recently (hold timer); manual mode follows the dashboard.
-// Sim: "sim lux <n>", BOOT button or "sim motion"; LED brightness = light level.
+// Hardware: BH1750 lux on I2C, PIR on GPIO27, WS2812B strip (STRIP_LEDS) on GPIO16
+// with a current cap (STRIP_MAX_MA). The on-board LED mirrors the light level.
+// Sim: "sim lux <n>" overrides the BH1750 until "sim lux auto"; BOOT button or
+// "sim motion" = PIR.
 #include "node.h"
 #ifdef NODE_LIGHTING
 #include <math.h>
@@ -24,8 +27,12 @@ static float lux = 300.0f, luxSent = -1;
 static bool dark = false;
 static uint32_t lastMotion = 0, lastLuxPub = 0;
 static bool everMotion = false, lastBtn = false, lastPin = false, simMotion = false;
+static bool simLux = false;
 
-static void apply() { halLed(power ? brightness : 0); }   // WS2812 driver goes here later
+static void apply() {
+  halLed(power ? brightness : 0);
+  halStrip(power, brightness, color);
+}
 
 static void setPower(bool on) {
   if (on == power) return;
@@ -43,8 +50,10 @@ static void toManual() {
 
 static void readInputs(uint32_t now) {
 #if SIM_POT
-  lux = 1000.0f * clampf(halAnalogMv(PIN_POT) / 3100.0f, 0, 1);
+  if (!simLux) lux = 1000.0f * clampf(halAnalogMv(PIN_POT) / 3100.0f, 0, 1);
 #endif
+  float real;
+  if (halReadLux(real) && !simLux) lux = real;
   bool pin = halDigital(PIN_MOTION), btn = halBootButton();
   bool edge = (pin && !lastPin) || (btn && !lastBtn) || simMotion;
   lastPin = pin; lastBtn = btn; simMotion = false;
@@ -91,6 +100,7 @@ void nodeCommand(const String &name, const String &p) {
   } else if (name == "color") {
     if (p.length() != 7 || p[0] != '#') return;
     color = p; color.toUpperCase();
+    apply();
     pubState("color", color);
   } else if (name == "lux_threshold") {
     luxThreshold = clampi(p.toInt(), 0, 1000);
@@ -100,7 +110,7 @@ void nodeCommand(const String &name, const String &p) {
 
 void nodeRestore(const String &name, const String &p) {
   if (name == "brightness") brightness = clampi(p.toInt(), 0, 100);
-  else if (name == "color" && p.length() == 7) color = p;
+  else if (name == "color" && p.length() == 7 && p[0] == '#') { color = p; color.toUpperCase(); }
   else if (name == "mode" && (p == "auto" || p == "manual")) mode = p;
   else if (name == "lux_threshold") luxThreshold = clampi(p.toInt(), 0, 1000);
   else if (name == "power" && mode == "manual") power = isOn(p);
@@ -118,7 +128,8 @@ void nodePublishAll() {
 
 bool nodeSim(const String &line) {
   if (line == "motion") { simMotion = true; return true; }
-  if (line.startsWith("lux ")) { lux = line.substring(4).toFloat(); return true; }
+  if (line == "lux auto") { simLux = false; return true; }
+  if (line.startsWith("lux ")) { lux = line.substring(4).toFloat(); simLux = true; return true; }
   return false;
 }
 

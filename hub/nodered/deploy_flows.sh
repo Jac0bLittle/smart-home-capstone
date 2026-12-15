@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Deploys flows.json to the local Node-RED with the hub MQTT login filled in on the
-# "jarvis broker" node (id sh0001). The password is read from /etc/smarthome/hub.env on
+# "smarthome broker" node (id sh0001). The password is read from /etc/smarthome/hub.env on
 # the Pi and never printed. Run as root:   sudo bash ~/hub/nodered/deploy_flows.sh
 set -euo pipefail
 [[ $EUID -eq 0 ]] || { echo "Run with sudo"; exit 1; }

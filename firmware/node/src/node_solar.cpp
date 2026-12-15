@@ -4,6 +4,9 @@
 // Sim (SIM_INPUTS=1): a virtual sun lights virtual LDRs, so the control loop and
 // the tracked-vs-fixed power chart work on a bare board. Servo PWM still goes to
 // GPIO18/19, so real servos can be plugged in to watch them move.
+// Hardware: LDRs TL/TR/BL/BR on GPIO32/33/35/39 (used when SIM_INPUTS=0);
+// INA219 #1 (0x40, tracked panel) and #2 (0x41, fixed reference) on I2C. When an
+// INA219 is missing its readings fall back to the virtual-sun model (SIM_INPUTS=1).
 #include "node.h"
 #ifdef NODE_SOLAR
 #include <math.h>
@@ -53,7 +56,7 @@ static void readLdrs(uint32_t now) {
   ldr[3] = (int)(base * (1 + dP) * (1 - dT) / 1.9f);
 #else
   // Real LDR dividers on ADC1 pins (0.2-1.9 V usable window, sheet section 3).
-  static const int pins[4] = {32, 33, 35, 39};
+  static const int pins[4] = {PIN_LDR_TL, PIN_LDR_TR, PIN_LDR_BL, PIN_LDR_BR};
   for (int i = 0; i < 4; i++) ldr[i] = halAnalogMv(pins[i]) * 4095L / 3300;
 #endif
 }
@@ -109,14 +112,28 @@ void nodeLoop(uint32_t now) {
   }
   if (mqttUp() && now - lastTele >= TELE_MS) {
     lastTele = now;
+    float v, ma, mw;
+    if (halReadPanel(0, v, ma, mw)) {          // INA219 #1: tracked panel
+      pubTele("panel_mw", String((int)lroundf(mw)));
+      pubTele("panel_v", String(v, 2));
+      pubTele("panel_ma", f1(ma));
+    }
 #if SIM_INPUTS
-    float mw = panelMw(pan, tilt), ref = panelMw(FIXED_AZ, FIXED_EL);
-    pubTele("panel_mw", String((int)lroundf(mw)));
-    pubTele("panel_v", String(mw > 0 ? 5.0f : 0.0f, 2));
-    pubTele("panel_ma", f1(mw / 5.0f));
-    pubTele("ref_mw", String((int)lroundf(ref)));
+    else {
+      mw = panelMw(pan, tilt);
+      pubTele("panel_mw", String((int)lroundf(mw)));
+      pubTele("panel_v", String(mw > 0 ? 5.0f : 0.0f, 2));
+      pubTele("panel_ma", f1(mw / 5.0f));
+    }
 #endif
-    // Real INA219 readings (tracking + reference panel) go here.
+    if (halReadPanel(1, v, ma, mw)) {          // INA219 #2: fixed reference panel
+      pubTele("ref_mw", String((int)lroundf(mw)));
+    }
+#if SIM_INPUTS
+    else {
+      pubTele("ref_mw", String((int)lroundf(panelMw(FIXED_AZ, FIXED_EL))));
+    }
+#endif
   }
 }
 

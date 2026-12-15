@@ -4,7 +4,7 @@
 
 #define WIFI_SSID   "SmartHome-IoT"      // 2.4 GHz SSID on the project router
 #define WIFI_PASS   "change-me"
-#define MQTT_HOST   "192.168.0.10"       // jarvis (use your test Pi's IP tomorrow)
+#define MQTT_HOST   "192.168.0.10"       // smarthome (use your test Pi's IP tomorrow)
 #define MQTT_PORT   1883
 
 // One login per node (sheet section 2). Only the one for the env you build is used.

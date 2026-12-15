@@ -1,0 +1,19 @@
+[Unit]
+Description=Smart Home energy meter (INA219 on the hub's I2C bus)
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=smarthome
+SupplementaryGroups=i2c
+EnvironmentFile=/etc/smarthome/hub.env
+WorkingDirectory=/opt/smarthome/services
+ExecStart=/usr/bin/python3 -u /opt/smarthome/services/energy_logger.py --csv /var/lib/smarthome/energy.csv --mqtt
+Restart=on-failure
+RestartSec=10
+# Exit code 2 = no INA219 at 0x40: do not retry until it is wired.
+RestartPreventExitStatus=2
+
+[Install]
+WantedBy=multi-user.target

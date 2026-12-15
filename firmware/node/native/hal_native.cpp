@@ -114,6 +114,15 @@ int halAnalogMv(int) { return 0; }
 void halLed(int pct) { if (pct != ledPct && (pct == 0 || pct == 100 || ledPct <= 0)) {} ledPct = pct; }
 void halServo(int, int) {}
 uint32_t halFreeHeap() { return 200000; }
+void halInputPlain(int) {}
+// Final-circuit hardware: no sensors present, outputs ignored (nodes use sim values).
+void halReadClimate(ClimateReading &r) { r = ClimateReading(); }
+bool halReadLux(float &) { return false; }
+bool halReadPanel(int, float &, float &, float &) { return false; }
+void halHeater(bool) {}
+void halFan(int) {}
+void halBuzzer(bool) {}
+void halStrip(bool, int, const String &) {}
 
 static const char *env(const char *k, const char *d) { const char *v = getenv(k); return v && *v ? v : d; }
 void netBegin(const char *) {}

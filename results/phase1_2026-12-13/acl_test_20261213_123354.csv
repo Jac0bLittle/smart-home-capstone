@@ -1,0 +1,22 @@
+check,result
+"anonymous connection refused",PASS
+"wrong password refused",PASS
+"correct password accepted",PASS
+"can publish to own branch (home/climate/node1/tele/acl_probe)",PASS
+"cannot publish to alarm's branch",PASS
+"cannot read alarm's branch",PASS
+"wrong password refused",PASS
+"correct password accepted",PASS
+"can publish to own branch (home/alarm/node1/tele/acl_probe)",PASS
+"cannot publish to lighting's branch",PASS
+"cannot read lighting's branch",PASS
+"wrong password refused",PASS
+"correct password accepted",PASS
+"can publish to own branch (home/lighting/node1/tele/acl_probe)",PASS
+"cannot publish to solar's branch",PASS
+"cannot read solar's branch",PASS
+"wrong password refused",PASS
+"correct password accepted",PASS
+"can publish to own branch (home/solar/node1/tele/acl_probe)",PASS
+"cannot publish to climate's branch",PASS
+"cannot read climate's branch",PASS

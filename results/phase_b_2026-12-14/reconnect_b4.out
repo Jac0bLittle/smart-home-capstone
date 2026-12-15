@@ -1,0 +1,426 @@
+watching (Ctrl+C to stop); log -> /home/capstone/phase_b/reconnect_b4.csv
+18:58:01.282  hub/smarthome    status(ret)    online
+18:58:01.283  climate/node1    status(ret)    online
+18:58:01.283  alarm/node1      status(ret)    online
+18:58:01.283  lighting/node1   status(ret)    online
+18:58:01.283  solar/node1      status(ret)    online
+18:58:04.183  hub/smarthome    OFFLINE        
+18:58:05.009  solar/node1      OFFLINE        
+18:58:05.009  climate/node1    OFFLINE        
+18:58:05.009  alarm/node1      OFFLINE        
+18:58:05.009  lighting/node1   OFFLINE        
+18:58:05.014  watcher          disconnected   broker unreachable
+18:58:06.015  watcher          connected      
+18:58:06.015  hub/smarthome    status(ret)    online
+18:58:06.015  climate/node1    status(ret)    offline
+18:58:06.015  alarm/node1      status(ret)    offline
+18:58:06.015  lighting/node1   status(ret)    offline
+18:58:06.016  solar/node1      status(ret)    offline
+18:58:07.016  solar/node1      ONLINE         after 2.0 s offline
+18:58:07.019  solar/node1      reconnect_ms   2004
+18:58:07.046  alarm/node1      ONLINE         after 2.0 s offline
+18:58:07.079  climate/node1    ONLINE         after 2.1 s offline
+18:58:07.079  lighting/node1   ONLINE         after 2.1 s offline
+18:58:07.091  alarm/node1      reconnect_ms   2067
+18:58:07.106  lighting/node1   reconnect_ms   2082
+18:58:07.107  climate/node1    reconnect_ms   2084
+18:58:25.091  hub/smarthome    OFFLINE        
+18:58:26.190  solar/node1      OFFLINE        
+18:58:26.190  alarm/node1      OFFLINE        
+18:58:26.190  climate/node1    OFFLINE        
+18:58:26.190  lighting/node1   OFFLINE        
+18:58:26.194  watcher          disconnected   broker unreachable
+18:58:27.195  watcher          connected      
+18:58:27.195  hub/smarthome    status(ret)    online
+18:58:27.196  climate/node1    status(ret)    offline
+18:58:27.196  alarm/node1      status(ret)    offline
+18:58:27.196  lighting/node1   status(ret)    offline
+18:58:27.196  solar/node1      status(ret)    offline
+18:58:28.196  solar/node1      ONLINE         after 2.0 s offline
+18:58:28.199  solar/node1      reconnect_ms   2004
+18:58:28.230  climate/node1    ONLINE         after 2.0 s offline
+18:58:28.230  alarm/node1      ONLINE         after 2.0 s offline
+18:58:28.231  lighting/node1   ONLINE         after 2.0 s offline
+18:58:28.254  alarm/node1      reconnect_ms   2051
+18:58:28.272  climate/node1    reconnect_ms   2059
+18:58:28.285  lighting/node1   reconnect_ms   2074
+18:58:46.282  hub/smarthome    OFFLINE        
+18:58:47.502  solar/node1      OFFLINE        
+18:58:47.502  lighting/node1   OFFLINE        
+18:58:47.502  alarm/node1      OFFLINE        
+18:58:47.502  climate/node1    OFFLINE        
+18:58:47.508  watcher          disconnected   broker unreachable
+18:58:48.509  watcher          connected      
+18:58:48.509  hub/smarthome    status(ret)    online
+18:58:48.509  climate/node1    status(ret)    offline
+18:58:48.509  alarm/node1      status(ret)    offline
+18:58:48.509  lighting/node1   status(ret)    offline
+18:58:48.509  solar/node1      status(ret)    offline
+18:58:49.510  solar/node1      ONLINE         after 2.0 s offline
+18:58:49.514  solar/node1      reconnect_ms   2004
+18:58:49.550  climate/node1    ONLINE         after 2.0 s offline
+18:58:49.551  alarm/node1      ONLINE         after 2.0 s offline
+18:58:49.592  alarm/node1      reconnect_ms   2073
+18:58:49.594  climate/node1    reconnect_ms   2076
+18:58:49.598  lighting/node1   ONLINE         after 2.1 s offline
+18:58:49.658  lighting/node1   reconnect_ms   2124
+18:59:07.600  hub/smarthome    OFFLINE        
+18:59:08.757  solar/node1      OFFLINE        
+18:59:08.757  climate/node1    OFFLINE        
+18:59:08.757  alarm/node1      OFFLINE        
+18:59:08.757  lighting/node1   OFFLINE        
+18:59:08.762  watcher          disconnected   broker unreachable
+18:59:09.763  watcher          connected      
+18:59:09.763  hub/smarthome    status(ret)    online
+18:59:09.763  climate/node1    status(ret)    offline
+18:59:09.763  alarm/node1      status(ret)    offline
+18:59:09.763  lighting/node1   status(ret)    offline
+18:59:09.763  solar/node1      status(ret)    offline
+18:59:10.766  solar/node1      ONLINE         after 2.0 s offline
+18:59:10.769  solar/node1      reconnect_ms   2005
+18:59:10.795  alarm/node1      ONLINE         after 2.0 s offline
+18:59:10.799  climate/node1    ONLINE         after 2.0 s offline
+18:59:10.877  lighting/node1   ONLINE         after 2.1 s offline
+18:59:10.881  climate/node1    reconnect_ms   2109
+18:59:10.886  alarm/node1      reconnect_ms   2114
+18:59:10.902  lighting/node1   reconnect_ms   2128
+18:59:28.853  hub/smarthome    OFFLINE        
+18:59:30.013  solar/node1      OFFLINE        
+18:59:30.014  alarm/node1      OFFLINE        
+18:59:30.014  climate/node1    OFFLINE        
+18:59:30.014  lighting/node1   OFFLINE        
+18:59:30.019  watcher          disconnected   broker unreachable
+18:59:31.020  watcher          connected      
+18:59:31.020  hub/smarthome    status(ret)    online
+18:59:31.020  climate/node1    status(ret)    offline
+18:59:31.020  alarm/node1      status(ret)    offline
+18:59:31.020  lighting/node1   status(ret)    offline
+18:59:31.020  solar/node1      status(ret)    offline
+18:59:32.021  solar/node1      ONLINE         after 2.0 s offline
+18:59:32.024  solar/node1      reconnect_ms   2006
+18:59:32.069  alarm/node1      ONLINE         after 2.1 s offline
+18:59:32.069  climate/node1    ONLINE         after 2.1 s offline
+18:59:32.075  lighting/node1   ONLINE         after 2.1 s offline
+18:59:32.098  climate/node1    reconnect_ms   2073
+18:59:32.106  alarm/node1      reconnect_ms   2073
+18:59:32.107  lighting/node1   reconnect_ms   2075
+18:59:50.104  hub/smarthome    OFFLINE        
+18:59:51.345  solar/node1      OFFLINE        
+18:59:51.345  alarm/node1      OFFLINE        
+18:59:51.346  climate/node1    OFFLINE        
+18:59:51.346  lighting/node1   OFFLINE        
+18:59:51.350  watcher          disconnected   broker unreachable
+18:59:52.351  watcher          connected      
+18:59:52.352  hub/smarthome    status(ret)    online
+18:59:52.352  climate/node1    status(ret)    offline
+18:59:52.352  alarm/node1      status(ret)    offline
+18:59:52.352  lighting/node1   status(ret)    offline
+18:59:52.352  solar/node1      status(ret)    offline
+18:59:53.353  solar/node1      ONLINE         after 2.0 s offline
+18:59:53.357  solar/node1      reconnect_ms   2005
+18:59:53.392  climate/node1    ONLINE         after 2.0 s offline
+18:59:53.393  alarm/node1      ONLINE         after 2.0 s offline
+18:59:53.393  lighting/node1   ONLINE         after 2.0 s offline
+18:59:53.417  climate/node1    reconnect_ms   2051
+18:59:53.425  lighting/node1   reconnect_ms   2066
+18:59:53.427  alarm/node1      reconnect_ms   2066
+19:00:11.439  hub/smarthome    OFFLINE        
+19:00:12.212  solar/node1      OFFLINE        
+19:00:12.212  climate/node1    OFFLINE        
+19:00:12.212  alarm/node1      OFFLINE        
+19:00:12.212  lighting/node1   OFFLINE        
+19:00:12.218  watcher          disconnected   broker unreachable
+19:00:13.219  watcher          connected      
+19:00:13.219  hub/smarthome    status(ret)    online
+19:00:13.219  climate/node1    status(ret)    offline
+19:00:13.220  alarm/node1      status(ret)    offline
+19:00:13.220  lighting/node1   status(ret)    offline
+19:00:13.220  solar/node1      status(ret)    offline
+19:00:14.221  solar/node1      ONLINE         after 2.0 s offline
+19:00:14.224  solar/node1      reconnect_ms   2006
+19:00:14.276  lighting/node1   ONLINE         after 2.1 s offline
+19:00:14.282  alarm/node1      ONLINE         after 2.1 s offline
+19:00:14.286  climate/node1    ONLINE         after 2.1 s offline
+19:00:14.318  climate/node1    reconnect_ms   2085
+19:00:14.327  lighting/node1   reconnect_ms   2085
+19:00:14.329  alarm/node1      reconnect_ms   2095
+19:00:32.314  hub/smarthome    OFFLINE        
+19:00:33.164  solar/node1      OFFLINE        
+19:00:33.164  lighting/node1   OFFLINE        
+19:00:33.164  alarm/node1      OFFLINE        
+19:00:33.164  climate/node1    OFFLINE        
+19:00:33.169  watcher          disconnected   broker unreachable
+19:00:34.170  watcher          connected      
+19:00:34.170  hub/smarthome    status(ret)    online
+19:00:34.170  climate/node1    status(ret)    offline
+19:00:34.171  alarm/node1      status(ret)    offline
+19:00:34.171  lighting/node1   status(ret)    online
+19:00:34.171  solar/node1      status(ret)    offline
+19:00:35.173  solar/node1      ONLINE         after 2.0 s offline
+19:00:35.176  solar/node1      reconnect_ms   2006
+19:00:35.200  climate/node1    ONLINE         after 2.0 s offline
+19:00:35.203  alarm/node1      ONLINE         after 2.0 s offline
+19:00:35.253  alarm/node1      reconnect_ms   2064
+19:00:35.262  climate/node1    reconnect_ms   2085
+19:00:53.257  hub/smarthome    OFFLINE        
+19:00:53.687  lighting/node1   OFFLINE        
+19:00:53.687  solar/node1      OFFLINE        
+19:00:53.688  climate/node1    OFFLINE        
+19:00:53.688  alarm/node1      OFFLINE        
+19:00:53.694  watcher          disconnected   broker unreachable
+19:00:54.695  watcher          connected      
+19:00:54.695  hub/smarthome    status(ret)    online
+19:00:54.696  climate/node1    status(ret)    offline
+19:00:54.696  alarm/node1      status(ret)    offline
+19:00:54.696  lighting/node1   status(ret)    offline
+19:00:54.696  solar/node1      status(ret)    offline
+19:00:55.698  solar/node1      ONLINE         after 2.0 s offline
+19:00:55.701  solar/node1      reconnect_ms   2005
+19:00:55.742  climate/node1    ONLINE         after 2.1 s offline
+19:00:55.743  alarm/node1      ONLINE         after 2.1 s offline
+19:00:55.756  lighting/node1   ONLINE         after 2.1 s offline
+19:00:55.765  climate/node1    reconnect_ms   2061
+19:00:55.770  alarm/node1      reconnect_ms   2061
+19:00:55.789  lighting/node1   reconnect_ms   2084
+19:01:13.785  hub/smarthome    OFFLINE        
+19:01:14.943  solar/node1      OFFLINE        
+19:01:14.943  climate/node1    OFFLINE        
+19:01:14.944  alarm/node1      OFFLINE        
+19:01:14.944  lighting/node1   OFFLINE        
+19:01:14.949  watcher          disconnected   broker unreachable
+19:01:15.949  watcher          connected      
+19:01:15.950  hub/smarthome    status(ret)    online
+19:01:15.950  climate/node1    status(ret)    offline
+19:01:15.950  alarm/node1      status(ret)    offline
+19:01:15.950  lighting/node1   status(ret)    offline
+19:01:15.950  solar/node1      status(ret)    offline
+19:01:16.951  solar/node1      ONLINE         after 2.0 s offline
+19:01:16.954  solar/node1      reconnect_ms   2006
+19:01:16.984  lighting/node1   ONLINE         after 2.0 s offline
+19:01:16.987  climate/node1    ONLINE         after 2.0 s offline
+19:01:16.987  alarm/node1      ONLINE         after 2.0 s offline
+19:01:17.033  alarm/node1      reconnect_ms   2059
+19:01:17.037  climate/node1    reconnect_ms   2062
+19:01:17.037  lighting/node1   reconnect_ms   2064
+19:01:40.031  climate/node1    OFFLINE        
+19:01:40.074  climate/node1    ONLINE         after 0.0 s offline
+19:01:40.099  climate/node1    reconnect_ms   63
+19:02:00.058  alarm/node1      OFFLINE        
+19:02:00.092  alarm/node1      ONLINE         after 0.0 s offline
+19:02:00.122  alarm/node1      reconnect_ms   73
+19:02:20.043  lighting/node1   OFFLINE        
+19:02:20.065  lighting/node1   ONLINE         after 0.0 s offline
+19:02:20.110  lighting/node1   reconnect_ms   55
+19:02:40.061  climate/node1    OFFLINE        
+19:02:40.084  climate/node1    ONLINE         after 0.0 s offline
+19:02:40.115  climate/node1    reconnect_ms   58
+19:03:00.055  alarm/node1      OFFLINE        
+19:03:00.095  alarm/node1      ONLINE         after 0.0 s offline
+19:03:00.116  alarm/node1      reconnect_ms   56
+19:03:20.060  lighting/node1   OFFLINE        
+19:03:20.140  lighting/node1   ONLINE         after 0.1 s offline
+19:03:20.164  lighting/node1   reconnect_ms   98
+19:03:40.067  climate/node1    OFFLINE        
+19:03:40.091  climate/node1    ONLINE         after 0.0 s offline
+19:03:40.119  climate/node1    reconnect_ms   43
+19:04:00.075  alarm/node1      OFFLINE        
+19:04:00.109  alarm/node1      ONLINE         after 0.0 s offline
+19:04:00.162  alarm/node1      reconnect_ms   66
+19:04:20.078  lighting/node1   OFFLINE        
+19:04:20.129  lighting/node1   ONLINE         after 0.1 s offline
+19:04:20.157  lighting/node1   reconnect_ms   69
+19:04:40.092  climate/node1    OFFLINE        
+19:04:40.114  climate/node1    ONLINE         after 0.0 s offline
+19:04:40.196  climate/node1    reconnect_ms   97
+19:05:00.091  alarm/node1      OFFLINE        
+19:05:00.144  alarm/node1      ONLINE         after 0.1 s offline
+19:05:00.180  alarm/node1      reconnect_ms   82
+19:05:20.113  lighting/node1   OFFLINE        
+19:05:20.140  lighting/node1   ONLINE         after 0.0 s offline
+19:05:20.164  lighting/node1   reconnect_ms   63
+19:05:40.104  climate/node1    OFFLINE        
+19:05:40.133  climate/node1    ONLINE         after 0.0 s offline
+19:05:40.153  climate/node1    reconnect_ms   45
+19:06:00.114  alarm/node1      OFFLINE        
+19:06:00.138  alarm/node1      ONLINE         after 0.0 s offline
+19:06:00.170  alarm/node1      reconnect_ms   50
+19:06:20.118  lighting/node1   OFFLINE        
+19:06:20.154  lighting/node1   ONLINE         after 0.0 s offline
+19:06:20.195  lighting/node1   reconnect_ms   77
+19:06:40.123  climate/node1    OFFLINE        
+19:06:40.152  climate/node1    ONLINE         after 0.0 s offline
+19:06:40.187  climate/node1    reconnect_ms   42
+19:07:00.130  alarm/node1      OFFLINE        
+19:07:00.177  alarm/node1      ONLINE         after 0.0 s offline
+19:07:00.201  alarm/node1      reconnect_ms   69
+19:07:20.135  lighting/node1   OFFLINE        
+19:07:20.165  lighting/node1   ONLINE         after 0.0 s offline
+19:07:20.198  lighting/node1   reconnect_ms   58
+19:07:40.148  climate/node1    OFFLINE        
+19:07:40.168  climate/node1    ONLINE         after 0.0 s offline
+19:07:40.202  climate/node1    reconnect_ms   59
+19:08:00.164  alarm/node1      OFFLINE        
+19:08:00.200  alarm/node1      ONLINE         after 0.0 s offline
+19:08:00.229  alarm/node1      reconnect_ms   79
+19:08:20.158  lighting/node1   OFFLINE        
+19:08:20.186  lighting/node1   ONLINE         after 0.0 s offline
+19:08:20.234  lighting/node1   reconnect_ms   57
+19:08:40.162  climate/node1    OFFLINE        
+19:08:40.197  climate/node1    ONLINE         after 0.0 s offline
+19:08:40.238  climate/node1    reconnect_ms   73
+19:09:00.170  alarm/node1      OFFLINE        
+19:09:00.195  alarm/node1      ONLINE         after 0.0 s offline
+19:09:00.224  alarm/node1      reconnect_ms   50
+19:09:20.178  lighting/node1   OFFLINE        
+19:09:20.211  lighting/node1   ONLINE         after 0.0 s offline
+19:09:20.258  lighting/node1   reconnect_ms   77
+19:09:40.178  climate/node1    OFFLINE        
+19:09:40.210  climate/node1    ONLINE         after 0.0 s offline
+19:09:40.250  climate/node1    reconnect_ms   68
+19:10:00.182  alarm/node1      OFFLINE        
+19:10:00.221  alarm/node1      ONLINE         after 0.0 s offline
+19:10:00.253  alarm/node1      reconnect_ms   66
+19:10:20.190  lighting/node1   OFFLINE        
+19:10:20.221  lighting/node1   ONLINE         after 0.0 s offline
+19:10:20.260  lighting/node1   reconnect_ms   62
+19:10:40.204  climate/node1    OFFLINE        
+19:10:40.242  climate/node1    ONLINE         after 0.0 s offline
+19:10:40.270  climate/node1    reconnect_ms   67
+19:11:00.214  alarm/node1      OFFLINE        
+19:11:00.238  alarm/node1      ONLINE         after 0.0 s offline
+19:11:00.273  alarm/node1      reconnect_ms   61
+19:11:20.205  lighting/node1   OFFLINE        
+19:11:20.255  lighting/node1   ONLINE         after 0.1 s offline
+19:11:20.290  lighting/node1   reconnect_ms   79
+19:14:30.025  alarm/node1      OFFLINE        
+19:14:33.028  climate/node1    OFFLINE        
+19:14:33.028  lighting/node1   OFFLINE        
+19:14:41.080  solar/node1      OFFLINE        
+19:15:39.998  solar/node1      ONLINE         after 58.9 s offline
+19:15:39.001  solar/node1      reconnect_ms   78005
+19:15:47.025  lighting/node1   ONLINE         after 74.0 s offline
+19:15:47.061  lighting/node1   reconnect_ms   85807
+19:15:47.061  alarm/node1      ONLINE         after 77.0 s offline
+19:15:47.109  alarm/node1      reconnect_ms   85842
+19:15:47.160  climate/node1    ONLINE         after 74.1 s offline
+19:15:47.183  climate/node1    reconnect_ms   85936
+19:20:40.076  lighting/node1   OFFLINE        
+19:20:40.076  alarm/node1      OFFLINE        
+19:20:40.076  climate/node1    OFFLINE        
+19:20:45.024  solar/node1      OFFLINE        
+19:21:59.307  climate/node1    ONLINE         after 79.2 s offline
+19:21:59.322  alarm/node1      ONLINE         after 79.2 s offline
+19:21:59.341  climate/node1    reconnect_ms   93512
+19:21:59.351  alarm/node1      reconnect_ms   93531
+19:21:59.361  lighting/node1   ONLINE         after 79.3 s offline
+19:21:59.395  lighting/node1   reconnect_ms   93574
+19:22:00.930  solar/node1      ONLINE         after 75.9 s offline
+19:22:00.933  solar/node1      reconnect_ms   94007
+19:23:02.099  climate/node1    OFFLINE        
+19:23:02.100  alarm/node1      OFFLINE        
+19:23:02.100  lighting/node1   OFFLINE        
+19:23:13.012  solar/node1      OFFLINE        
+19:24:08.602  climate/node1    ONLINE         after 66.5 s offline
+19:24:08.636  climate/node1    reconnect_ms   75630
+19:24:08.641  lighting/node1   ONLINE         after 66.5 s offline
+19:24:08.671  alarm/node1      ONLINE         after 66.6 s offline
+19:24:08.673  lighting/node1   reconnect_ms   75665
+19:24:08.698  alarm/node1      reconnect_ms   75694
+19:24:13.425  solar/node1      ONLINE         after 60.4 s offline
+19:24:13.428  solar/node1      reconnect_ms   78005
+19:26:11.045  climate/node1    OFFLINE        
+19:26:11.045  lighting/node1   OFFLINE        
+19:26:11.045  alarm/node1      OFFLINE        
+19:26:25.060  solar/node1      OFFLINE        
+19:28:25.628  lighting/node1   ONLINE         after 134.6 s offline
+19:28:25.630  climate/node1    ONLINE         after 134.6 s offline
+19:28:25.630  alarm/node1      ONLINE         after 134.6 s offline
+19:28:25.661  lighting/node1   reconnect_ms   140801
+19:28:25.665  alarm/node1      reconnect_ms   140809
+19:28:25.678  climate/node1    reconnect_ms   140813
+19:28:28.262  solar/node1      ONLINE         after 123.2 s offline
+19:28:28.265  solar/node1      reconnect_ms   142010
+19:29:48.045  alarm/node1      OFFLINE        
+19:29:48.045  lighting/node1   OFFLINE        
+19:29:48.045  climate/node1    OFFLINE        
+19:29:56.054  solar/node1      OFFLINE        
+19:30:54.374  solar/node1      ONLINE         after 58.3 s offline
+19:30:54.377  solar/node1      reconnect_ms   78009
+19:31:00.042  lighting/node1   ONLINE         after 72.0 s offline
+19:31:00.082  lighting/node1   reconnect_ms   84109
+19:31:00.133  alarm/node1      ONLINE         after 72.1 s offline
+19:31:00.166  alarm/node1      reconnect_ms   84198
+19:31:00.169  climate/node1    ONLINE         after 72.1 s offline
+19:31:00.213  climate/node1    reconnect_ms   84230
+19:31:43.055  lighting/node1   OFFLINE        
+19:31:43.055  alarm/node1      OFFLINE        
+19:31:43.055  climate/node1    OFFLINE        
+19:31:53.006  solar/node1      OFFLINE        
+19:32:49.804  alarm/node1      ONLINE         after 66.7 s offline
+19:32:49.853  alarm/node1      reconnect_ms   76073
+19:32:52.674  solar/node1      ONLINE         after 59.7 s offline
+19:32:52.678  solar/node1      reconnect_ms   78010
+19:33:02.675  climate/node1    ONLINE         after 79.6 s offline
+19:33:02.706  climate/node1    reconnect_ms   88934
+19:33:02.782  lighting/node1   ONLINE         after 79.7 s offline
+19:33:02.806  lighting/node1   reconnect_ms   89030
+19:34:22.041  alarm/node1      OFFLINE        
+19:34:25.045  climate/node1    OFFLINE        
+19:34:25.045  lighting/node1   OFFLINE        
+19:34:32.039  solar/node1      OFFLINE        
+19:35:31.252  solar/node1      ONLINE         after 59.2 s offline
+19:35:31.255  solar/node1      reconnect_ms   78008
+19:35:37.927  lighting/node1   ONLINE         after 72.9 s offline
+19:35:37.951  lighting/node1   reconnect_ms   86509
+19:35:38.009  alarm/node1      ONLINE         after 76.0 s offline
+19:35:38.047  climate/node1    ONLINE         after 73.0 s offline
+19:35:38.048  alarm/node1      reconnect_ms   86649
+19:35:38.081  climate/node1    reconnect_ms   86678
+19:39:11.091  lighting/node1   OFFLINE        
+19:39:11.092  alarm/node1      OFFLINE        
+19:39:11.092  climate/node1    OFFLINE        
+19:39:18.043  solar/node1      OFFLINE        
+19:40:28.035  alarm/node1      ONLINE         after 76.9 s offline
+19:40:28.058  alarm/node1      reconnect_ms   90675
+19:40:28.130  lighting/node1   ONLINE         after 77.0 s offline
+19:40:28.161  climate/node1    ONLINE         after 77.1 s offline
+19:40:28.162  lighting/node1   reconnect_ms   90778
+19:40:28.205  climate/node1    reconnect_ms   90819
+19:40:33.217  solar/node1      ONLINE         after 75.2 s offline
+19:40:33.220  solar/node1      reconnect_ms   94011
+19:41:21.067  alarm/node1      OFFLINE        
+19:41:21.067  lighting/node1   OFFLINE        
+19:41:21.067  climate/node1    OFFLINE        
+19:41:31.020  solar/node1      OFFLINE        
+19:42:30.297  solar/node1      ONLINE         after 59.3 s offline
+19:42:30.300  solar/node1      reconnect_ms   78009
+19:42:36.499  alarm/node1      ONLINE         after 75.4 s offline
+19:42:36.542  alarm/node1      reconnect_ms   85904
+19:42:36.563  lighting/node1   ONLINE         after 75.5 s offline
+19:42:36.592  lighting/node1   reconnect_ms   85951
+19:42:36.608  climate/node1    ONLINE         after 75.5 s offline
+19:42:36.667  climate/node1    reconnect_ms   86030
+19:44:39.086  alarm/node1      OFFLINE        
+19:44:39.086  lighting/node1   OFFLINE        
+19:44:39.086  climate/node1    OFFLINE        
+19:44:53.001  solar/node1      OFFLINE        
+19:45:48.325  lighting/node1   ONLINE         after 69.2 s offline
+19:45:48.338  alarm/node1      ONLINE         after 69.3 s offline
+19:45:48.347  lighting/node1   reconnect_ms   73855
+19:45:48.362  alarm/node1      reconnect_ms   73872
+19:45:53.919  solar/node1      ONLINE         after 59.9 s offline
+19:45:53.922  solar/node1      reconnect_ms   78008
+19:45:54.553  climate/node1    ONLINE         after 75.5 s offline
+19:45:54.594  climate/node1    reconnect_ms   80093
+19:48:07.067  climate/node1    OFFLINE        
+19:48:11.072  alarm/node1      OFFLINE        
+19:48:11.072  lighting/node1   OFFLINE        
+19:48:23.085  solar/node1      OFFLINE        
+19:49:20.582  climate/node1    ONLINE         after 73.5 s offline
+19:49:20.609  alarm/node1      ONLINE         after 69.5 s offline
+19:49:20.624  climate/node1    reconnect_ms   78154
+19:49:20.646  alarm/node1      reconnect_ms   78203
+19:49:20.650  lighting/node1   ONLINE         after 69.6 s offline
+19:49:20.687  lighting/node1   reconnect_ms   78239
+19:49:21.588  solar/node1      ONLINE         after 58.5 s offline
+19:49:21.592  solar/node1      reconnect_ms   78010

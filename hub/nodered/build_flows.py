@@ -23,7 +23,7 @@ def add(**n):
     return n["id"]
 
 
-BROKER = add(type="mqtt-broker", name="jarvis broker", broker="localhost", port="1883",
+BROKER = add(type="mqtt-broker", name="smarthome broker", broker="localhost", port="1883",
              clientid="", autoConnect=True, usetls=False, protocolVersion="4", keepalive="30",
              cleansession=True, autoUnsubscribe=True,
              birthTopic="", closeTopic="", willTopic="")
@@ -129,7 +129,7 @@ tab("Overview")
 g_nodes = group("Overview", "Node status", 4)
 for i, sub in enumerate(["climate", "alarm", "lighting", "solar"]):
     show("Overview", f"home/{sub}/node1/status", g_nodes, sub.capitalize(), i + 1)
-show("Overview", "home/hub/jarvis/status", g_nodes, "Hub services", 5)
+show("Overview", "home/hub/smarthome/status", g_nodes, "Hub services", 5)
 g_quick = group("Overview", "At a glance", 4)
 show("Overview", "home/alarm/node1/state/mode", g_quick, "Alarm", 1)
 button("Overview", g_quick, "Arm", 2, "armed", "home/alarm/node1/cmd/mode")
@@ -150,7 +150,7 @@ list.unshift({time: new Date().toLocaleTimeString(), type: a.type, message: a.me
 context.set('alerts', list.slice(0, 5));
 msg.payload = list.slice(0, 5);
 return msg;""", [alert_tbl])
-mqtt_in("Overview", "home/hub/jarvis/event/alert", [keep_alerts])
+mqtt_in("Overview", "home/hub/smarthome/event/alert", [keep_alerts])
 
 # ---------------- Climate ----------------
 tab("Climate")
@@ -215,7 +215,7 @@ g_act = group("Alarm", "Actions", 6)
 button("Alarm", g_act, "Arm", 1, "armed", "home/alarm/node1/cmd/mode")
 button("Alarm", g_act, "Disarm", 2, "disarmed", "home/alarm/node1/cmd/mode")
 button("Alarm", g_act, "Silence buzzer", 3, "1", "home/alarm/node1/cmd/silence")
-button("Alarm", g_act, "Send test alert", 4, "dashboard", "home/hub/jarvis/cmd/test_alert")
+button("Alarm", g_act, "Send test alert", 4, "dashboard", "home/hub/smarthome/cmd/test_alert")
 g_log = group("Alarm", "Event log", 12)
 ev_tbl = widget("Alarm", "ui-table", g_log, col=2, label="", order=1, width="0", height="0",
                 maxrows=10, passthru=False, autocols=True, showSearch=False, deselect=True,
@@ -334,6 +334,17 @@ mqtt_in("System", "home/+/+/status", [agg])
 mqtt_in("System", "home/+/+/tele/uptime_s", [agg])
 mqtt_in("System", "home/+/+/tele/rssi_dbm", [agg])
 mqtt_in("System", "home/+/+/tele/free_heap", [agg])
+
+# ---------------- Voice (Overview page, added last so earlier node ids stay the same) ----------------
+g_voice = group("Overview", "Voice", 4)
+show("Overview", "home/voice/smarthome/event/heard", g_voice, "Last heard", 1)
+v_int = text("Overview", g_voice, "Last command", 2)
+fmt_intent = func("Overview", "format intent", """
+const p = typeof msg.payload === 'string' ? JSON.parse(msg.payload) : msg.payload;
+const what = p.action ? p.action.replace(/_/g, ' ') + (p.value !== null ? ' ' + p.value : '') : 'not a command';
+msg.payload = what + ': ' + p.result + (p.result === 'rejected' ? '' : ' (' + p.latency_ms + ' ms)');
+return msg;""", [v_int])
+mqtt_in("Overview", "home/voice/smarthome/event/intent", [fmt_intent])
 
 json.dump(nodes, open("flows_minimal.json", "w"), indent=1)
 print(f"{len(nodes)} nodes written to flows_minimal.json")

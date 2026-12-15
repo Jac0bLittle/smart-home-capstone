@@ -4,13 +4,13 @@
 Rules follow Device Configuration Sheet 6.1. The nodes decide locally when
 the alarm is triggered or the heater is cut off (so they work if the hub is
 down); this service only notifies people and records each alert on
-home/hub/jarvis/event/alert.
+home/hub/smarthome/event/alert.
 
   Intruder   home/alarm/node1/state/mode == triggered       -> push + email
   Gas        home/alarm/node1/state/gas == 1                -> push + email
   Offline    any home/+/+/status == offline for > 60 s      -> push
   Over-temp  home/climate/node1/event/heater_cutoff         -> push
-  Test       home/hub/jarvis/cmd/test_alert                 -> push + email
+  Test       home/hub/smarthome/cmd/test_alert                 -> push + email
 
 Each alert type has a 5-minute cooldown (sheet 6.1); repeats inside the
 window are logged but not re-sent. Set DRY_RUN=1 to print instead of send.
@@ -37,8 +37,8 @@ SMTP_USER = os.environ.get("SMTP_USER", "")
 SMTP_PASS = os.environ.get("SMTP_PASS", "")
 EMAIL_TO = [a.strip() for a in os.environ.get("EMAIL_TO", "").split(",") if a.strip()]
 
-HUB_STATUS = "home/hub/jarvis/status"
-ALERT_TOPIC = "home/hub/jarvis/event/alert"
+HUB_STATUS = "home/hub/smarthome/status"
+ALERT_TOPIC = "home/hub/smarthome/event/alert"
 
 
 def log(msg):
@@ -128,7 +128,7 @@ class Alerter:
         elif topic == "home/climate/node1/event/heater_cutoff":
             self.alert("Heater cutoff", "climate", f"Climate node shut the heater off: {payload}",
                        email=False, urgent=False, t_trigger=t)
-        elif topic == "home/hub/jarvis/cmd/test_alert":
+        elif topic == "home/hub/smarthome/cmd/test_alert":
             self.alert("Test alert", "hub", f"Test alert requested ({payload or 'no note'}).", t_trigger=t)
         elif len(parts) == 4 and parts[3] == "status" and parts[1] != "hub":
             self.track_status(topic, parts[1], payload)
@@ -155,7 +155,7 @@ def main():
     def on_connect(c, userdata, flags, *rest):
         log(f"connected: {rest[0] if rest else 0}")
         c.subscribe([("home/+/+/status", 1), ("home/alarm/node1/state/#", 1),
-                     ("home/climate/node1/event/#", 1), ("home/hub/jarvis/cmd/#", 1)])
+                     ("home/climate/node1/event/#", 1), ("home/hub/smarthome/cmd/#", 1)])
         c.publish(HUB_STATUS, "online", qos=1, retain=True)
 
     client.on_connect = on_connect

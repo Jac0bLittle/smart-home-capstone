@@ -7,8 +7,8 @@ ENEE capstone, UTC. An ESP32 and Raspberry Pi 5 redesign of the 2019 myRIO/LabVI
 ## How it fits together
 
 Four ESP32 nodes (climate, alarm, lighting, solar tracker) talk over Wi-Fi to the hub, a Raspberry Pi 5
-named `jarvis`. The hub runs a Mosquitto MQTT broker (one login per node) and Node-RED with
-FlowFuse Dashboard 2.0 at `http://jarvis.local:1880/dashboard`.
+named `smarthome`. The hub runs a Mosquitto MQTT broker (one login per node) and Node-RED with
+FlowFuse Dashboard 2.0 at `http://smarthome.local:1880/dashboard`.
 A voice interface on the hub (USB speakerphone, offline speech recognition) controls the lights,
 alarm arming and climate setpoint over the same MQTT topics. See `hub/voice/README.md`.
 

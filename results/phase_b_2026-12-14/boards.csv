@@ -1,0 +1,5 @@
+node,com_port,mac,chip,upload_without_boot,boot_to_mqtt_ms,rssi_dbm,free_heap_b,notes
+climate,COM7,8c:94:df:f3:01:18,ESP32-D0WD-V3 rev3.1,yes,583,-30,245708,no sensors wired yet (SHT40/BME680 sim)
+alarm,COM8,b4:a6:4a:77:60:3c,ESP32-D0WD-V3 rev3.1,yes,588,-24,249252,no sensors wired yet
+lighting,COM9,4c:eb:d6:35:3e:64,ESP32-D0WD-V3 rev3.1,yes,586,-20,243916,no sensors wired yet (BH1750 sim)
+solar,virtual (Pi),n/a,native build,n/a,n/a,-55 (fixed in native HAL),200000 (fixed),waiting for 4th ESP32

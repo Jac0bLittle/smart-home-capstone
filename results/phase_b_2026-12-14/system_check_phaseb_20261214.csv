@@ -1,0 +1,51 @@
+node,check,result,detail
+climate,node online,PASS,
+climate,ping/pong (50 ms),PASS,
+climate,below band turns heater on: 20.0 C -> heater 1,PASS,heater=1
+climate,inside +/-0.5 band keeps it on: 22.3 C -> heater 1,PASS,heater=1
+climate,above band turns it off: 22.6 C -> heater 0,PASS,heater=0
+climate,inside band keeps it off: 21.8 C -> heater 0,PASS,heater=0
+climate,below band again turns it on: 21.4 C -> heater 1,PASS,heater=1
+climate,fan on above setpoint +1.5 C,PASS,
+climate,over-temp (41 C) publishes heater_cutoff,PASS,got over_temp
+climate,hub sends over-temp alert,PASS,
+climate,out-of-range setpoint (35) rejected,PASS,
+climate,setpoint 23.5 accepted,PASS,
+climate,manual mode: heater command works,PASS,
+alarm,node online,PASS,
+alarm,ping/pong (50 ms),PASS,
+alarm,arm command -> state armed,PASS,
+alarm,motion event published,PASS,
+alarm,one detection alone does not trigger,PASS,
+alarm,door open is published,PASS,
+alarm,second detection triggers the alarm,PASS,
+alarm,buzzer on,PASS,
+alarm,hub sends intruder alert,PASS,
+alarm,alert record has push_ms,PASS,"{""type"": ""Intruder"", ""source"": ""alarm"", ""message"": ""Alarm triggered: two detections while armed (door and/or motion)."", ""channels"": [], ""push_ms"": 0}"
+alarm,silence turns buzzer off,PASS,
+alarm,disarm,PASS,
+alarm,gas over threshold (3 samples) -> state/gas 1,PASS,
+alarm,hub sends gas alert,PASS,
+alarm,gas clears -> state/gas 0,PASS,
+lighting,node online,PASS,
+lighting,ping/pong (50 ms),PASS,
+lighting,bright room: light off,PASS,0
+lighting,lux change >10% published early,PASS,
+lighting,dark but no motion: stays off,PASS,
+lighting,dark + motion: light on,PASS,
+lighting,bright again: light off,PASS,
+lighting,power command switches to manual,PASS,
+lighting,manual power on,PASS,
+lighting,brightness 40,PASS,
+lighting,color #FF8800,PASS,
+solar,node online,PASS,
+solar,ping/pong (50 ms),PASS,
+solar,tracks sun to pan ~150,PASS,149
+solar,tracks sun to tilt ~70,PASS,69
+solar,holds still inside the dead band,PASS,
+solar,stops at travel limit (170),PASS,170
+solar,power telemetry (tracked vs fixed),PASS,498 vs 43
+solar,low light -> event/low_light 1 (10 s),PASS,
+solar,park -> pan 90,PASS,90
+solar,manual pan 30,PASS,
+solar,manual angle switches mode to manual,PASS,
