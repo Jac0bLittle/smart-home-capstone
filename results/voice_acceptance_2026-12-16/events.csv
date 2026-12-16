@@ -1,0 +1,181 @@
+time,kind,topic,payload
+2026-12-16T10:46:23-05:00,cmd,home/lighting/node1/cmd/power,1
+2026-12-16T10:46:23-05:00,state_change,home/lighting/node1/state/mode,manual
+2026-12-16T10:46:23-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:46:23-05:00,state_change,home/lighting/node1/state/power,1
+2026-12-16T10:46:23-05:00,heard,home/voice/smarthome/event/heard,turn on the lights
+2026-12-16T10:46:23-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn on the lights"",""action"":""lights_on"",""value"":null,""result"":""ok"",""reply"":""The lights are on."",""latency_ms"":25}"
+2026-12-16T10:46:30-05:00,cmd,home/lighting/node1/cmd/brightness,30
+2026-12-16T10:46:30-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:46:30-05:00,state_change,home/lighting/node1/state/brightness,30
+2026-12-16T10:46:30-05:00,heard,home/voice/smarthome/event/heard,dim the lights to thirty percent
+2026-12-16T10:46:30-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""dim the lights to thirty percent"",""action"":""lights_brightness"",""value"":30,""result"":""ok"",""reply"":""The lights are at 30 percent."",""latency_ms"":26}"
+2026-12-16T10:46:36-05:00,cmd,home/lighting/node1/cmd/brightness,80
+2026-12-16T10:46:36-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:46:37-05:00,state_change,home/lighting/node1/state/brightness,80
+2026-12-16T10:46:37-05:00,heard,home/voice/smarthome/event/heard,brighten the lights to eighty percent
+2026-12-16T10:46:37-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""brighten the lights to eighty percent"",""action"":""lights_brightness"",""value"":80,""result"":""ok"",""reply"":""The lights are at 80 percent."",""latency_ms"":17}"
+2026-12-16T10:46:42-05:00,cmd,home/lighting/node1/cmd/color,#FF0000
+2026-12-16T10:46:42-05:00,state_change,home/lighting/node1/state/color,#FF0000
+2026-12-16T10:46:42-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:46:42-05:00,heard,home/voice/smarthome/event/heard,turn the lights red
+2026-12-16T10:46:42-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the lights red"",""action"":""lights_color"",""value"":""#FF0000"",""result"":""ok"",""reply"":""The lights are red."",""latency_ms"":15}"
+2026-12-16T10:46:46-05:00,cmd,home/lighting/node1/cmd/color,#00FF00
+2026-12-16T10:46:46-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:46:46-05:00,state_change,home/lighting/node1/state/color,#00FF00
+2026-12-16T10:46:46-05:00,heard,home/voice/smarthome/event/heard,turn the lights green
+2026-12-16T10:46:46-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the lights green"",""action"":""lights_color"",""value"":""#00FF00"",""result"":""ok"",""reply"":""The lights are green."",""latency_ms"":28}"
+2026-12-16T10:46:55-05:00,cmd,home/lighting/node1/cmd/color,#0000FF
+2026-12-16T10:46:55-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:46:55-05:00,state_change,home/lighting/node1/state/color,#0000FF
+2026-12-16T10:46:55-05:00,heard,home/voice/smarthome/event/heard,turn the lights blue
+2026-12-16T10:46:55-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the lights blue"",""action"":""lights_color"",""value"":""#0000FF"",""result"":""ok"",""reply"":""The lights are blue."",""latency_ms"":24}"
+2026-12-16T10:47:01-05:00,cmd,home/lighting/node1/cmd/color,#FFB46B
+2026-12-16T10:47:01-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:47:01-05:00,state_change,home/lighting/node1/state/color,#FFB46B
+2026-12-16T10:47:01-05:00,heard,home/voice/smarthome/event/heard,make the lights warm white
+2026-12-16T10:47:01-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""make the lights warm white"",""action"":""lights_color"",""value"":""#FFB46B"",""result"":""ok"",""reply"":""The lights are warm."",""latency_ms"":21}"
+2026-12-16T10:47:07-05:00,cmd,home/lighting/node1/cmd/color,#FFFFFF
+2026-12-16T10:47:07-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:47:07-05:00,state_change,home/lighting/node1/state/color,#FFFFFF
+2026-12-16T10:47:07-05:00,heard,home/voice/smarthome/event/heard,turn the lights white
+2026-12-16T10:47:07-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the lights white"",""action"":""lights_color"",""value"":""#FFFFFF"",""result"":""ok"",""reply"":""The lights are white."",""latency_ms"":17}"
+2026-12-16T10:47:13-05:00,cmd,home/lighting/node1/cmd/brightness,50
+2026-12-16T10:47:13-05:00,state_change,home/lighting/node1/state/brightness,50
+2026-12-16T10:47:13-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:47:13-05:00,heard,home/voice/smarthome/event/heard,set brightness to fifty percent
+2026-12-16T10:47:13-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set brightness to fifty percent"",""action"":""lights_brightness"",""value"":50,""result"":""ok"",""reply"":""The lights are at 50 percent."",""latency_ms"":24}"
+2026-12-16T10:47:19-05:00,cmd,home/lighting/node1/cmd/mode,auto
+2026-12-16T10:47:19-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:47:19-05:00,state_change,home/lighting/node1/state/mode,auto
+2026-12-16T10:47:19-05:00,heard,home/voice/smarthome/event/heard,put the lights on auto
+2026-12-16T10:47:19-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""put the lights on auto"",""action"":""lights_auto"",""value"":null,""result"":""ok"",""reply"":""The lights are on automatic."",""latency_ms"":13}"
+2026-12-16T10:47:19-05:00,state_change,home/lighting/node1/state/power,0
+2026-12-16T10:47:25-05:00,cmd,home/lighting/node1/cmd/power,0
+2026-12-16T10:47:25-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:47:25-05:00,state_change,home/lighting/node1/state/mode,manual
+2026-12-16T10:47:25-05:00,heard,home/voice/smarthome/event/heard,turn the lights off
+2026-12-16T10:47:25-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the lights off"",""action"":""lights_off"",""value"":null,""result"":""ok"",""reply"":""The lights are off."",""latency_ms"":49}"
+2026-12-16T10:47:31-05:00,cmd,home/climate/node1/cmd/setpoint_c,22
+2026-12-16T10:47:31-05:00,cmd,home/climate/node1/cmd/publish_all,voice
+2026-12-16T10:47:31-05:00,heard,home/voice/smarthome/event/heard,set the temperature to twenty two degrees
+2026-12-16T10:47:31-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set the temperature to twenty two degrees"",""action"":""temperature_set"",""value"":22,""result"":""ok"",""reply"":""The setpoint is 22 degrees Celsius."",""latency_ms"":12}"
+2026-12-16T10:47:54-05:00,heard,home/voice/smarthome/event/heard,what is the temperature
+2026-12-16T10:47:54-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""what is the temperature"",""action"":""temperature_read"",""value"":null,""result"":""ok"",""reply"":""The temperature is 22.8 degrees Celsius."",""latency_ms"":0}"
+2026-12-16T10:48:03-05:00,cmd,home/climate/node1/cmd/mode,off
+2026-12-16T10:48:03-05:00,cmd,home/climate/node1/cmd/publish_all,voice
+2026-12-16T10:48:03-05:00,state_change,home/climate/node1/state/mode,off
+2026-12-16T10:48:03-05:00,heard,home/voice/smarthome/event/heard,turn the climate off
+2026-12-16T10:48:03-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the climate off"",""action"":""climate_off"",""value"":null,""result"":""ok"",""reply"":""The climate is off."",""latency_ms"":13}"
+2026-12-16T10:48:09-05:00,cmd,home/climate/node1/cmd/mode,auto
+2026-12-16T10:48:09-05:00,state_change,home/climate/node1/state/mode,auto
+2026-12-16T10:48:09-05:00,cmd,home/climate/node1/cmd/publish_all,voice
+2026-12-16T10:48:09-05:00,heard,home/voice/smarthome/event/heard,put the climate on auto
+2026-12-16T10:48:09-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""put the climate on auto"",""action"":""climate_auto"",""value"":null,""result"":""ok"",""reply"":""The climate is on automatic."",""latency_ms"":19}"
+2026-12-16T10:48:15-05:00,cmd,home/solar/node1/cmd/mode,park
+2026-12-16T10:48:15-05:00,cmd,home/solar/node1/cmd/publish_all,voice
+2026-12-16T10:48:15-05:00,state_change,home/solar/node1/state/mode,park
+2026-12-16T10:48:15-05:00,heard,home/voice/smarthome/event/heard,park the solar panel
+2026-12-16T10:48:15-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""park the solar panel"",""action"":""solar_park"",""value"":null,""result"":""ok"",""reply"":""The solar panel is parked."",""latency_ms"":1}"
+2026-12-16T10:48:20-05:00,cmd,home/solar/node1/cmd/mode,track
+2026-12-16T10:48:20-05:00,cmd,home/solar/node1/cmd/publish_all,voice
+2026-12-16T10:48:20-05:00,state_change,home/solar/node1/state/mode,track
+2026-12-16T10:48:20-05:00,heard,home/voice/smarthome/event/heard,track the sun
+2026-12-16T10:48:20-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""track the sun"",""action"":""solar_track"",""value"":null,""result"":""ok"",""reply"":""The solar panel is tracking the sun."",""latency_ms"":2}"
+2026-12-16T10:48:26-05:00,cmd,home/alarm/node1/cmd/mode,armed
+2026-12-16T10:48:26-05:00,cmd,home/alarm/node1/cmd/publish_all,voice
+2026-12-16T10:48:26-05:00,state_change,home/alarm/node1/state/mode,armed
+2026-12-16T10:48:26-05:00,heard,home/voice/smarthome/event/heard,arm the alarm
+2026-12-16T10:48:26-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""arm the alarm"",""action"":""alarm_arm"",""value"":null,""result"":""ok"",""reply"":""The alarm is armed."",""latency_ms"":17}"
+2026-12-16T10:49:35-05:00,cmd,home/alarm/node1/cmd/mode,disarmed
+2026-12-16T10:49:35-05:00,state_change,home/alarm/node1/state/mode,disarmed
+2026-12-16T10:52:28-05:00,cmd,home/lighting/node1/cmd/power,1
+2026-12-16T10:52:28-05:00,state_change,home/lighting/node1/state/power,1
+2026-12-16T10:52:28-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:52:28-05:00,heard,home/voice/smarthome/event/heard,turn on the lights
+2026-12-16T10:52:28-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn on the lights"",""action"":""lights_on"",""value"":null,""result"":""ok"",""reply"":""The lights are on."",""latency_ms"":35}"
+2026-12-16T10:52:34-05:00,cmd,home/lighting/node1/cmd/brightness,30
+2026-12-16T10:52:34-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:52:34-05:00,state_change,home/lighting/node1/state/brightness,30
+2026-12-16T10:52:34-05:00,heard,home/voice/smarthome/event/heard,dim the lights to thirty percent
+2026-12-16T10:52:34-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""dim the lights to thirty percent"",""action"":""lights_brightness"",""value"":30,""result"":""ok"",""reply"":""The lights are at 30 percent."",""latency_ms"":26}"
+2026-12-16T10:52:39-05:00,cmd,home/lighting/node1/cmd/color,#FF0000
+2026-12-16T10:52:39-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:52:39-05:00,state_change,home/lighting/node1/state/color,#FF0000
+2026-12-16T10:52:39-05:00,heard,home/voice/smarthome/event/heard,turn the lights red
+2026-12-16T10:52:39-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the lights red"",""action"":""lights_color"",""value"":""#FF0000"",""result"":""ok"",""reply"":""The lights are red."",""latency_ms"":22}"
+2026-12-16T10:52:44-05:00,cmd,home/lighting/node1/cmd/color,#00FF00
+2026-12-16T10:52:44-05:00,state_change,home/lighting/node1/state/color,#00FF00
+2026-12-16T10:52:44-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:52:44-05:00,heard,home/voice/smarthome/event/heard,turn the lights green
+2026-12-16T10:52:44-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the lights green"",""action"":""lights_color"",""value"":""#00FF00"",""result"":""ok"",""reply"":""The lights are green."",""latency_ms"":19}"
+2026-12-16T10:52:48-05:00,cmd,home/lighting/node1/cmd/color,#0000FF
+2026-12-16T10:52:48-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:52:48-05:00,state_change,home/lighting/node1/state/color,#0000FF
+2026-12-16T10:52:48-05:00,heard,home/voice/smarthome/event/heard,turn the lights blue
+2026-12-16T10:52:48-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the lights blue"",""action"":""lights_color"",""value"":""#0000FF"",""result"":""ok"",""reply"":""The lights are blue."",""latency_ms"":26}"
+2026-12-16T10:52:58-05:00,cmd,home/lighting/node1/cmd/color,#FFB46B
+2026-12-16T10:52:58-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:52:58-05:00,state_change,home/lighting/node1/state/color,#FFB46B
+2026-12-16T10:52:58-05:00,heard,home/voice/smarthome/event/heard,make the lights warm white
+2026-12-16T10:52:58-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""make the lights warm white"",""action"":""lights_color"",""value"":""#FFB46B"",""result"":""ok"",""reply"":""The lights are warm."",""latency_ms"":30}"
+2026-12-16T10:53:04-05:00,cmd,home/lighting/node1/cmd/color,#FFFFFF
+2026-12-16T10:53:04-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:53:04-05:00,state_change,home/lighting/node1/state/color,#FFFFFF
+2026-12-16T10:53:04-05:00,heard,home/voice/smarthome/event/heard,turn the lights white
+2026-12-16T10:53:04-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the lights white"",""action"":""lights_color"",""value"":""#FFFFFF"",""result"":""ok"",""reply"":""The lights are white."",""latency_ms"":17}"
+2026-12-16T10:53:09-05:00,cmd,home/lighting/node1/cmd/brightness,50
+2026-12-16T10:53:09-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:53:09-05:00,state_change,home/lighting/node1/state/brightness,50
+2026-12-16T10:53:09-05:00,heard,home/voice/smarthome/event/heard,set the brightness to fifty percent
+2026-12-16T10:53:09-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set the brightness to fifty percent"",""action"":""lights_brightness"",""value"":50,""result"":""ok"",""reply"":""The lights are at 50 percent."",""latency_ms"":20}"
+2026-12-16T10:53:15-05:00,cmd,home/lighting/node1/cmd/mode,auto
+2026-12-16T10:53:15-05:00,state_change,home/lighting/node1/state/mode,auto
+2026-12-16T10:53:15-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:53:15-05:00,state_change,home/lighting/node1/state/power,0
+2026-12-16T10:53:15-05:00,heard,home/voice/smarthome/event/heard,put the lights on auto
+2026-12-16T10:53:15-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""put the lights on auto"",""action"":""lights_auto"",""value"":null,""result"":""ok"",""reply"":""The lights are on automatic."",""latency_ms"":18}"
+2026-12-16T10:53:20-05:00,cmd,home/lighting/node1/cmd/power,1
+2026-12-16T10:53:20-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:53:20-05:00,state_change,home/lighting/node1/state/mode,manual
+2026-12-16T10:53:20-05:00,state_change,home/lighting/node1/state/power,1
+2026-12-16T10:53:20-05:00,heard,home/voice/smarthome/event/heard,turn the lights on
+2026-12-16T10:53:20-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the lights on"",""action"":""lights_on"",""value"":null,""result"":""ok"",""reply"":""The lights are on."",""latency_ms"":46}"
+2026-12-16T10:53:25-05:00,cmd,home/lighting/node1/cmd/power,0
+2026-12-16T10:53:25-05:00,cmd,home/lighting/node1/cmd/publish_all,voice
+2026-12-16T10:53:25-05:00,state_change,home/lighting/node1/state/power,0
+2026-12-16T10:53:25-05:00,heard,home/voice/smarthome/event/heard,turn the lights off
+2026-12-16T10:53:25-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the lights off"",""action"":""lights_off"",""value"":null,""result"":""ok"",""reply"":""The lights are off."",""latency_ms"":21}"
+2026-12-16T10:53:31-05:00,cmd,home/climate/node1/cmd/setpoint_c,22
+2026-12-16T10:53:31-05:00,cmd,home/climate/node1/cmd/publish_all,voice
+2026-12-16T10:53:31-05:00,heard,home/voice/smarthome/event/heard,set the temperature to twenty two degrees
+2026-12-16T10:53:31-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set the temperature to twenty two degrees"",""action"":""temperature_set"",""value"":22,""result"":""ok"",""reply"":""The setpoint is 22 degrees Celsius."",""latency_ms"":40}"
+2026-12-16T10:53:37-05:00,heard,home/voice/smarthome/event/heard,what is the temperature
+2026-12-16T10:53:37-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""what is the temperature"",""action"":""temperature_read"",""value"":null,""result"":""ok"",""reply"":""The temperature is 22.8 degrees Celsius."",""latency_ms"":0}"
+2026-12-16T10:54:05-05:00,cmd,home/climate/node1/cmd/mode,off
+2026-12-16T10:54:05-05:00,state_change,home/climate/node1/state/mode,off
+2026-12-16T10:54:05-05:00,cmd,home/climate/node1/cmd/publish_all,voice
+2026-12-16T10:54:05-05:00,heard,home/voice/smarthome/event/heard,turn the climate off
+2026-12-16T10:54:05-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn the climate off"",""action"":""climate_off"",""value"":null,""result"":""ok"",""reply"":""The climate is off."",""latency_ms"":23}"
+2026-12-16T10:54:10-05:00,cmd,home/climate/node1/cmd/mode,auto
+2026-12-16T10:54:10-05:00,state_change,home/climate/node1/state/mode,auto
+2026-12-16T10:54:10-05:00,cmd,home/climate/node1/cmd/publish_all,voice
+2026-12-16T10:54:10-05:00,heard,home/voice/smarthome/event/heard,put the climate on auto
+2026-12-16T10:54:10-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""put the climate on auto"",""action"":""climate_auto"",""value"":null,""result"":""ok"",""reply"":""The climate is on automatic."",""latency_ms"":11}"
+2026-12-16T10:54:16-05:00,cmd,home/solar/node1/cmd/mode,park
+2026-12-16T10:54:16-05:00,state_change,home/solar/node1/state/mode,park
+2026-12-16T10:54:16-05:00,cmd,home/solar/node1/cmd/publish_all,voice
+2026-12-16T10:54:16-05:00,heard,home/voice/smarthome/event/heard,park the solar panel
+2026-12-16T10:54:16-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""park the solar panel"",""action"":""solar_park"",""value"":null,""result"":""ok"",""reply"":""The solar panel is parked."",""latency_ms"":2}"
+2026-12-16T10:54:25-05:00,cmd,home/solar/node1/cmd/mode,track
+2026-12-16T10:54:25-05:00,cmd,home/solar/node1/cmd/publish_all,voice
+2026-12-16T10:54:25-05:00,state_change,home/solar/node1/state/mode,track
+2026-12-16T10:54:25-05:00,heard,home/voice/smarthome/event/heard,track the sun
+2026-12-16T10:54:25-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""track the sun"",""action"":""solar_track"",""value"":null,""result"":""ok"",""reply"":""The solar panel is tracking the sun."",""latency_ms"":3}"
+2026-12-16T10:54:30-05:00,cmd,home/alarm/node1/cmd/mode,armed
+2026-12-16T10:54:30-05:00,cmd,home/alarm/node1/cmd/publish_all,voice
+2026-12-16T10:54:30-05:00,state_change,home/alarm/node1/state/mode,armed
+2026-12-16T10:54:30-05:00,heard,home/voice/smarthome/event/heard,arm the alarm
+2026-12-16T10:54:30-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""arm the alarm"",""action"":""alarm_arm"",""value"":null,""result"":""ok"",""reply"":""The alarm is armed."",""latency_ms"":17}"
+2026-12-16T10:54:37-05:00,cmd,home/alarm/node1/cmd/mode,disarmed
+2026-12-16T10:54:37-05:00,state_change,home/alarm/node1/state/mode,disarmed

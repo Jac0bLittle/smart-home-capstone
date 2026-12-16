@@ -1,0 +1,25 @@
+start 2026-12-16T10:58:39-05:00
+end   2026-12-16T11:06:23-05:00
+hours run 0.13
+audio-present hours (10-min blocks where the mic picked up speech) 0.17
+ignored-speech lines 9
+voice heard events 20, intent events 20, cmd messages 33, state changes 17
+false wakes per hour 155.16  (pass <= 1.0)
+commands executed:
+  {"text": "turn on the lights", "action": "lights_on", "value": null, "result": "ok", "reply": "The lights are on.", "latency_ms": 25}
+  {"text": "dim the lights to thirty percent", "action": "lights_brightness", "value": 30, "result": "ok", "reply": "The lights are at 30 percent.", "latency_ms": 17}
+  {"text": "brighten the lights to eighty percent", "action": "lights_brightness", "value": 80, "result": "ok", "reply": "The lights are at 80 percent.", "latency_ms": 32}
+  {"text": "turn the lights red", "action": "lights_color", "value": "#FF0000", "result": "ok", "reply": "The lights are red.", "latency_ms": 23}
+  {"text": "turn the lights green", "action": "lights_color", "value": "#00FF00", "result": "ok", "reply": "The lights are green.", "latency_ms": 16}
+  {"text": "turn the lights blue", "action": "lights_color", "value": "#0000FF", "result": "ok", "reply": "The lights are blue.", "latency_ms": 19}
+  {"text": "make the lights warm white", "action": "lights_color", "value": "#FFB46B", "result": "ok", "reply": "The lights are warm.", "latency_ms": 27}
+  {"text": "turn the lights white", "action": "lights_color", "value": "#FFFFFF", "result": "ok", "reply": "The lights are white.", "latency_ms": 20}
+  {"text": "set the brightness to fifty percent", "action": "lights_brightness", "value": 50, "result": "ok", "reply": "The lights are at 50 percent.", "latency_ms": 10}
+  {"text": "put the lights on auto", "action": "lights_auto", "value": null, "result": "ok", "reply": "The lights are on automatic.", "latency_ms": 22}
+  {"text": "turn the lights off", "action": "lights_off", "value": null, "result": "ok", "reply": "The lights are off.", "latency_ms": 47}
+  {"text": "set the temperature to twenty two degrees", "action": "temperature_set", "value": 22, "result": "ok", "reply": "The setpoint is 22 degrees Celsius.", "latency_ms": 12}
+  {"text": "what the temperature", "action": "temperature_read", "value": null, "result": "ok", "reply": "The temperature is 22.8 degrees Celsius.", "latency_ms": 0}
+  {"text": "turn the climate off", "action": "climate_off", "value": null, "result": "ok", "reply": "The climate is off.", "latency_ms": 11}
+  {"text": "park the solar panel", "action": "solar_park", "value": null, "result": "ok", "reply": "The solar panel is parked.", "latency_ms": 1}
+  {"text": "track the sun", "action": "solar_track", "value": null, "result": "ok", "reply": "The solar panel is tracking the sun.", "latency_ms": 1}
+  {"text": "arm the alarm", "action": "alarm_arm", "value": null, "result": "ok", "reply": "The alarm is armed.", "latency_ms": 14}

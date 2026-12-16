@@ -23,6 +23,7 @@ Report-ready circuit diagrams for the Smart Home Model, drawn from the Nov 19 or
 | Climate | 21 / 22 | I2C: BME680 (0x77), SHT40 (0x44) |
 | Climate | 25 / 26 | D4184 → heater (via KSD9700) / D4184 → fan |
 | Alarm | 27 / 26 / 25 | PIR / reed (pull-up, HIGH = open) / D4184 → buzzer |
+| Alarm | 34 | MQ-2 AO via 10 kΩ / 20 kΩ divider (optional 100 nF to GND); VCC 5 V, DO unused. Added Dec 16 2026, not yet in the drawings |
 | Lighting | 27 / 16 / 21-22 | PIR / 74AHCT125 → strip DIN / BH1750 (0x23) |
 | Solar | 32, 33, 35, 39 | LDR TL, TR, BL, BR (10 kΩ to GND) |
 | Solar | 18 / 19 / 21-22 | pan / tilt servo / INA219 0x40 + 0x41 |

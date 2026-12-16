@@ -1,0 +1,8 @@
+start 2026-12-15T07:59:30-05:00
+end   2026-12-15T18:10:56-05:00
+hours run 10.19
+audio-present hours (10-min blocks where the mic picked up speech) 10.50
+ignored-speech lines 4275
+voice heard events 100, intent events 100, cmd messages 0, state changes 0
+false wakes per hour 9.81  (pass <= 1.0)
+commands executed: none
