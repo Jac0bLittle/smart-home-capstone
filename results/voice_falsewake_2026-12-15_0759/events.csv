@@ -1,0 +1,201 @@
+time,kind,topic,payload
+2026-12-15T08:08:41-05:00,heard,home/voice/smarthome/event/heard,percent
+2026-12-15T08:08:41-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""percent"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":1}"
+2026-12-15T08:11:51-05:00,heard,home/voice/smarthome/event/heard,the climate
+2026-12-15T08:11:51-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""the climate"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T08:21:47-05:00,heard,home/voice/smarthome/event/heard,zero white
+2026-12-15T08:21:47-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""zero white"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T08:24:57-05:00,heard,home/voice/smarthome/event/heard,dim auto
+2026-12-15T08:24:57-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""dim auto"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T08:38:24-05:00,heard,home/voice/smarthome/event/heard,lights on
+2026-12-15T08:38:24-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""lights on"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T08:44:20-05:00,heard,home/voice/smarthome/event/heard,red
+2026-12-15T08:44:20-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""red"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T08:50:59-05:00,heard,home/voice/smarthome/event/heard,set lights
+2026-12-15T08:50:59-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set lights"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T08:53:02-05:00,heard,home/voice/smarthome/event/heard,eighty
+2026-12-15T08:53:02-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""eighty"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T08:59:59-05:00,heard,home/voice/smarthome/event/heard,temperature to eighty lights to set off
+2026-12-15T08:59:59-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""temperature to eighty lights to set off"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T09:01:10-05:00,heard,home/voice/smarthome/event/heard,degrees
+2026-12-15T09:01:10-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""degrees"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T09:06:14-05:00,heard,home/voice/smarthome/event/heard,what is
+2026-12-15T09:06:14-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""what is"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T09:14:56-05:00,heard,home/voice/smarthome/event/heard,brighten turn
+2026-12-15T09:14:56-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""brighten turn"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T09:23:16-05:00,heard,home/voice/smarthome/event/heard,set warm
+2026-12-15T09:23:16-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set warm"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T09:36:56-05:00,heard,home/voice/smarthome/event/heard,the set turn one set the dim the five
+2026-12-15T09:36:56-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""the set turn one set the dim the five"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T09:47:57-05:00,heard,home/voice/smarthome/event/heard,panel
+2026-12-15T09:47:57-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""panel"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T09:48:13-05:00,heard,home/voice/smarthome/event/heard,brightness
+2026-12-15T09:48:13-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""brightness"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T09:56:23-05:00,heard,home/voice/smarthome/event/heard,the
+2026-12-15T09:56:23-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""the"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T09:59:16-05:00,heard,home/voice/smarthome/event/heard,the
+2026-12-15T09:59:16-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""the"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T09:59:39-05:00,heard,home/voice/smarthome/event/heard,make one set computer twenty the sun dim eighty white
+2026-12-15T09:59:39-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""make one set computer twenty the sun dim eighty white"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:00:07-05:00,heard,home/voice/smarthome/event/heard,turn alarm
+2026-12-15T10:00:07-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn alarm"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:02:05-05:00,heard,home/voice/smarthome/event/heard,dim the hundred
+2026-12-15T10:02:05-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""dim the hundred"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:04:39-05:00,heard,home/voice/smarthome/event/heard,auto
+2026-12-15T10:04:39-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""auto"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:09:13-05:00,heard,home/voice/smarthome/event/heard,one
+2026-12-15T10:09:13-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""one"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:22:34-05:00,heard,home/voice/smarthome/event/heard,to twenty put is auto
+2026-12-15T10:22:34-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""to twenty put is auto"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:25:10-05:00,heard,home/voice/smarthome/event/heard,green
+2026-12-15T10:25:10-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""green"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:31:30-05:00,heard,home/voice/smarthome/event/heard,one green
+2026-12-15T10:31:30-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""one green"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:34:45-05:00,heard,home/voice/smarthome/event/heard,what eight percent
+2026-12-15T10:34:45-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""what eight percent"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:36:15-05:00,heard,home/voice/smarthome/event/heard,hundred percent
+2026-12-15T10:36:15-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""hundred percent"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:37:44-05:00,heard,home/voice/smarthome/event/heard,to seventy solar
+2026-12-15T10:37:44-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""to seventy solar"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:39:30-05:00,heard,home/voice/smarthome/event/heard,to one lights
+2026-12-15T10:39:30-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""to one lights"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:43:10-05:00,heard,home/voice/smarthome/event/heard,lights
+2026-12-15T10:43:10-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""lights"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:54:17-05:00,heard,home/voice/smarthome/event/heard,off
+2026-12-15T10:54:17-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""off"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:55:16-05:00,heard,home/voice/smarthome/event/heard,six percent
+2026-12-15T10:55:16-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""six percent"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T10:59:19-05:00,heard,home/voice/smarthome/event/heard,set brighten set
+2026-12-15T10:59:19-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set brighten set"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T11:30:11-05:00,heard,home/voice/smarthome/event/heard,auto the to is
+2026-12-15T11:30:11-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""auto the to is"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T11:37:01-05:00,heard,home/voice/smarthome/event/heard,to zero lights
+2026-12-15T11:37:01-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""to zero lights"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T11:38:39-05:00,heard,home/voice/smarthome/event/heard,nine is set
+2026-12-15T11:38:39-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""nine is set"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T11:55:03-05:00,heard,home/voice/smarthome/event/heard,nineteen degrees the alarm
+2026-12-15T11:55:03-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""nineteen degrees the alarm"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T11:55:33-05:00,heard,home/voice/smarthome/event/heard,lights
+2026-12-15T11:55:33-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""lights"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T11:56:56-05:00,heard,home/voice/smarthome/event/heard,twenty
+2026-12-15T11:56:56-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""twenty"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T11:57:33-05:00,heard,home/voice/smarthome/event/heard,thirteen
+2026-12-15T11:57:33-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""thirteen"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T12:00:39-05:00,heard,home/voice/smarthome/event/heard,set
+2026-12-15T12:00:39-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T12:09:52-05:00,heard,home/voice/smarthome/event/heard,is the brightness to
+2026-12-15T12:09:52-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""is the brightness to"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T12:42:54-05:00,heard,home/voice/smarthome/event/heard,make set the zero seventy nine track set the solar white the sun
+2026-12-15T12:42:54-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""make set the zero seventy nine track set the solar white the sun"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T12:50:08-05:00,heard,home/voice/smarthome/event/heard,three
+2026-12-15T12:50:08-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""three"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T12:50:46-05:00,heard,home/voice/smarthome/event/heard,the
+2026-12-15T12:50:46-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""the"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T12:53:39-05:00,heard,home/voice/smarthome/event/heard,the
+2026-12-15T12:53:39-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""the"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T12:53:45-05:00,heard,home/voice/smarthome/event/heard,twelve warm white
+2026-12-15T12:53:45-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""twelve warm white"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T12:56:27-05:00,heard,home/voice/smarthome/event/heard,arm the
+2026-12-15T12:56:27-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""arm the"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:01:36-05:00,heard,home/voice/smarthome/event/heard,dim
+2026-12-15T13:01:36-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""dim"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:02:43-05:00,heard,home/voice/smarthome/event/heard,turn on the alarm
+2026-12-15T13:02:43-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn on the alarm"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:03:43-05:00,heard,home/voice/smarthome/event/heard,set nine
+2026-12-15T13:03:43-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set nine"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:04:12-05:00,heard,home/voice/smarthome/event/heard,eighty eight computer
+2026-12-15T13:04:12-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""eighty eight computer"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:16:16-05:00,heard,home/voice/smarthome/event/heard,set to is eighty one
+2026-12-15T13:16:16-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set to is eighty one"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:16:58-05:00,heard,home/voice/smarthome/event/heard,park
+2026-12-15T13:16:58-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""park"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:30:38-05:00,heard,home/voice/smarthome/event/heard,to computer percent percent
+2026-12-15T13:30:38-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""to computer percent percent"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:32:34-05:00,heard,home/voice/smarthome/event/heard,computer
+2026-12-15T13:32:34-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""computer"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:35:29-05:00,heard,home/voice/smarthome/event/heard,to four percent
+2026-12-15T13:35:29-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""to four percent"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:36:23-05:00,heard,home/voice/smarthome/event/heard,turn
+2026-12-15T13:36:24-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""turn"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:36:54-05:00,heard,home/voice/smarthome/event/heard,nine
+2026-12-15T13:36:54-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""nine"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:37:34-05:00,heard,home/voice/smarthome/event/heard,lights to eighty
+2026-12-15T13:37:34-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""lights to eighty"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:37:46-05:00,heard,home/voice/smarthome/event/heard,lights the computer set the
+2026-12-15T13:37:46-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""lights the computer set the"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T13:53:18-05:00,heard,home/voice/smarthome/event/heard,what is the lights
+2026-12-15T13:53:18-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""what is the lights"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T14:14:57-05:00,heard,home/voice/smarthome/event/heard,to auto
+2026-12-15T14:14:57-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""to auto"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T14:35:23-05:00,heard,home/voice/smarthome/event/heard,dim the climate to fourteen one percent
+2026-12-15T14:35:23-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""dim the climate to fourteen one percent"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T14:35:47-05:00,heard,home/voice/smarthome/event/heard,set the to the dim the auto
+2026-12-15T14:35:47-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set the to the dim the auto"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T14:40:40-05:00,heard,home/voice/smarthome/event/heard,eighteen
+2026-12-15T14:40:40-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""eighteen"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T14:41:00-05:00,heard,home/voice/smarthome/event/heard,three to thirty
+2026-12-15T14:41:00-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""three to thirty"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T14:48:46-05:00,heard,home/voice/smarthome/event/heard,lights to set off
+2026-12-15T14:48:46-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""lights to set off"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T14:49:57-05:00,heard,home/voice/smarthome/event/heard,lights
+2026-12-15T14:49:57-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""lights"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T14:51:19-05:00,heard,home/voice/smarthome/event/heard,seventy
+2026-12-15T14:51:19-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""seventy"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T14:51:41-05:00,heard,home/voice/smarthome/event/heard,auto
+2026-12-15T14:51:41-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""auto"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T14:52:38-05:00,heard,home/voice/smarthome/event/heard,dim
+2026-12-15T14:52:38-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""dim"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T14:55:01-05:00,heard,home/voice/smarthome/event/heard,what is
+2026-12-15T14:55:01-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""what is"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T15:00:19-05:00,heard,home/voice/smarthome/event/heard,dim
+2026-12-15T15:00:19-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""dim"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T15:26:16-05:00,heard,home/voice/smarthome/event/heard,change the brightness the lights dim
+2026-12-15T15:26:16-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""change the brightness the lights dim"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T15:36:49-05:00,heard,home/voice/smarthome/event/heard,change
+2026-12-15T15:36:49-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""change"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T15:41:01-05:00,heard,home/voice/smarthome/event/heard,auto lights ninety eight climate on auto
+2026-12-15T15:41:01-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""auto lights ninety eight climate on auto"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T15:45:10-05:00,heard,home/voice/smarthome/event/heard,the
+2026-12-15T15:45:10-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""the"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T15:48:02-05:00,heard,home/voice/smarthome/event/heard,the
+2026-12-15T15:48:02-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""the"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T15:49:08-05:00,heard,home/voice/smarthome/event/heard,set make eighty nine
+2026-12-15T15:49:08-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set make eighty nine"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T16:00:52-05:00,heard,home/voice/smarthome/event/heard,brighten temperature hundred seventy
+2026-12-15T16:00:52-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""brighten temperature hundred seventy"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T16:02:44-05:00,heard,home/voice/smarthome/event/heard,one
+2026-12-15T16:02:44-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""one"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T16:13:50-05:00,heard,home/voice/smarthome/event/heard,the
+2026-12-15T16:13:50-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""the"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T16:14:06-05:00,heard,home/voice/smarthome/event/heard,set
+2026-12-15T16:14:07-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T16:17:01-05:00,heard,home/voice/smarthome/event/heard,brighten
+2026-12-15T16:17:01-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""brighten"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T16:19:45-05:00,heard,home/voice/smarthome/event/heard,on
+2026-12-15T16:19:45-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""on"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T16:25:01-05:00,heard,home/voice/smarthome/event/heard,to computer percent percent
+2026-12-15T16:25:01-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""to computer percent percent"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T16:26:05-05:00,heard,home/voice/smarthome/event/heard,what is brightness green
+2026-12-15T16:26:05-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""what is brightness green"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T16:33:31-05:00,heard,home/voice/smarthome/event/heard,set red
+2026-12-15T16:33:32-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set red"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T16:43:05-05:00,heard,home/voice/smarthome/event/heard,five percent
+2026-12-15T16:43:05-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""five percent"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T17:14:50-05:00,heard,home/voice/smarthome/event/heard,lights
+2026-12-15T17:14:50-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""lights"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T17:19:03-05:00,heard,home/voice/smarthome/event/heard,auto the to set to climate brightness to dim the set turn the lights four fourteen
+2026-12-15T17:19:03-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""auto the to set to climate brightness to dim the set turn the lights four fourteen"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T17:25:44-05:00,heard,home/voice/smarthome/event/heard,degrees
+2026-12-15T17:25:44-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""degrees"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T17:32:11-05:00,heard,home/voice/smarthome/event/heard,set the percent
+2026-12-15T17:32:11-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""set the percent"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T17:43:17-05:00,heard,home/voice/smarthome/event/heard,one to
+2026-12-15T17:43:17-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""one to"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T17:44:05-05:00,heard,home/voice/smarthome/event/heard,eight
+2026-12-15T17:44:05-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""eight"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T17:58:03-05:00,heard,home/voice/smarthome/event/heard,brighten panel
+2026-12-15T17:58:04-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""brighten panel"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T17:58:38-05:00,heard,home/voice/smarthome/event/heard,is the brightness to
+2026-12-15T17:58:38-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""is the brightness to"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"
+2026-12-15T18:09:12-05:00,heard,home/voice/smarthome/event/heard,lights auto is on the
+2026-12-15T18:09:12-05:00,intent,home/voice/smarthome/event/intent,"{""text"":""lights auto is on the"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I did not recognize a supported command."",""latency_ms"":0}"

@@ -1,0 +1,185 @@
+2026-12-16T11:06:59-05:00 smarthome python[3098714]: Ignored speech without Computer prefix: auto
+2026-12-16T11:07:37-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer
+2026-12-16T11:07:37-05:00 smarthome python[3098714]: Ready for command.
+2026-12-16T11:07:45-05:00 smarthome python[3098714]: Ignored speech without Computer prefix: hundred
+2026-12-16T11:07:50-05:00 smarthome python[3098714]: Ignored speech without Computer prefix: on auto
+2026-12-16T11:08:00-05:00 smarthome python[3098714]: Ignored speech without Computer prefix: auto
+2026-12-16T11:08:28-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn on the lights
+2026-12-16T11:08:28-05:00 smarthome python[3098714]: Heard: turn on the lights
+2026-12-16T11:08:28-05:00 smarthome python[3098714]: The lights are on. (ok, 18 ms)
+2026-12-16T11:08:28-05:00 smarthome python[3099262]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:08:33-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer dim the lights to thirty percent
+2026-12-16T11:08:33-05:00 smarthome python[3098714]: Heard: dim the lights to thirty percent
+2026-12-16T11:08:33-05:00 smarthome python[3098714]: The lights are at 30 percent. (ok, 22 ms)
+2026-12-16T11:08:33-05:00 smarthome python[3099265]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:08:38-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer brighten the lights to eighty percent
+2026-12-16T11:08:38-05:00 smarthome python[3098714]: Heard: brighten the lights to eighty percent
+2026-12-16T11:08:38-05:00 smarthome python[3098714]: The lights are at 80 percent. (ok, 17 ms)
+2026-12-16T11:08:38-05:00 smarthome python[3099268]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:08:43-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the lights red
+2026-12-16T11:08:43-05:00 smarthome python[3098714]: Heard: turn the lights red
+2026-12-16T11:08:43-05:00 smarthome python[3098714]: The lights are red. (ok, 24 ms)
+2026-12-16T11:08:43-05:00 smarthome python[3099271]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:08:46-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the lights green
+2026-12-16T11:08:46-05:00 smarthome python[3098714]: Heard: turn the lights green
+2026-12-16T11:08:47-05:00 smarthome python[3098714]: The lights are green. (ok, 74 ms)
+2026-12-16T11:08:47-05:00 smarthome python[3099274]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:08:50-05:00 smarthome python[3098714]: Ignored speech without Computer prefix: the to turn the lights blue
+2026-12-16T11:08:55-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the lights blue
+2026-12-16T11:08:55-05:00 smarthome python[3098714]: Heard: turn the lights blue
+2026-12-16T11:08:55-05:00 smarthome python[3098714]: The lights are blue. (ok, 41 ms)
+2026-12-16T11:08:55-05:00 smarthome python[3099277]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:00-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer make the lights warm white
+2026-12-16T11:09:00-05:00 smarthome python[3098714]: Heard: make the lights warm white
+2026-12-16T11:09:00-05:00 smarthome python[3098714]: The lights are warm. (ok, 16 ms)
+2026-12-16T11:09:00-05:00 smarthome python[3099280]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:04-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the lights white
+2026-12-16T11:09:04-05:00 smarthome python[3098714]: Heard: turn the lights white
+2026-12-16T11:09:04-05:00 smarthome python[3098714]: The lights are white. (ok, 17 ms)
+2026-12-16T11:09:04-05:00 smarthome python[3099283]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:08-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer set the brightness to fifty percent
+2026-12-16T11:09:08-05:00 smarthome python[3098714]: Heard: set the brightness to fifty percent
+2026-12-16T11:09:08-05:00 smarthome python[3098714]: The lights are at 50 percent. (ok, 14 ms)
+2026-12-16T11:09:08-05:00 smarthome python[3099286]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:13-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer put the lights on auto
+2026-12-16T11:09:13-05:00 smarthome python[3098714]: Heard: put the lights on auto
+2026-12-16T11:09:13-05:00 smarthome python[3098714]: The lights are on automatic. (ok, 22 ms)
+2026-12-16T11:09:13-05:00 smarthome python[3099289]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:18-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer set the lights off
+2026-12-16T11:09:18-05:00 smarthome python[3098714]: Heard: set the lights off
+2026-12-16T11:09:18-05:00 smarthome python[3098714]: Sorry, say that again. (retry, 0 ms)
+2026-12-16T11:09:18-05:00 smarthome python[3099292]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:23-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the lights off
+2026-12-16T11:09:23-05:00 smarthome python[3098714]: Heard: turn the lights off
+2026-12-16T11:09:23-05:00 smarthome python[3098714]: The lights are off. (ok, 33 ms)
+2026-12-16T11:09:23-05:00 smarthome python[3099295]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:28-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer set the temperature to twenty two degrees
+2026-12-16T11:09:28-05:00 smarthome python[3098714]: Heard: set the temperature to twenty two degrees
+2026-12-16T11:09:28-05:00 smarthome python[3098714]: The setpoint is 22 degrees Celsius. (ok, 19 ms)
+2026-12-16T11:09:28-05:00 smarthome python[3099298]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:34-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer what is the temperature
+2026-12-16T11:09:34-05:00 smarthome python[3098714]: Heard: what is the temperature
+2026-12-16T11:09:34-05:00 smarthome python[3098714]: The temperature is 22.8 degrees Celsius. (ok, 0 ms)
+2026-12-16T11:09:34-05:00 smarthome python[3099301]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:40-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the climate off
+2026-12-16T11:09:40-05:00 smarthome python[3098714]: Heard: turn the climate off
+2026-12-16T11:09:40-05:00 smarthome python[3098714]: The climate is off. (ok, 19 ms)
+2026-12-16T11:09:40-05:00 smarthome python[3099304]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:44-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer put the climate on auto
+2026-12-16T11:09:44-05:00 smarthome python[3098714]: Heard: put the climate on auto
+2026-12-16T11:09:44-05:00 smarthome python[3098714]: The climate is on automatic. (ok, 11 ms)
+2026-12-16T11:09:44-05:00 smarthome python[3099307]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:51-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer put the solar panel to track the sun
+2026-12-16T11:09:51-05:00 smarthome python[3098714]: Heard: put the solar panel to track the sun
+2026-12-16T11:09:51-05:00 smarthome python[3098714]: Sorry, say that again. (retry, 0 ms)
+2026-12-16T11:09:51-05:00 smarthome python[3099310]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:09:56-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer park the solar panel
+2026-12-16T11:09:56-05:00 smarthome python[3098714]: Heard: park the solar panel
+2026-12-16T11:09:56-05:00 smarthome python[3098714]: The solar panel is parked. (ok, 3 ms)
+2026-12-16T11:09:56-05:00 smarthome python[3099313]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:10:01-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer put the climate on auto
+2026-12-16T11:10:01-05:00 smarthome python[3098714]: Heard: put the climate on auto
+2026-12-16T11:10:01-05:00 smarthome python[3098714]: The climate is on automatic. (ok, 11 ms)
+2026-12-16T11:10:01-05:00 smarthome python[3099316]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:10:06-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer track the sun
+2026-12-16T11:10:06-05:00 smarthome python[3098714]: Heard: track the sun
+2026-12-16T11:10:06-05:00 smarthome python[3098714]: The solar panel is tracking the sun. (ok, 2 ms)
+2026-12-16T11:10:06-05:00 smarthome python[3099319]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:10:12-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer arm the alarm
+2026-12-16T11:10:12-05:00 smarthome python[3098714]: Heard: arm the alarm
+2026-12-16T11:10:12-05:00 smarthome python[3098714]: The alarm is armed. (ok, 13 ms)
+2026-12-16T11:10:12-05:00 smarthome python[3099322]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:10:15-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer dim arm the alarm
+2026-12-16T11:10:15-05:00 smarthome python[3098714]: Heard: dim arm the alarm
+2026-12-16T11:10:15-05:00 smarthome python[3098714]: I can only arm the alarm by voice. (rejected, 0 ms)
+2026-12-16T11:10:15-05:00 smarthome python[3099325]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:10:23-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn on the
+2026-12-16T11:10:23-05:00 smarthome python[3098714]: Ignored speech without Computer prefix: computer turn on the
+2026-12-16T11:11:03-05:00 smarthome python[3098714]: Ignored speech without Computer prefix: lights
+2026-12-16T11:11:06-05:00 smarthome python[3098714]: Ignored speech without Computer prefix: the turn the lights
+2026-12-16T11:11:09-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn on the lights
+2026-12-16T11:11:09-05:00 smarthome python[3098714]: Heard: turn on the lights
+2026-12-16T11:11:10-05:00 smarthome python[3098714]: The lights are on. (ok, 24 ms)
+2026-12-16T11:11:10-05:00 smarthome python[3099350]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:11:14-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer dim the lights to thirty percent
+2026-12-16T11:11:14-05:00 smarthome python[3098714]: Heard: dim the lights to thirty percent
+2026-12-16T11:11:14-05:00 smarthome python[3098714]: The lights are at 30 percent. (ok, 18 ms)
+2026-12-16T11:11:14-05:00 smarthome python[3099353]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:11:19-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer brighten the lights to eighty percent
+2026-12-16T11:11:19-05:00 smarthome python[3098714]: Heard: brighten the lights to eighty percent
+2026-12-16T11:11:20-05:00 smarthome python[3098714]: The lights are at 80 percent. (ok, 18 ms)
+2026-12-16T11:11:20-05:00 smarthome python[3099356]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:11:24-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the lights red
+2026-12-16T11:11:24-05:00 smarthome python[3098714]: Heard: turn the lights red
+2026-12-16T11:11:24-05:00 smarthome python[3098714]: The lights are red. (ok, 20 ms)
+2026-12-16T11:11:24-05:00 smarthome python[3099359]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:11:28-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the lights green
+2026-12-16T11:11:28-05:00 smarthome python[3098714]: Heard: turn the lights green
+2026-12-16T11:11:28-05:00 smarthome python[3098714]: The lights are green. (ok, 28 ms)
+2026-12-16T11:11:28-05:00 smarthome python[3099362]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:11:32-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the lights blue
+2026-12-16T11:11:32-05:00 smarthome python[3098714]: Heard: turn the lights blue
+2026-12-16T11:11:32-05:00 smarthome python[3098714]: The lights are blue. (ok, 18 ms)
+2026-12-16T11:11:32-05:00 smarthome python[3099365]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:11:37-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer make the lights warm white
+2026-12-16T11:11:37-05:00 smarthome python[3098714]: Heard: make the lights warm white
+2026-12-16T11:11:37-05:00 smarthome python[3098714]: The lights are warm. (ok, 22 ms)
+2026-12-16T11:11:37-05:00 smarthome python[3099368]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:11:41-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the lights white
+2026-12-16T11:11:41-05:00 smarthome python[3098714]: Heard: turn the lights white
+2026-12-16T11:11:41-05:00 smarthome python[3098714]: The lights are white. (ok, 18 ms)
+2026-12-16T11:11:41-05:00 smarthome python[3099372]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:11:45-05:00 smarthome python[3098714]: Ignored speech without Computer prefix: to to set the brightness to fifty percent
+2026-12-16T11:11:51-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer set the brightness to fifty percent
+2026-12-16T11:11:51-05:00 smarthome python[3098714]: Heard: set the brightness to fifty percent
+2026-12-16T11:11:51-05:00 smarthome python[3098714]: The lights are at 50 percent. (ok, 21 ms)
+2026-12-16T11:11:51-05:00 smarthome python[3099375]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:11:56-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer put the lights on auto
+2026-12-16T11:11:56-05:00 smarthome python[3098714]: Heard: put the lights on auto
+2026-12-16T11:11:56-05:00 smarthome python[3098714]: The lights are on automatic. (ok, 19 ms)
+2026-12-16T11:11:56-05:00 smarthome python[3099378]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:12:01-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the lights on
+2026-12-16T11:12:01-05:00 smarthome python[3098714]: Heard: turn the lights on
+2026-12-16T11:12:01-05:00 smarthome python[3098714]: The lights are on. (ok, 37 ms)
+2026-12-16T11:12:01-05:00 smarthome python[3099381]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:12:04-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the lights off
+2026-12-16T11:12:04-05:00 smarthome python[3098714]: Heard: turn the lights off
+2026-12-16T11:12:05-05:00 smarthome python[3098714]: The lights are off. (ok, 23 ms)
+2026-12-16T11:12:05-05:00 smarthome python[3099384]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:12:10-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer set the temperature to twenty two degrees
+2026-12-16T11:12:10-05:00 smarthome python[3098714]: Heard: set the temperature to twenty two degrees
+2026-12-16T11:12:10-05:00 smarthome python[3098714]: The setpoint is 22 degrees Celsius. (ok, 30 ms)
+2026-12-16T11:12:10-05:00 smarthome python[3099387]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:12:16-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer what is the temperature
+2026-12-16T11:12:16-05:00 smarthome python[3098714]: Heard: what is the temperature
+2026-12-16T11:12:16-05:00 smarthome python[3098714]: The temperature is 22.8 degrees Celsius. (ok, 0 ms)
+2026-12-16T11:12:16-05:00 smarthome python[3099390]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:12:22-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer turn the climate off
+2026-12-16T11:12:22-05:00 smarthome python[3098714]: Heard: turn the climate off
+2026-12-16T11:12:22-05:00 smarthome python[3098714]: The climate is off. (ok, 14 ms)
+2026-12-16T11:12:22-05:00 smarthome python[3099393]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:12:27-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer put the climate on auto
+2026-12-16T11:12:27-05:00 smarthome python[3098714]: Heard: put the climate on auto
+2026-12-16T11:12:27-05:00 smarthome python[3098714]: The climate is on automatic. (ok, 15 ms)
+2026-12-16T11:12:27-05:00 smarthome python[3099396]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:12:32-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer park the solar panel
+2026-12-16T11:12:32-05:00 smarthome python[3098714]: Heard: park the solar panel
+2026-12-16T11:12:32-05:00 smarthome python[3098714]: The solar panel is parked. (ok, 2 ms)
+2026-12-16T11:12:32-05:00 smarthome python[3099399]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:12:36-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer track the sun
+2026-12-16T11:12:36-05:00 smarthome python[3098714]: Heard: track the sun
+2026-12-16T11:12:36-05:00 smarthome python[3098714]: The solar panel is tracking the sun. (ok, 1 ms)
+2026-12-16T11:12:36-05:00 smarthome python[3099402]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:12:41-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer arm the alarm
+2026-12-16T11:12:41-05:00 smarthome python[3098714]: Heard: arm the alarm
+2026-12-16T11:12:41-05:00 smarthome python[3098714]: The alarm is armed. (ok, 23 ms)
+2026-12-16T11:12:41-05:00 smarthome python[3099405]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:12:45-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer dim arm the alarm
+2026-12-16T11:12:45-05:00 smarthome python[3098714]: Heard: dim arm the alarm
+2026-12-16T11:12:45-05:00 smarthome python[3098714]: I can only arm the alarm by voice. (rejected, 0 ms)
+2026-12-16T11:12:45-05:00 smarthome python[3099408]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory
+2026-12-16T11:12:49-05:00 smarthome python[3098714]: Wake word confidence 1.00: computer
+2026-12-16T11:12:49-05:00 smarthome python[3098714]: Ready for command.
+2026-12-16T11:12:51-05:00 smarthome python[3098714]: Heard: turn the to on
+2026-12-16T11:12:51-05:00 smarthome python[3098714]: I did not recognize a supported command. (rejected, 0 ms)
+2026-12-16T11:12:51-05:00 smarthome python[3099411]: Failed to create secure directory (/home/smarthome/.config/pulse): No such file or directory

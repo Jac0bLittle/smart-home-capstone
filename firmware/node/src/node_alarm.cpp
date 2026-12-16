@@ -5,7 +5,9 @@
 // GPIO27/26 also accept the Nano simulator (through a 5 V -> 3.3 V divider).
 // Hardware: PIR on GPIO27, MC-38 reed on GPIO26 with an external 10k pull-up
 // (HIGH = open), buzzer gate (Q3) on GPIO25. The on-board LED mirrors the buzzer.
-// Gas: no MQ-2 in the final circuit, so gas stays on sim (or the pot with SIM_POT=1).
+// Gas: real MQ-2 when built with HAS_MQ2=1 (env alarm_mq2): VCC 5 V, AO -> 10k -> GPIO34 -> 20k -> GND,
+// DO unused. Needs a 24-48 h burn-in once, then the warm-up below after every power-up. Otherwise gas
+// stays on sim (or the pot with SIM_POT=1). "sim gas <raw>" overrides the real reading for 60 s.
 #include "node.h"
 #ifdef NODE_ALARM
 #include "hal.h"
@@ -16,7 +18,12 @@ static const uint32_t CONFIRM_MS      = 30000UL;  // two detections within this 
 static const int      CONFIRM_COUNT   = 2;        // 1 = any single sensor triggers
 static const uint32_t MOTION_GAP_MS   = 2000UL;   // PIR re-trigger hold-off
 static const uint32_t BUZZER_MAX_MS   = 180000UL; // auto-silence after 3 min
-static const uint32_t GAS_WARMUP_MS   = 20000UL;  // sim value; real MQ-2: 60-180 s after power-up
+#if HAS_MQ2
+static const uint32_t GAS_WARMUP_MS   = 180000UL; // real MQ-2 heater warm-up after power-up
+#else
+static const uint32_t GAS_WARMUP_MS   = 20000UL;  // sim
+#endif
+static const uint32_t GAS_SIM_HOLD_MS = 60000UL;  // "sim gas" beats the real sensor this long
 static const int      GAS_DELTA       = 800;      // counts above baseline = gas
 static const int      GAS_HYST        = 200;
 static const int      GAS_CONFIRM     = 3;        // samples (1 s apart) over threshold
@@ -31,7 +38,8 @@ static int detIdx = 0;
 static uint32_t lastMotion = 0;
 static bool lastMotionPin = false, lastBtn = false;
 static bool simDoor = false, simMotion = false;
-static int gasRaw = 400, gasBase = 0, gasOverCount = 0;
+static int gasRaw = 400, gasBase = 0, gasOverCount = 0, gasMv = 0;   // gasMv: sensor AO, mV
+static uint32_t gasSimUntil = 0;
 static long gasSum = 0; static int gasN = 0;
 static bool gasReady = false;
 static uint32_t lastGasSample = 0, lastGasTele = 0;
@@ -92,7 +100,14 @@ static void readDoor(uint32_t now) {
 static void readGas(uint32_t now) {
   if (now - lastGasSample < 1000) return;
   lastGasSample = now;
-#if SIM_POT
+#if HAS_MQ2
+  if (!gasSimUntil || (int32_t)(now - gasSimUntil) >= 0) {
+    gasSimUntil = 0;
+    int pinMv = halAnalogMv(PIN_GAS);
+    gasMv = (int)(pinMv * GAS_DIVIDER);
+    gasRaw = clampi((int)(pinMv * 4095L / 3300), 0, 4095);   // same counts scale as sim and the pot
+  }
+#elif SIM_POT
   gasRaw = (int)(halAnalogMv(PIN_POT) * 4095L / 3300);
 #endif
   if (!gasReady) {                       // warm-up: learn clean-air baseline
@@ -139,6 +154,9 @@ void nodeLoop(uint32_t now) {
   }
   if (mqttUp() && gasReady && now - lastGasTele >= GAS_TELE_MS) {
     pubTele("gas_raw", String(gasRaw));
+#if HAS_MQ2
+    pubTele("gas_mv", String(gasMv));
+#endif
     lastGasTele = now;
   }
 }
@@ -177,13 +195,18 @@ bool nodeSim(const String &line) {
   if (line == "motion") { simMotion = true; return true; }
   if (line == "door 1" || line == "door open") { simDoor = true; return true; }
   if (line == "door 0" || line == "door closed") { simDoor = false; return true; }
-  if (line.startsWith("gas ")) { gasRaw = clampi(line.substring(4).toInt(), 0, 4095); return true; }
+  if (line.startsWith("gas ")) {
+    gasRaw = clampi(line.substring(4).toInt(), 0, 4095);
+    gasSimUntil = millis() + GAS_SIM_HOLD_MS;   // only read back with HAS_MQ2=1
+    if (!gasSimUntil) gasSimUntil = 1;
+    return true;
+  }
   return false;
 }
 
 void nodePrintStatus() {
-  nlog("alarm: mode %s, door %d, gas %d (raw %d, base %d, ready %d), buzzer %d", mode.c_str(), door,
-       gas, gasRaw, gasBase, gasReady, buzzer);
+  nlog("alarm: mode %s, door %d, gas %d (raw %d, %d mV, base %d, ready %d, mq2 %d), buzzer %d",
+       mode.c_str(), door, gas, gasRaw, gasMv, gasBase, gasReady, HAS_MQ2, buzzer);
 }
 
 #endif

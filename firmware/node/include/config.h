@@ -20,6 +20,9 @@
 #ifndef SIM_POT
   #define SIM_POT 0
 #endif
+#ifndef HAS_MQ2
+  #define HAS_MQ2 0           // alarm: 1 = real MQ-2 on PIN_GAS (Dr. Ofoli approved, Dec 16 2026)
+#endif
 
 // ---- MQTT (sheet section 4) ----
 #define NODE_ID           "node1"
@@ -46,6 +49,8 @@
 #define PIN_LED        2    // on-board LED: heater / buzzer / light level in sim
 #define PIN_BOOT_BTN   0    // BOOT button, active low: motion in sim
 #define PIN_POT        34   // optional pot (SIM_POT=1)
+#define PIN_GAS        34   // alarm: MQ-2 AO through 10k (top) / 20k (bottom) divider (HAS_MQ2=1)
+#define GAS_DIVIDER    1.5f // AO volts = pin volts x (10k + 20k) / 20k
 #define PIN_MOTION     27   // PIR (or Nano simulator D2 through a divider)
 #define PIN_DOOR       26   // reed switch (or Nano simulator D3 through a divider)
 #define PIN_SERVO_PAN  18

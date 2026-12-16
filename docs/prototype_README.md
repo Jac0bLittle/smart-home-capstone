@@ -119,9 +119,17 @@ passes `system_check`. With `SIM_INPUTS=1`, sim commands override real readings.
 | Node | Parts and pins | Topics |
 |---|---|---|
 | climate | SHT40 0x44 + BME680 0x77 (I2C 21/22); heater gate GPIO25 (Q1); fan gate GPIO26 (Q2, 1 kHz PWM) | `temp_c`, `humidity_pct` (SHT40); `pressure_hpa`, `gas_kohm`, `temp2_c` (BME680) |
-| alarm | PIR GPIO27; reed GPIO26 with 10k pull-up (HIGH = open, plain INPUT when `SIM_INPUTS=0`); buzzer gate GPIO25 (Q3) | unchanged; gas stays on sim (no MQ-2 in the final circuit) |
+| alarm | PIR GPIO27; reed GPIO26 with 10k pull-up (HIGH = open, plain INPUT when `SIM_INPUTS=0`); buzzer gate GPIO25 (Q3); MQ-2 AO through 10k/20k divider on GPIO34 (env `alarm_mq2`) | `gas_raw`; with `alarm_mq2` also `gas_mv` (sensor AO in mV). Plain `alarm` keeps gas on sim |
 | lighting | BH1750 0x23 (I2C); PIR GPIO27; WS2812B x `STRIP_LEDS` (120) on GPIO16 via 74AHCT125 | `lux` from the BH1750; strip follows power/brightness/color, capped at `STRIP_MAX_MA` (3000 mA) |
 | solar | LDR TL/TR/BL/BR GPIO32/33/35/39; servos GPIO18/19; INA219 0x40 (tracked) + 0x41 (reference) | `panel_v`, `panel_ma`, `panel_mw` (0x40), `ref_mw` (0x41) |
+
+MQ-2 gas sensor (alarm, approved by Dr. Ofoli Dec 16 2026): VCC to 5 V (heater about
+150 mA), GND, AO -> 10 kΩ -> GPIO34 -> 20 kΩ -> GND (5 V to 3.3 V; optional 100 nF from
+GPIO34 to GND), DO not connected. Build `pio run -e alarm_mq2` (`HAS_MQ2=1`,
+`SIM_INPUTS=0`). Burn the sensor in powered for 24-48 h once; after every power-up the
+node waits 180 s, learns the clean-air baseline, then flags gas at baseline + 800 counts
+for 3 samples (clears 200 counts lower). `sim gas <raw>` overrides the real reading for
+60 s, so system_check still works. Tune `GAS_DELTA` in node_alarm.cpp from real readings.
 
 Climate also cuts the heater (`event/heater_cutoff` = `sensor_lost`) if a real
 temperature sensor stops answering for 10 s. `firmware/wiring_test` checks every part
