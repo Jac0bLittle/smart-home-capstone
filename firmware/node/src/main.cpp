@@ -29,6 +29,7 @@ static uint32_t reconnects = 0;
 static bool everConnected = false;
 static bool hubUp = false;
 static bool restoring = false, restored = false;
+static uint32_t identifyUntil = 0;   // cmd/identify: blink the on-board LED to find the board
 static uint32_t restoreUntil = 0;
 static uint32_t lastBeat = 0, lastSlow = 0;
 static bool wasUp = false;
@@ -109,6 +110,16 @@ static void handle(const String &topic, const String &payload) {
     return;
   }
   if (name == "publish_all") { nodePublishAll(); publishHeartbeat(true); return; }
+  if (name == "identify") {                 // blink the on-board LED for <payload> s (default 30, 0 = stop)
+    long s = payload.length() ? payload.toInt() : 30;
+    s = s < 0 ? 0 : (s > 300 ? 300 : s);
+    identifyUntil = s ? millis() + (uint32_t)s * 1000UL : 0;
+    if (s && !identifyUntil) identifyUntil = 1;
+    if (!s) halLed(0);
+    pubEvent("identify", String(s));
+    nlog("identify %ld s", s);
+    return;
+  }
 #if SIM_INPUTS
   if (name == "sim") {
     if (payload == "drop") { netForceDrop(); return; }
@@ -254,6 +265,10 @@ void loop() {
   }
 
   if (!restoring) nodeLoop(millis());   // hold control for the 1.5 s restore window
+  if (identifyUntil) {                   // after nodeLoop so it wins over the node's own LED use
+    if ((int32_t)(millis() - identifyUntil) >= 0) { identifyUntil = 0; halLed(0); }
+    else halLed((millis() / 250) % 2 ? 100 : 0);
+  }
 
   if (mqtt.connected()) {
     now = millis();
