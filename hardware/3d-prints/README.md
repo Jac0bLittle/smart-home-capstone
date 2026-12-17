@@ -94,3 +94,7 @@ The servo numbers are typical MG90S datasheet values (body 22.8 × 12.4 mm, tab 
 - OYINDAMOLA5 Edge-AI Dual-Axis Solar Tracker `Pan_Tilt_Bracket.stl` (CC BY 4.0): rejected; it's a 120-triangle block model sized for MG996R servos with no servo pockets or holes.
 - Hackster "Pan & Tilt Assembly for MG90S Servos" (TheSmallWonder): a good off-the-shelf pan/tilt head if you prefer it, but no license is posted and it has no panel plate or LDR divider.
 - Shade divider: R. Weissbach and I. Aunkst, "A microcontroller based solar panel tracking system," ASEE 2007 (research/references.md [19]).
+
+## Viewing the assembly in a browser
+
+`assembly/everything_viewer.html` is one self-contained file (three.js and the model are inlined): double-click it to open in any browser, no install or internet needed. Drag to orbit, scroll to zoom, use the buttons to jump to each assembly, and click a part to see its name. Rebuild it after changing `everything.glb` with `python3 src/make_viewer_html.py` (bundle steps are in that script).
