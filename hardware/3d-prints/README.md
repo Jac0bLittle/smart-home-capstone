@@ -1,12 +1,21 @@
 # 3D-printed parts
 
-Seven parts, all generated from one parametric script (`src/make_parts.py`). Change a number at the top of the script and re-run it to regenerate the STLs:
+Nine parts, all generated from one parametric script (`src/make_parts.py`). Change a number at the top of the script and re-run it to regenerate the STLs:
 
 ```bash
 pip install manifold3d trimesh
 python3 src/make_parts.py stl            # writes stl/*.stl
 python3 src/make_parts.py stl --check    # also runs the tracker tilt-sweep collision check
+python3 src/make_parts.py stl --assembly # also writes assembly/*.glb + PNG previews (everything put together)
 ```
+
+The script needs `manifold3d` 3.x (`pip install "manifold3d<4"`); version 4 renamed `set_circular_segments`.
+
+## Assembly views
+
+`assembly/everything.glb` shows all parts put together as intended: the tracker, the climate fan + heater and both
+sensor housings. It opens in Windows 3D Viewer or any glTF viewer. Each assembly also has its own `.glb` and a `.png`.
+Bought parts (servos, panel, fan, heater, sensor boards) are plain stand-in blocks, there only to show placement.
 
 All dimensions are in mm. Total print volume is about 90 cm³ (~115 g of filament).
 
@@ -14,11 +23,13 @@ All dimensions are in mm. Total print volume is about 90 cm³ (~115 g of filamen
 |---|---|---|---|
 | `tracker_base.stl` | Holds the pan (azimuth) MG90S upright; screws to the roof or mast | PLA | Flat on bed, no supports |
 | `tracker_yoke.stl` | Sits on the pan servo horn; left arm carries the tilt MG90S, right arm is the M3 pivot | PLA | Base flat on bed, no supports (servo window bridges 23 mm) |
-| `tracker_panel_plate.stl` | Tray for the 110 × 60 mm panel, plus the 4-LDR seat with a cross-shaped shade divider | PLA | Flat on bed, no supports |
+| `tracker_panel_plate.stl` | Tray for the 136.5 × 109.5 mm (5 3/8 × 4 5/16 in) panel, plus the 4-LDR seat with a cross-shaped shade divider. 179 × 116 mm, so it needs a bed of at least 180 mm | PLA | Flat on bed, no supports |
 | `tracker_tilt_ears.stl` | Two ears that bolt under the plate: left one takes the tilt servo's single-arm horn, right one the M3 pivot | PLA | As exported (outer face down), no supports |
 | `pir_wall_bezel.stl` | Mounts an HC-SR501 behind a 24 mm hole in a wall; dome pokes through | PLA | Flat on bed (countersunk face down), no supports |
-| `climate_fan_heater_bracket.stl` | Holds the 40 mm fan; the heater plate stands edge-on in a groove in front of it so air washes both sides | **PETG** (sits next to the heater; KSD9700 opens at 50 °C, PLA softens near 55 °C) | Foot flat on bed, no supports |
-| `sensor_vent_housing.stl` | Slotted cradle for the BME680 or SHT40 (inner 26 × 32 × 12 mm), screwed to a wall with its open side against the wall | PLA | Open side **down** on the bed, no supports |
+| `climate_fan_heater_bracket.stl` | Holds the 40 mm fan on its **inside** face (the side with the rail); the heater disc stands edge-on in the groove in front of it so air washes both sides | **PETG** (sits next to the heater; KSD9700 opens at 50 °C, PLA softens near 55 °C) | Foot flat on bed, no supports |
+| `heater_backing_disc.stl` | Rigid 63 mm disc for the 2 3/8 in (60.3 mm) adhesive film heater; its key drops into the bracket groove | **PETG** | Flat on bed, no supports |
+| `sensor_vent_housing.stl` | Slotted cradle for the SHT40 (inner 26 × 32 × 12 mm; the board stands on its side), screwed to a wall with its open side against the wall | PLA | Open side **down** on the bed, no supports |
+| `sensor_vent_housing_bme680.stl` | Deeper cradle for the pre-soldered BME680 (inner 30 × 36 × 24 mm): the board lies flat on the vented front face, header and Dupont plugs point at the wall and the wires leave through the 14 mm notch | PLA | Open side **down** on the bed, no supports |
 
 Suggested slicer settings: 0.2 mm layers, 3 walls, 25–40 % infill (tracker parts 40 %).
 
@@ -34,22 +45,45 @@ Suggested slicer settings: 0.2 mm layers, 3 walls, 25–40 % infill (tracker par
 | Pan horn → yoke underside | Double-arm horn in the pocket, 2 × M2 self-tapping through the horn's outer holes; horn screw goes in through the 6 mm hole in the yoke |
 | Tilt servo → yoke left arm | 2 × M2 self-tapping; servo body outside the arm, shaft pointing inward |
 | Single-arm horn → left ear | Horn in the slot, 2 × M2 self-tapping; horn screw through the 6 mm hole |
-| Ears → plate | 4 × M3 × 8 from the top + 4 M3 nuts (hex traps in the ear feet) |
+| Ears → plate | 4 × M3 × 8 socket or pan head from the top + 4 M3 nuts (hex traps in the ear feet). Heads sit in 3.4 mm counterbores, below the panel |
 | Pivot (right arm ↔ right ear) | 1 × M3 × 12 + nyloc nut + 2 washers |
 | Panel → plate | Double-sided foam tape (rim keeps it located) |
 | LDRs | Leads through the 1.1 mm holes, heads in the 5 mm seats, solder underneath, dab of hot glue |
 | PIR → bezel | 2 × M2 × 6 self-tapping; bezel → wall 4 × #4 countersunk wood screws |
-| Fan → bracket | 4 × M3 × 16 + nuts; bracket → floor 2 × #4 wood screws |
-| Heater plate | Edge-on in the 2.2 mm groove, Kapton tape to the rail; KSD9700 taped/epoxied to the plate |
+| Fan → bracket | Fan on the inside face, 4 × M3 × 16 + nuts; bracket → floor 2 × #4 wood screws |
+| Heater | Film heater stuck to `heater_backing_disc` (leads up through the top notch); disc key in the 2.4 mm groove; KSD9700 taped/epoxied to the heater, lower half |
 | Sensor housing → wall | 2 × #4 wood screws |
 
 Steel M3 screws (8, 12, 16 mm), M3 nuts/nylocs/washers and #4 wood screws are not on the electronics order: get them from the lab or with the house materials.
 
+## Tracker ears: which way they face
+
+Both ears hang **under** the plate with their round end (the hole) down toward the yoke and their flat foot bolted
+to the plate's underside. Each foot points **inward**, toward the middle of the plate. The **left** ear (the one with
+the rectangular horn slot) goes on the tilt-servo side: its slot faces **outward**, toward the servo, and the
+servo's single-arm horn sits in it. The **right** ear (plain round hole) goes on the pivot side, on the M3 bolt.
+See `assembly/solar_tracker_level.png`.
+
 ## Tracker geometry and limits
 
-- Tilt axis is 29 mm above the yoke's underside and 26 mm below the plate's underside. The check in `make_parts.py --check` sweeps the plate (with ears) from −75° to +75° against the yoke and a model of the tilt servo: **no contact anywhere in that range.** Keep the firmware tilt limit at about ±65° from level for margin.
+- Tilt axis is 29 mm above the yoke's underside and 26 mm below the plate's underside. The check in `make_parts.py --check` sweeps the plate (with ears, at the Dec 17 panel size) from −75° to +75° against the yoke, a model of the tilt servo, the pan base, the pan servo and the roof: **no contact anywhere in that range.** Keep the firmware tilt limit at about ±65° from level for margin.
+- The bigger panel makes the moving part heavier (plate about 95 cm³ of plastic). MG90S torque is about 2 kg·cm; print the plate at 25 % infill if the tilt servo struggles.
 - The LDR quad sits 75 mm from the tilt axis at the +x end of the plate, outside the panel's shadow. The divider walls are 22 mm tall: Weissbach & Aunkst found a "blinder" raised the left/right difference from 0.9 % to 7.9 % at 10° off-sun.
 - Wire paths: pan servo wire exits through the slot in the base; panel leads go through the 12 × 8 mm hole in the plate centre.
+
+## Fit results (Dec 17 2026 prints)
+
+| Part | Result | Change |
+|---|---|---|
+| tracker_base | Perfect fit | none |
+| tracker_yoke | Perfect fit | none |
+| tracker_panel_plate | Panel is 136.5 × 109.5 mm, not 110 × 60; ear screw heads stuck up into the panel; LDR holes slightly small | Resized to the panel; plate 3 → 5 mm with 6.8 × 3.4 mm counterbores; LDR lead holes 1.1 → 1.4 mm, head seats 5.4 → 5.9 mm |
+| tracker_tilt_ears | Orientation unclear | Explained above; no change |
+| pir_wall_bezel | Perfect fit | none |
+| climate_fan_heater_bracket | Fan mounted inside hit the groove; heater too flimsy to stand | Fan goes inside (rail moved out 13 mm, fan centre raised); new `heater_backing_disc` |
+| sensor_vent_housing | Pre-soldered BME680 does not fit; SHT40 fits on its side | Kept for the SHT40; new `sensor_vent_housing_bme680` |
+
+Panel thickness is still assumed at 3 mm; measure it and change `PANEL_T` if different.
 
 ## Fit to check on the first print
 
