@@ -25,8 +25,9 @@ PILOT = 1.8                    # pilot hole for the servo's M2 self-tapping scre
 M3 = 3.4                       # M3 clearance
 HORN_W, HORN_DEPTH = 6.5, 1.8  # horn-arm pocket width / depth
 
-# solar panel (6 V 1-2 W mini panel, ~110 x 60 mm; measure yours)
-PANEL_L, PANEL_W, PANEL_T = 110.0, 60.0, 3.0
+# solar panel, measured Dec 17 2026: 5 3/8" x 4 5/16" (136.5 x 109.5 mm); thickness assumed 3 mm
+PANEL_L, PANEL_W, PANEL_T = 136.5, 109.5, 2.5   # thickness measured ~2-3 mm
+INCH = 25.4
 
 def box(x0, x1, y0, y1, z0, z1):
     return Manifold.cube([x1 - x0, y1 - y0, z1 - z0]).translate([x0, y0, z0])
@@ -71,7 +72,7 @@ def tracker_base():
 A = 30.0          # inner face of each yoke arm (|x|)
 ARM_T = 4.0
 BASE_T = 4.0
-AXIS_Z = BASE_T + 25.0   # tilt axis height above the bottom of the yoke
+AXIS_Z = BASE_T + 25.0   # tilt axis height above the bottom of the yoke (printed Dec 17: fits, unchanged)
 YK_Y0, YK_Y1 = HOLE_Y[0] - 4, HOLE_Y[1] + 4
 
 def tracker_yoke():
@@ -98,7 +99,9 @@ def tracker_yoke():
 
 # =============== 3. tracker_panel_plate: panel tray + LDR cross divider ===============
 EAR_GAP = 26.0                     # tilt axis -> underside of plate
-PLATE_T = 3.0
+PLATE_T = 5.0                      # Dec 17: was 3.0; thicker so the ear screw heads sit below the panel
+SCREW_HEAD_D, SCREW_HEAD_H = 6.8, 3.4   # counterbore for an M3 socket/pan head (head <= 3.0 mm tall)
+LDR_LEAD_D, LDR_SEAT_D = 1.4, 5.9  # Dec 17: were 1.1 / 5.4 (too small on the print)
 PLATE_Y = PANEL_W / 2 + 3.0
 PX0, PX1 = -(PANEL_L / 2 + 5), PANEL_L / 2 + 37    # sensor zone at +x
 LDR_CX = PANEL_L / 2 + 20
@@ -144,8 +147,9 @@ def tracker_panel_plate(with_ears=False):
     rim -= box(-10, 10, -iy - 3, -iy + 1, z0, z0 + 20)        # finger notch
     m += rim
     m -= box(-6, 6, -4, 4, z0 - 1, z0 + PLATE_T + 1)            # panel lead hole
-    for x in (-38, 38):                                        # lightening / tape access
-        m -= box(x - 9, x + 9, -12, 12, z0 - 1, z0 + PLATE_T + 1)
+    for x in (-PANEL_L * 0.3, PANEL_L * 0.3):                  # lightening / tape access
+        for y in (-PANEL_W * 0.25, PANEL_W * 0.25):
+            m -= box(x - 12, x + 12, y - 12, y + 12, z0 - 1, z0 + PLATE_T + 1)
     # LDR quad + cross-shaped blinder (Weissbach & Aunkst)
     wall_h, wall_t, half = 22.0, 1.6, 16.0
     m += box(LDR_CX - half, LDR_CX + half, -wall_t/2, wall_t/2, z0 + PLATE_T, z0 + PLATE_T + wall_h)
@@ -154,14 +158,14 @@ def tracker_panel_plate(with_ears=False):
         for sy in (-1, 1):
             cx, cy = LDR_CX + sx * 6.5, sy * 6.5
             for dx in (-1.7, 1.7):                  # two leads, 3.4 mm pitch
-                m -= cyl_z(1.1, z0 - 1, z0 + PLATE_T + 1, cx + dx, cy)
-            m -= cyl_z(5.4, z0 + PLATE_T - 1.0, z0 + PLATE_T + 1, cx, cy)  # seat for 5 mm head
+                m -= cyl_z(LDR_LEAD_D, z0 - 1, z0 + PLATE_T + 1, cx + dx, cy)
+            m -= cyl_z(LDR_SEAT_D, z0 + PLATE_T - 1.0, z0 + PLATE_T + 1, cx, cy)  # seat for 5 mm head
     # M3 holes for the two ears' feet
     for (x0, x1), inb in ((L_EAR, +1), (R_EAR, -1)):
         f0, f1 = ear_foot_x(x0, x1, inb)
         for y in EAR_BOLT_Y:
             m -= cyl_z(M3, z0 - 1, z0 + PLATE_T + 1, (f0 + f1) / 2, y)
-            m -= cyl_z(6.0, z0 + PLATE_T - 1.5, z0 + PLATE_T + 1, (f0 + f1) / 2, y)  # head recess (panel sits on top)
+            m -= cyl_z(SCREW_HEAD_D, z0 + PLATE_T - SCREW_HEAD_H, z0 + PLATE_T + 1, (f0 + f1) / 2, y)  # head fully below the panel
     if with_ears:
         m += left_ear() + right_ear()
     return m
@@ -189,23 +193,47 @@ def pir_wall_bezel():
             m -= Manifold.cylinder(1.6, 1.5, 3.0).translate([x, y, -0.01])  # countersink
     return m
 
-# =============== 5. climate_fan_heater_bracket ===============
+# =============== 5. climate_fan_heater_bracket + heater_backing_disc ===============
+# Dec 17: the fan now mounts on the INSIDE face (the groove used to be 9 mm away and the 10 mm fan hit it).
+# The heater is a 2 3/8" (60.3 mm) round adhesive film, too flimsy to stand alone, so it is stuck to a printed
+# PETG disc (heater_backing_disc) whose key drops into the groove. Fan centre raised to the disc centre.
+FAN_SIZE, FAN_T, FAN_PITCH = 40.0, 10.0, 32.0
+HEATER_D = 2.375 * INCH            # 60.3 mm
+DISC_D, DISC_T = HEATER_D + 3.0, 2.0
+GROOVE_W, GROOVE_DEPTH = 2.4, 4.5
+BR_T = 3.0
+RAIL_Y0 = BR_T + FAN_T + 3.0       # rail starts past the fan
+RAIL_LEN = 52.0
+RAIL_TOP = BR_T + 6.0
+FAN_Z = RAIL_TOP + DISC_D / 2 - 2.0   # fan centre = disc centre
+
 def climate_fan_heater_bracket():
-    t = 3.0
-    foot = box(-25, 25, 0, 62, 0, t)
+    t = BR_T
+    foot = box(-25, 25, 0, RAIL_Y0 + RAIL_LEN + 4, 0, t)
     for x in (-19, 19):
-        foot -= cyl_z(3.0, -1, t + 1, x, 6)             # screws into the floor
-    face = box(-23, 23, 0, t, 0, 46 + t)
-    face -= Manifold.cylinder(t + 2, 19).rotate([-90, 0, 0]).translate([0, -1, 23 + t])   # airflow hole
-    for x in (-16, 16):
-        for z in (-16, 16):
-            face -= Manifold.cylinder(t + 2, M3 / 2).rotate([-90, 0, 0]).translate([x, -1, 23 + t + z])
-    # heater plate stands edge-on in the airflow, in a groove 8 mm in front of the fan
-    rail = box(-4, 4, t + 6, t + 58, t, t + 6)
-    rail -= box(-1.1, 1.1, t + 8, t + 59, t + 1.5, t + 7)    # 2.2 mm groove (shim thinner plates)
+        foot -= cyl_z(3.0, -1, t + 1, x, RAIL_Y0 + RAIL_LEN - 4)      # screws into the floor
+    face = box(-23, 23, 0, t, 0, FAN_Z + FAN_SIZE / 2 + 3)
+    face -= Manifold.cylinder(t + 2, 19).rotate([-90, 0, 0]).translate([0, -1, FAN_Z])   # airflow hole
+    for x in (-FAN_PITCH / 2, FAN_PITCH / 2):
+        for z in (-FAN_PITCH / 2, FAN_PITCH / 2):
+            face -= Manifold.cylinder(t + 2, M3 / 2).rotate([-90, 0, 0]).translate([x, -1, FAN_Z + z])
+    rail = box(-4, 4, RAIL_Y0, RAIL_Y0 + RAIL_LEN, t, RAIL_TOP)
+    rail -= box(-GROOVE_W / 2, GROOVE_W / 2, RAIL_Y0 + 2, RAIL_Y0 + RAIL_LEN + 1, RAIL_TOP - GROOVE_DEPTH, RAIL_TOP + 1)
     m = foot + face + rail
-    m += box(-25, -22, t, 20, t, 20) + box(22, 25, t, 20, t, 20)   # side gussets
+    m += box(-25, -22, t, RAIL_Y0 - 1, t, FAN_Z) + box(22, 25, t, RAIL_Y0 - 1, t, FAN_Z)   # side gussets (clear of the fan)
     return m
+
+def heater_backing_disc(placed=False):
+    """PETG disc for the round film heater. Prints flat; stands in the bracket groove on its key."""
+    r = DISC_D / 2
+    d = Manifold.cylinder(DISC_T, r)                                  # in x-y, thickness along z
+    key_len = 30.0
+    d += box(-key_len / 2, key_len / 2, -r - GROOVE_DEPTH + 0.3 + 2.0, -r + 2.5, 0, DISC_T)   # key below the disc
+    d -= box(-r - 1, r + 1, -r - 10, -r + 2.0, -1, DISC_T + 1) - box(-key_len / 2, key_len / 2, -r - 10, -r + 2.0, -1, DISC_T + 1)
+    d -= box(-3, 3, r - 6, r + 1, -1, DISC_T + 1)                     # lead notch at the top
+    if placed:   # stand it in the groove: disc plane = y-z, centred on the fan axis
+        d = d.rotate([90, 0, 0]).rotate([0, 0, 90]).translate([-DISC_T / 2, RAIL_Y0 + RAIL_LEN / 2, FAN_Z])
+    return d
 
 # =============== 6. sensor_vent_housing: BME680 / SHT40 ===============
 def sensor_vent_housing():
@@ -224,6 +252,34 @@ def sensor_vent_housing():
         m -= cyl_z(3.0, ih + w - 4, ih + w + 1, x, 0)
     return m
 
+# Dec 17: the BME680 only fits lying flat on the closed face, and its cable needs a way out. Its socket is
+# side-entry (cable leaves parallel to the board), so the box stays shallow with cable slots at board level.
+# The original sensor_vent_housing stays for the SHT40 (fits on its side).
+# BME680 measured Dec 17: board ~20 x 27 mm, ~7-8 mm tall with its side-entry
+# cable connector (cable leaves parallel to the board, not upward).
+# 28 x 34 inside fits the board plus the plugged cable whichever edge the socket is on.
+BME_IW, BME_IL, BME_IH = 28.0, 34.0, 11.0
+
+def sensor_vent_housing_bme680():
+    iw, il, ih, w = BME_IW, BME_IL, BME_IH, 1.8
+    m = box(-iw/2 - w, iw/2 + w, -il/2 - w, il/2 + w, 0, ih + w)
+    m -= box(-iw/2, iw/2, -il/2, il/2, w, ih + w + 1)                # open top = back against wall
+    for i in range(5):                                               # vent slots, both long sides
+        y = -il/2 + 5 + i * 6.0
+        m -= box(-iw/2 - w - 1, iw/2 + w + 1, y, y + 2.5, w + 2, ih - 1)
+    for i in range(4):                                               # vent slots in the closed face (sensor side)
+        x = -iw/2 + 6 + i * 6.0
+        m -= box(x, x + 2.5, -il/2 + 6, il/2 - 6, -1, w + 1)
+    # side cable slots at board level, open to the back so the plugged cable drops in
+    m -= box(-8, 8, il/2 - 1, il/2 + w + 1, w + 1.5, ih + w + 1)      # end wall
+    m -= box(iw/2 - 1, iw/2 + w + 1, il/2 - 16, il/2 - 2, w + 1.5, ih + w + 1)   # side wall
+    ox = iw/2 + w                                                    # wall flanges
+    m += box(-ox - 6, -ox + 0.01, -8, 8, ih + w - 2.5, ih + w)
+    m += box(ox - 0.01, ox + 6, -8, 8, ih + w - 2.5, ih + w)
+    for x in (-iw/2 - w - 3, iw/2 + w + 3):
+        m -= cyl_z(3.0, ih + w - 4, ih + w + 1, x, 0)
+    return m
+
 parts = {
     "tracker_base": tracker_base(),
     "tracker_yoke": tracker_yoke(),
@@ -231,7 +287,9 @@ parts = {
     "tracker_tilt_ears": tracker_tilt_ears(),
     "pir_wall_bezel": pir_wall_bezel(),
     "climate_fan_heater_bracket": climate_fan_heater_bracket(),
+    "heater_backing_disc": heater_backing_disc(),
     "sensor_vent_housing": sensor_vent_housing(),
+    "sensor_vent_housing_bme680": sensor_vent_housing_bme680(),
 }
 meshes = {k: save(v, k) for k, v in parts.items()}
 
@@ -242,7 +300,130 @@ if __name__ == "__main__" and "--check" in sys.argv:
     body_top = tab_x + (22.7 - SERVO_TAB_UNDER - SERVO_TAB_T)  # MG90S body height 22.7
     servo_tilt = box(tab_x - SERVO_TAB_UNDER, body_top, SY0, SY1, AXIS_Z - SERVO_W/2, AXIS_Z + SERVO_W/2)
     servo_tilt += cyl_x(5.0, body_top, HORN_FACE_X - HORN_DEPTH - 0.2, 0, AXIS_Z)   # spline under the horn
+    # Below the yoke: pan base + pan servo + the roof plane the base screws to (yoke frame).
+    base_z0 = HORN_DEPTH - SERVO_HORN_FACE - 3.0          # base bottom = roof surface
+    below = parts["tracker_base"].translate([0, 0, base_z0])
+    below += box(-SERVO_W/2, SERVO_W/2, SY0, SY1, base_z0 + 3.0, base_z0 + 3.0 + 22.7)   # pan servo body
+    below += box(-300, 300, -300, 300, base_z0 - 5, base_z0)                            # roof
+    ok = []
     for ang in range(-75, 80, 5):
         p = tracker_panel_plate(with_ears=True).rotate([ang, 0, 0]).translate([0, 0, AXIS_Z])
-        a, b = (p ^ yoke).volume(), (p ^ servo_tilt).volume()
-        print(f"tilt {ang:+4d} deg  plate/yoke {a:7.2f}  plate/servo {b:7.2f} mm3")
+        a, b, c = (p ^ yoke).volume(), (p ^ servo_tilt).volume(), (p ^ below).volume()
+        if a == b == c == 0: ok.append(ang)
+        print(f"tilt {ang:+4d} deg  plate/yoke {a:7.2f}  plate/servo {b:7.2f}  plate/base+roof {c:8.2f} mm3")
+    print(f"collision-free tilt (5 deg steps): {min(ok)} to {max(ok)} deg from level" if ok else "no free angle")
+
+# =============== assemblies: everything put together as intended (python3 make_parts.py stl --assembly) ===============
+# Writes assembly/*.glb (colour, opens in Windows 3D Viewer / any glTF viewer) and preview PNGs.
+# Bought parts (servos, panel, fan, heater, sensors) are simple stand-in blocks, sized from the datasheets
+# and Jacob's measurements; they are for looking at, not for printing.
+if __name__ == "__main__" and "--assembly" in sys.argv:
+    ADIR = os.path.join(os.path.dirname(os.path.abspath(OUT)), "assembly")
+    os.makedirs(ADIR, exist_ok=True)
+    COL = {"print": [70, 130, 200, 255], "petg": [60, 170, 150, 255], "servo": [40, 40, 45, 255],
+           "panel": [25, 35, 90, 255], "ldr": [230, 120, 40, 255], "fan": [30, 30, 30, 255],
+           "heater": [210, 110, 30, 255], "pcb": [30, 120, 60, 255], "metal": [170, 170, 170, 255],
+           "roof": [150, 110, 80, 255], "wall": [200, 190, 170, 255], "header": [20, 20, 20, 255]}
+
+    def tm(m):
+        mesh = m.to_mesh()
+        return trimesh.Trimesh(vertices=np.asarray(mesh.vert_properties)[:, :3], faces=np.asarray(mesh.tri_verts))
+
+    ALL = []
+    def scene(items, name, views, hide=()):
+        ALL.append((name, items))
+        sc = trimesh.Scene()
+        for i, (m, c, label) in enumerate(items):
+            t = tm(m); t.visual.face_colors = COL[c]
+            sc.add_geometry(t, node_name=f"{i:02d}_{label}", geom_name=f"{i:02d}_{label}")
+        sc.export(os.path.join(ADIR, name + ".glb"))
+        import matplotlib; matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+        from mpl_toolkits.mplot3d.art3d import Poly3DCollection
+        fig = plt.figure(figsize=(5.5 * len(views), 5.5))
+        allv = np.vstack([tm(m).vertices for m, _, _ in items])
+        mn, mx = allv.min(0), allv.max(0); c0 = (mn + mx) / 2; r = (mx - mn).max() / 2
+        light = np.array([0.4, -0.5, 0.77])
+        for k, (elev, azim, title) in enumerate(views):
+            ax = fig.add_subplot(1, len(views), k + 1, projection="3d")
+            tris, cols = [], []                      # one collection, so faces are depth-sorted together
+            for m, c, label in items:
+                if label in hide: continue
+                t = tm(m); base = np.array(COL[c][:3]) / 255
+                sh = 0.45 + 0.55 * np.clip(t.face_normals @ light, 0, 1)
+                tris.append(t.vertices[t.faces]); cols.append(base * sh[:, None])
+            ax.add_collection3d(Poly3DCollection(np.vstack(tris), facecolors=np.vstack(cols), edgecolor="none"))
+            ax.set_xlim(c0[0] - r, c0[0] + r); ax.set_ylim(c0[1] - r, c0[1] + r); ax.set_zlim(c0[2] - r, c0[2] + r)
+            ax.view_init(elev, azim); ax.set_axis_off(); ax.set_title(title, fontsize=10)
+        plt.tight_layout(); plt.savefig(os.path.join(ADIR, name + ".png"), dpi=110); plt.close(fig)
+        print("assembly", name)
+
+    # ---- solar tracker (yoke frame: yoke bottom z = 0, tilt axis at AXIS_Z) ----
+    base_z0 = HORN_DEPTH - SERVO_HORN_FACE - 3.0
+    def servo_body():    # MG90S stand-in in its own frame: shaft at origin pointing +z, body bottom at z=0
+        b = box(-SERVO_W/2, SERVO_W/2, SY0, SY1, 0, 22.7)
+        b += box(-SERVO_W/2, SERVO_W/2, HOLE_Y[0] - 2.5, HOLE_Y[1] + 2.5, SERVO_TAB_UNDER, SERVO_TAB_UNDER + SERVO_TAB_T)
+        b += cyl_z(5.0, 22.7, SERVO_HORN_FACE - HORN_DEPTH)
+        return b
+    def tracker(tilt):
+        it = [(box(-90, 90, -90, 90, base_z0 - 4, base_z0), "roof", "roof"),
+              (parts["tracker_base"].translate([0, 0, base_z0]), "print", "tracker_base"),
+              (servo_body().translate([0, 0, base_z0 + 3.0]), "servo", "pan_servo"),
+              (box(-16, 16, -HORN_W/2, HORN_W/2, 0, HORN_DEPTH), "metal", "pan_horn"),
+              (parts["tracker_yoke"], "print", "tracker_yoke")]
+        # tilt servo: body outside the left arm, shaft along +x on the tilt axis
+        ts = servo_body().rotate([0, 90, 0]).translate([-A - ARM_T - SERVO_TAB_UNDER - SERVO_TAB_T, 0, AXIS_Z])
+        it.append((ts, "servo", "tilt_servo"))
+        it.append((cyl_x(3.0, A, A + ARM_T + 6, 0, AXIS_Z), "metal", "m3_pivot_bolt"))
+        def on_plate(m):
+            return m.rotate([tilt, 0, 0]).translate([0, 0, AXIS_Z])
+        it.append((on_plate(tracker_panel_plate()), "print", "panel_plate"))
+        it.append((on_plate(left_ear()), "print", "left_ear_horn_side"))
+        it.append((on_plate(right_ear()), "print", "right_ear_pivot_side"))
+        it.append((on_plate(box(-HORN_DEPTH, 0, -HORN_W/2, HORN_W/2, -3, 18).translate([L_EAR[0] + HORN_DEPTH, 0, 0])), "metal", "tilt_horn"))
+        top = EAR_GAP + PLATE_T
+        it.append((on_plate(box(-PANEL_L/2, PANEL_L/2, -PANEL_W/2, PANEL_W/2, top, top + PANEL_T)), "panel", "solar_panel"))
+        for sx in (-1, 1):
+            for sy in (-1, 1):
+                it.append((on_plate(cyl_z(5.0, top - 1.0, top + 2.5, LDR_CX + sx * 6.5, sy * 6.5)), "ldr", "ldr"))
+        return it
+    scene(tracker(0), "solar_tracker_level", [(25, -60, "level"), (5, -90, "from the side (tilt axis)"), (60, 30, "from above")])
+    scene(tracker(40), "solar_tracker_tilted_40deg", [(20, -60, "tilted 40 deg"), (0, 0, "along the tilt axis")])
+
+    # ---- climate: fan on the inside face, heater on its disc in the groove ----
+    fan = box(-FAN_SIZE/2, FAN_SIZE/2, BR_T, BR_T + FAN_T, FAN_Z - FAN_SIZE/2, FAN_Z + FAN_SIZE/2)
+    fan -= Manifold.cylinder(FAN_T + 2, 18).rotate([-90, 0, 0]).translate([0, BR_T - 1, FAN_Z])
+    fan += Manifold.cylinder(FAN_T, 7).rotate([-90, 0, 0]).translate([0, BR_T, FAN_Z])
+    heater = Manifold.cylinder(0.4, HEATER_D / 2).rotate([0, 90, 0]).translate([DISC_T / 2, RAIL_Y0 + RAIL_LEN / 2, FAN_Z])
+    ksd = box(DISC_T / 2 + 0.4, DISC_T / 2 + 4.4, RAIL_Y0 + RAIL_LEN / 2 - 5, RAIL_Y0 + RAIL_LEN / 2 + 5, FAN_Z - 10, FAN_Z - 4)
+    climate = [(box(-40, 40, -10, 90, -3, 0), "wall", "floor"),
+               (parts["climate_fan_heater_bracket"], "petg", "fan_heater_bracket"),
+               (fan, "fan", "fan_40mm"),
+               (heater_backing_disc(placed=True), "petg", "heater_backing_disc"),
+               (heater, "heater", "heater_film"),
+               (ksd, "metal", "ksd9700")]
+    scene(climate, "climate_fan_heater", [(20, -55, "fan inside, heater disc in the groove"), (10, 0, "airflow ->")])
+
+    # ---- sensor housings on a wall (open side against the wall) ----
+    w = 1.8
+    bme = parts["sensor_vent_housing_bme680"]
+    board = box(-10, 10, -15.5, 11.5, w, w + 1.6)                    # BME680 breakout (20 x 27) on the vented face
+    pins = box(-6, 6, 9.5, 14.5, w + 1.6, w + 1.6 + 6)               # side-entry cable socket
+    dupont = box(-5, 5, 14.5, 22, w + 2.5, w + 4.5)                  # flat cable out through the end slot
+    sht = parts["sensor_vent_housing"].translate([60, 0, 0])
+    shtb = box(-0.8, 0.8, -6, 6, w, w + 10).translate([60, 0, 0])   # SHT40 on its side
+    wallz = max(BME_IH, 12.0) + w
+    sensors = [(bme, "print", "vent_housing_bme680"), (board, "pcb", "bme680_board"), (pins, "metal", "header"),
+               (dupont, "header", "dupont_plugs"), (sht, "print", "vent_housing_sht40"), (shtb, "pcb", "sht40_board"),
+               (box(-40, 100, -40, 40, wallz, wallz + 3), "wall", "wall")]
+    scene(sensors, "sensor_housings", [(-35, -60, "front (vented) face, toward the room"), (45, -60, "inside (wall side)")],
+          hide=("wall",))
+
+    # everything in one file, side by side: tracker | climate | sensors
+    sc = trimesh.Scene()
+    for (name, items), dx in zip([a for a in ALL if a[0] != "solar_tracker_tilted_40deg"], (0, 200, 330)):
+        for i, (m, c, label) in enumerate(items):
+            t = tm(m.translate([dx, 0, 0])); t.visual.face_colors = COL[c]
+            sc.add_geometry(t, node_name=f"{name}/{i:02d}_{label}", geom_name=f"{name}/{i:02d}_{label}")
+    sc.export(os.path.join(ADIR, "everything.glb"))
+    print("assembly everything")
