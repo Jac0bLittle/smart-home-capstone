@@ -26,7 +26,7 @@ M3 = 3.4                       # M3 clearance
 HORN_W, HORN_DEPTH = 6.5, 1.8  # horn-arm pocket width / depth
 
 # solar panel, measured Dec 17 2026: 5 3/8" x 4 5/16" (136.5 x 109.5 mm); thickness assumed 3 mm
-PANEL_L, PANEL_W, PANEL_T = 136.5, 109.5, 3.0
+PANEL_L, PANEL_W, PANEL_T = 136.5, 109.5, 2.5   # thickness measured ~2-3 mm
 INCH = 25.4
 
 def box(x0, x1, y0, y1, z0, z1):
@@ -252,10 +252,13 @@ def sensor_vent_housing():
         m -= cyl_z(3.0, ih + w - 4, ih + w + 1, x, 0)
     return m
 
-# Dec 17: the pre-soldered BME680 (header + wires) does not fit the 12 mm-deep housing; it only fits lying
-# flat on the closed face. This version is deep enough for header + Dupont plugs, with vents in that face too.
+# Dec 17: the BME680 only fits lying flat on the closed face, and its cable needs a way out. Its socket is
+# side-entry (cable leaves parallel to the board), so the box stays shallow with cable slots at board level.
 # The original sensor_vent_housing stays for the SHT40 (fits on its side).
-BME_IW, BME_IL, BME_IH = 30.0, 36.0, 24.0
+# BME680 measured Dec 17: board ~20 x 27 mm, ~7-8 mm tall with its side-entry
+# cable connector (cable leaves parallel to the board, not upward).
+# 28 x 34 inside fits the board plus the plugged cable whichever edge the socket is on.
+BME_IW, BME_IL, BME_IH = 28.0, 34.0, 11.0
 
 def sensor_vent_housing_bme680():
     iw, il, ih, w = BME_IW, BME_IL, BME_IH, 1.8
@@ -263,11 +266,13 @@ def sensor_vent_housing_bme680():
     m -= box(-iw/2, iw/2, -il/2, il/2, w, ih + w + 1)                # open top = back against wall
     for i in range(5):                                               # vent slots, both long sides
         y = -il/2 + 5 + i * 6.0
-        m -= box(-iw/2 - w - 1, iw/2 + w + 1, y, y + 2.5, w + 3, ih - 3)
+        m -= box(-iw/2 - w - 1, iw/2 + w + 1, y, y + 2.5, w + 2, ih - 1)
     for i in range(4):                                               # vent slots in the closed face (sensor side)
         x = -iw/2 + 6 + i * 6.0
         m -= box(x, x + 2.5, -il/2 + 6, il/2 - 6, -1, w + 1)
-    m -= box(-7, 7, il/2 - 1, il/2 + w + 1, ih + w - 9, ih + w + 1)   # cable notch for the Dupont wires
+    # side cable slots at board level, open to the back so the plugged cable drops in
+    m -= box(-8, 8, il/2 - 1, il/2 + w + 1, w + 1.5, ih + w + 1)      # end wall
+    m -= box(iw/2 - 1, iw/2 + w + 1, il/2 - 16, il/2 - 2, w + 1.5, ih + w + 1)   # side wall
     ox = iw/2 + w                                                    # wall flanges
     m += box(-ox - 6, -ox + 0.01, -8, 8, ih + w - 2.5, ih + w)
     m += box(ox - 0.01, ox + 6, -8, 8, ih + w - 2.5, ih + w)
@@ -402,9 +407,9 @@ if __name__ == "__main__" and "--assembly" in sys.argv:
     # ---- sensor housings on a wall (open side against the wall) ----
     w = 1.8
     bme = parts["sensor_vent_housing_bme680"]
-    board = box(-9, 9, -12, 12, w, w + 1.6)                         # BME680 breakout lying on the vented face
-    pins = box(-8, 8, 10, 12.5, w + 1.6, w + 1.6 + 8.5)              # header pins
-    dupont = box(-8, 8, 10, 12.5, w + 1.6 + 8.5, w + 1.6 + 8.5 + 12) # Dupont plugs
+    board = box(-10, 10, -15.5, 11.5, w, w + 1.6)                    # BME680 breakout (20 x 27) on the vented face
+    pins = box(-6, 6, 9.5, 14.5, w + 1.6, w + 1.6 + 6)               # side-entry cable socket
+    dupont = box(-5, 5, 14.5, 22, w + 2.5, w + 4.5)                  # flat cable out through the end slot
     sht = parts["sensor_vent_housing"].translate([60, 0, 0])
     shtb = box(-0.8, 0.8, -6, 6, w, w + 10).translate([60, 0, 0])   # SHT40 on its side
     wallz = max(BME_IH, 12.0) + w

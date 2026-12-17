@@ -29,7 +29,7 @@ All dimensions are in mm. Total print volume is about 90 cm³ (~115 g of filamen
 | `climate_fan_heater_bracket.stl` | Holds the 40 mm fan on its **inside** face (the side with the rail); the heater disc stands edge-on in the groove in front of it so air washes both sides | **PETG** (sits next to the heater; KSD9700 opens at 50 °C, PLA softens near 55 °C) | Foot flat on bed, no supports |
 | `heater_backing_disc.stl` | Rigid 63 mm disc for the 2 3/8 in (60.3 mm) adhesive film heater; its key drops into the bracket groove | **PETG** | Flat on bed, no supports |
 | `sensor_vent_housing.stl` | Slotted cradle for the SHT40 (inner 26 × 32 × 12 mm; the board stands on its side), screwed to a wall with its open side against the wall | PLA | Open side **down** on the bed, no supports |
-| `sensor_vent_housing_bme680.stl` | Deeper cradle for the pre-soldered BME680 (inner 30 × 36 × 24 mm): the board lies flat on the vented front face, header and Dupont plugs point at the wall and the wires leave through the 14 mm notch | PLA | Open side **down** on the bed, no supports |
+| `sensor_vent_housing_bme680.stl` | Cradle for the BME680 (board ~20 × 27 mm, side-entry cable socket; inner 28 × 34 × 11 mm): the board lies flat on the vented front face and the cable leaves through a slot at board level in the end or side wall, open to the back so the plugged cable drops in | PLA | Open side **down** on the bed, no supports |
 
 Suggested slicer settings: 0.2 mm layers, 3 walls, 25–40 % infill (tracker parts 40 %).
 
@@ -83,7 +83,7 @@ See `assembly/solar_tracker_level.png`.
 | climate_fan_heater_bracket | Fan mounted inside hit the groove; heater too flimsy to stand | Fan goes inside (rail moved out 13 mm, fan centre raised); new `heater_backing_disc` |
 | sensor_vent_housing | Pre-soldered BME680 does not fit; SHT40 fits on its side | Kept for the SHT40; new `sensor_vent_housing_bme680` |
 
-Panel thickness is still assumed at 3 mm; measure it and change `PANEL_T` if different.
+Panel thickness measured at about 2-3 mm; `PANEL_T` is 2.5 mm, so the rim is 2 mm tall.
 
 ## Fit to check on the first print
 
