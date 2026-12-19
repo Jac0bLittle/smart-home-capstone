@@ -150,6 +150,28 @@ PASS_CLIMATE=.. PASS_ALARM=.. PASS_LIGHTING=.. PASS_SOLAR=.. MQTT_HOST=192.168.0
 
 Stop a real ESP32 before running its virtual twin, since they share a client ID.
 
+Until the real solar ESP32 is built, the Pi runs the virtual solar node as a service so it
+comes back after a power cut (it was a hand-started program before the Dec 18 2026 outage
+and stayed down for 30 h). Install it once on the Pi:
+
+```bash
+printf 'MQTT_PASS=%s\n' '<solar password>' | sudo tee /etc/smarthome/solar-sim.env >/dev/null
+sudo chmod 600 /etc/smarthome/solar-sim.env
+sudo install -m 644 hub/systemd/smarthome-solar-sim.service /etc/systemd/system/
+sudo systemctl daemon-reload && sudo systemctl enable --now smarthome-solar-sim
+```
+
+Disable it (`sudo systemctl disable --now smarthome-solar-sim`) before the real solar board goes online.
+
+## Power-cut recovery (Dec 18 2026)
+
+The router and the Pi lost power at 12:14:46. The Pi's services were back at 12:15:18 and all
+three ESP32s by 12:15:56 (about 70 s): alarm and lighting reconnected after 61.6 s, and climate,
+which lost power too, rebooted and connected in 58 s. Every node came back in the state it was in.
+The broker kept each node's retained `online`, so a node that dies together with the broker
+would still look online; the alerter now marks any `node1` that sends nothing live within
+`STALE_S` (30 s) of the hub connecting as `offline`.
+
 ## Energy meter
 
 `hub/services/energy_logger.py` reads an INA219 (0.1 Ω shunt, 32 V / 3.2 A range) on

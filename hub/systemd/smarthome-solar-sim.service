@@ -1,0 +1,20 @@
+[Unit]
+Description=Smart Home simulated solar tracker node (native build; stands in until the real solar ESP32 is built)
+After=network-online.target mosquitto.service
+Wants=network-online.target
+Requires=mosquitto.service
+
+[Service]
+Type=simple
+User=capstone
+# MQTT_PASS=<solar login password>; root-only file, not in the repo
+EnvironmentFile=/etc/smarthome/solar-sim.env
+WorkingDirectory=/home/capstone/smart-home-proto/firmware/node/native
+ExecStart=/home/capstone/smart-home-proto/firmware/node/native/build/node_solar
+StandardOutput=append:/home/capstone/smart-home-proto/firmware/node/native/build/solar.log
+StandardError=append:/home/capstone/smart-home-proto/firmware/node/native/build/solar.log
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
