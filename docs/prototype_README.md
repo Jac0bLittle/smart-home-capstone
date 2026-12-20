@@ -172,6 +172,20 @@ The broker kept each node's retained `online`, so a node that dies together with
 would still look online; the alerter now marks any `node1` that sends nothing live within
 `STALE_S` (30 s) of the hub connecting as `offline`.
 
+Bench power during the outage (why only climate rebooted):
+
+| Device | Powered from | In the outage |
+|---|---|---|
+| Pi 5, AX10 router | Surge strip (no battery backup) | Lost power, rebooted |
+| Alarm and lighting ESP32s | Laptop USB-C ports | Stayed on (laptop ran on battery) |
+| Climate ESP32 | USB-A on the laptop's dock (dock has its own AC adapter) | Lost power, rebooted |
+| Laptop | Its own adapter, plus battery | Stayed on |
+
+On the model every board, the Pi and the router run from mains together, so after an outage the
+whole system cold-boots. Climate's 58 s reboot-to-connected is the number to expect for every
+node. Use about 70 s, set by the router's boot, as the full-system recovery time. A UPS on the
+rail supply, Pi and router would be the only way to ride through a cut.
+
 ## Energy meter
 
 `hub/services/energy_logger.py` reads an INA219 (0.1 Ω shunt, 32 V / 3.2 A range) on
