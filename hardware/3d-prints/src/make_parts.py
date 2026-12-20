@@ -224,13 +224,19 @@ def climate_fan_heater_bracket():
     return m
 
 def heater_backing_disc(placed=False):
-    """PETG disc for the round film heater. Prints flat; stands in the bracket groove on its key."""
+    """PETG backing for the round film heater, D-shaped (Dec 17, Jacob): round top, square bottom whose long
+    key fills the bracket groove, so it stands upright without rocking. Prints flat.
+    Local frame: u (x) along the rail, v (y) up, centre of the round top at v = 0 (= fan axis when placed)."""
     r = DISC_D / 2
-    d = Manifold.cylinder(DISC_T, r)                                  # in x-y, thickness along z
-    key_len = 30.0
-    d += box(-key_len / 2, key_len / 2, -r - GROOVE_DEPTH + 0.3 + 2.0, -r + 2.5, 0, DISC_T)   # key below the disc
-    d -= box(-r - 1, r + 1, -r - 10, -r + 2.0, -1, DISC_T + 1) - box(-key_len / 2, key_len / 2, -r - 10, -r + 2.0, -1, DISC_T + 1)
-    d -= box(-3, 3, r - 6, r + 1, -1, DISC_T + 1)                     # lead notch at the top
+    v_flat = RAIL_TOP - FAN_Z                         # bottom edge of the D, level with the rail top
+    key_half = (RAIL_LEN - 6) / 2                     # key runs almost the whole groove
+    d = Manifold.cylinder(DISC_T, r) - box(-r - 1, r + 1, -r - 1, 0, -1, DISC_T + 1)   # round top half
+    d += box(-r, r, v_flat, 0.01, 0, DISC_T)                                          # square bottom half
+    d += box(-key_half, key_half, v_flat - (GROOVE_DEPTH - 0.2), v_flat + 0.01, 0, DISC_T)   # key in the groove
+    d -= box(-3, 3, r - 6, r + 1, -1, DISC_T + 1)                                     # lead notch at the top
+    # 0.4 mm locating ring for the heater (centred 1 mm above the axis so the film clears the rail)
+    ring = Manifold.cylinder(0.5, HEATER_D / 2 + 0.8) - Manifold.cylinder(0.5, HEATER_D / 2)
+    d -= ring.translate([0, 1.0, DISC_T - 0.4])
     if placed:   # stand it in the groove: disc plane = y-z, centred on the fan axis
         d = d.rotate([90, 0, 0]).rotate([0, 0, 90]).translate([-DISC_T / 2, RAIL_Y0 + RAIL_LEN / 2, FAN_Z])
     return d
@@ -394,7 +400,7 @@ if __name__ == "__main__" and "--assembly" in sys.argv:
     fan = box(-FAN_SIZE/2, FAN_SIZE/2, BR_T, BR_T + FAN_T, FAN_Z - FAN_SIZE/2, FAN_Z + FAN_SIZE/2)
     fan -= Manifold.cylinder(FAN_T + 2, 18).rotate([-90, 0, 0]).translate([0, BR_T - 1, FAN_Z])
     fan += Manifold.cylinder(FAN_T, 7).rotate([-90, 0, 0]).translate([0, BR_T, FAN_Z])
-    heater = Manifold.cylinder(0.4, HEATER_D / 2).rotate([0, 90, 0]).translate([DISC_T / 2, RAIL_Y0 + RAIL_LEN / 2, FAN_Z])
+    heater = Manifold.cylinder(0.4, HEATER_D / 2).rotate([0, 90, 0]).translate([DISC_T / 2, RAIL_Y0 + RAIL_LEN / 2, FAN_Z + 1.0])
     ksd = box(DISC_T / 2 + 0.4, DISC_T / 2 + 4.4, RAIL_Y0 + RAIL_LEN / 2 - 5, RAIL_Y0 + RAIL_LEN / 2 + 5, FAN_Z - 10, FAN_Z - 4)
     climate = [(box(-40, 40, -10, 90, -3, 0), "wall", "floor"),
                (parts["climate_fan_heater_bracket"], "petg", "fan_heater_bracket"),
