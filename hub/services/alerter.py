@@ -12,6 +12,13 @@ home/hub/smarthome/event/alert.
   Over-temp  home/climate/node1/event/heater_cutoff         -> push
   Test       home/hub/smarthome/cmd/test_alert                 -> push + email
 
+Stale "online": a node's status is retained, so if the broker and a node lose
+power together (Dec 18 2026 power cut), the broker restarts still holding the
+node's old "online" and the node's last will never fires. When this service
+connects it gets those retained statuses; any node1 that then sends nothing
+live (status or tele, every 10 s) within STALE_S is marked "offline" here.
+A node that is really up republishes "online" when it reconnects.
+
 Each alert type has a 5-minute cooldown (sheet 6.1); repeats inside the
 window are logged but not re-sent. Set DRY_RUN=1 to print instead of send.
 """
@@ -28,6 +35,7 @@ from hubcommon import connect, load_env, make_client
 load_env()
 COOLDOWN_S = float(os.environ.get("ALERT_COOLDOWN_S", "300"))
 OFFLINE_GRACE_S = float(os.environ.get("OFFLINE_GRACE_S", "60"))
+STALE_S = float(os.environ.get("STALE_S", "30"))
 DRY_RUN = os.environ.get("DRY_RUN", "0") == "1"
 NTFY_URL = os.environ.get("NTFY_URL", "https://ntfy.sh").rstrip("/")
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
@@ -76,6 +84,7 @@ class Alerter:
         self.client = client
         self.last_sent = {}          # alert type -> time sent
         self.offline_timers = {}     # status topic -> Timer
+        self.stale_timers = {}       # status topic -> Timer, for retained "online" not yet confirmed live
         self.lock = threading.Lock()
 
     def alert(self, kind, source, message, email=True, urgent=True, t_trigger=None):
@@ -121,6 +130,11 @@ class Alerter:
         payload = msg.payload.decode("utf-8", "replace").strip()
         parts = topic.split("/")
 
+        # Any live message from a node1 confirms it is really connected.
+        if len(parts) >= 4 and parts[2] == "node1" and not msg.retain and \
+                (parts[3] == "tele" or (parts[3] == "status" and payload == "online")):
+            self.confirm_live("/".join(parts[:3]) + "/status")
+
         if topic == "home/alarm/node1/state/mode" and payload == "triggered" and not msg.retain:
             self.alert("Intruder", "alarm", "Alarm triggered: two detections while armed (door and/or motion).", t_trigger=t)
         elif topic == "home/alarm/node1/state/gas" and payload == "1" and not msg.retain:
@@ -131,7 +145,33 @@ class Alerter:
         elif topic == "home/hub/smarthome/cmd/test_alert":
             self.alert("Test alert", "hub", f"Test alert requested ({payload or 'no note'}).", t_trigger=t)
         elif len(parts) == 4 and parts[3] == "status" and parts[1] != "hub":
+            if msg.retain and payload == "online" and parts[2] == "node1":
+                self.watch_stale(topic, parts[1])
             self.track_status(topic, parts[1], payload)
+
+    def watch_stale(self, topic, subsystem):
+        with self.lock:
+            old = self.stale_timers.pop(topic, None)
+            if old:
+                old.cancel()
+            timer = threading.Timer(STALE_S, self.mark_stale, args=(topic, subsystem))
+            timer.daemon = True
+            timer.start()
+            self.stale_timers[topic] = timer
+
+    def confirm_live(self, topic):
+        with self.lock:
+            old = self.stale_timers.pop(topic, None)
+        if old:
+            old.cancel()
+
+    def mark_stale(self, topic, subsystem):
+        with self.lock:
+            if self.stale_timers.pop(topic, None) is None:
+                return
+        log(f"stale status: {subsystem} said online before the broker restarted but sent nothing "
+            f"live for {STALE_S:.0f} s; marking it offline")
+        self.client.publish(topic, "offline", qos=1, retain=True)
 
     def track_status(self, topic, subsystem, payload):
         old = self.offline_timers.pop(topic, None)
@@ -154,7 +194,7 @@ def main():
 
     def on_connect(c, userdata, flags, *rest):
         log(f"connected: {rest[0] if rest else 0}")
-        c.subscribe([("home/+/+/status", 1), ("home/alarm/node1/state/#", 1),
+        c.subscribe([("home/+/+/status", 1), ("home/+/node1/tele/#", 0), ("home/alarm/node1/state/#", 1),
                      ("home/climate/node1/event/#", 1), ("home/hub/smarthome/cmd/#", 1)])
         c.publish(HUB_STATUS, "online", qos=1, retain=True)
 
