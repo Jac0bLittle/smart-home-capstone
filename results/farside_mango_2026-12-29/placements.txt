@@ -1,0 +1,2 @@
+move window start 2026-12-29T10:42:05-05:00 (owner "moving")
+placed 10:47:43: lighting = place 1 (0 walls, ~6-7 ft from Mango); alarm = place 2 (10-15 ft, 1 wall); climate = place 3 (bathroom, ~20 ft, 2 walls)

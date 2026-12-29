@@ -1,0 +1,5 @@
+pinging climate x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 10.4  median 30.6  p95 74.4  max 598.1
+one-way estimate (RTT/2): median 15.3 ms
+samples written to fs_concurrent_climate.csv
