@@ -1,0 +1,73 @@
+SMART HOME — 10 x 10 x 10 INCHES
+
+Outside dimensions are 254 × 254 × 254 mm including the roof peak.
+The stairs project 54 mm in front. There are 23 printed pieces. Print every STL exactly once.
+Use the X2D main nozzle only and keep the STL units in millimeters at 100%.
+
+01 ONE-PIECE BASE
+The upper house floor, wire pass-throughs, side and back walls, and fixed
+drawer floor print together. The front opening accepts the drawer. The
+base is supplied diagonally on its side (223.45 × 223.45 mm on the plate, 254 mm tall).
+Center it on its own plate, keep the supplied diagonal orientation, and skip Auto Orient. Use normal
+supports where needed, especially under the upper sidewall bridge.
+Inspect the preview and keep supports removable through the front
+opening. Avoid an outer brim that crosses the plate border. Remove
+support debris and smooth the drawer bearing surfaces.
+
+02 ONE-PIECE OPEN-TOP DRAWER AND STAIRS (2 prints)
+Print the drawer flat, as supplied, on its own plate. The smooth open-top
+box is 242.6 × 247.6 × 49 mm. Print the stairs separately, then glue
+them centered to the drawer front so they serve as the pull. The bottom
+of the stairs aligns with the bottom of the drawer. Leave wire slack
+through the rear notch so the drawer can open. The drawer slides
+directly on the fixed floor.
+
+03 EXTERIOR WALLS (4 pieces)
+Each exterior wall is a single print with no seam or glue joint across its
+face. The front and rear exterior wall pieces incorporate the square
+34 mm square corner posts with 6 mm deep grooves. The two inner grooves are separated by a 5.15 mm web in each direction. Print all four outside walls upright in the supplied
+diagonal orientation. Use a brim and add supports under window and door
+headers if needed. Free the corner post grooves of support and brim.
+Dry-fit the front and rear on the floor with post tracks facing into the
+house. Slide the left and right outer walls into the slots nearest the
+outside of the house. Once the shell fits, secure it to the floor.
+The exterior windows and front door have built-in liners that extend
+into the double-wall gap. Use supports under the top window and door
+liners and clean up any rough spots before installing the interior
+panels. The liners stop 0.5 mm short of the inner wall. Dry-fit the
+inner panels before gluing the exterior shell. Slide each inner panel
+up and back down to check that it clears the liners and slots.
+Glue the black window trims over the exterior window cutouts.
+Install the black hinge frame from the front. Its long jambs pass through
+the outer wall and reach the room side of the inner door cutout, screening
+the wiring cavity at the sides and top. The continuous floor closes the
+threshold. Dry-fit the frame and verify the front inner wall slides up
+past the frame before gluing the black flange to the outer wall only.
+
+WORKING DOOR
+Print the black hinge frame and brown swing door with support where
+needed. Clear the three square hinge bores after printing. Fit the
+brown center knuckle between the two black knuckles. Insert a straight
+1.75 mm filament offcut from the top, approximately 80 mm long. Test
+the inward swing before seating the pin. Keep adhesive out of the hinge.
+Optional clear window glazing attaches inside the outer wall. Keep trim,
+glazing and adhesive clear of the sliding inner panels.
+
+04 INNER WALLS (4 pieces)\nAll four walls are single pieces, already diagonal on the print plate.\nPrint upright with a brim and use supports below window headers as needed.\nLeave them free to slide out of the corner posts. Remove first-layer flare\nnear the sliding edges. The inner and exterior window openings match.\n\n05 GABLES (2 pieces)\nPrint the front and rear gable files once each. Center them over the front and rear outer walls.\nKeep the inner panel slots open. Print black or cream.\n\n06 LIFT-OFF ROOF (2 pieces)
+Print the left and right black roof files once each. Use a separate plate
+for each. Orient the acrylic pocket upward so the exterior face lies
+on the plate and center the 254 mm length. Dry-fit the slopes against
+the gable pitch, bevel the ridge mating edges as needed, and bond the
+ridge. The gables support the roof and gravity holds it down. Glue only the ridge between the two slopes. Leave the roof separate from the gables and lift it off as one assembly.
+Cut two 67 × 95 mm pieces of plexiglass up to 1.5 mm thick and glue
+them into the recessed ledges underneath.
+
+The meshes were checked for closed edges and X2D build dimensions.
+The actual fit and support removal have not been test-printed.
+
+
+
+
+
+
+

@@ -1,5 +1,7 @@
 # House concept model
 
+> The current house design is Jacob Pickett's 3D-printed 10 × 10 × 10 in model: see [`fit-test-1/`](fit-test-1). The concept below is the earlier layout.
+
 Gage Boggess's preliminary 3D layout of the scale-model house, in OpenSCAD (`Smart_House_Concept.scad`).
 
 > **Preliminary concept only.** The dimensions are illustrative, not measured. Don't build from this file. The roof supports, drawer rails, real component positions, cable holes and fasteners still have to be set from measurements of the built house.
