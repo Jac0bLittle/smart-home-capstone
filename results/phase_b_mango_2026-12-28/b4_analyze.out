@@ -1,0 +1,22 @@
+== mosquitto_restart: 10 events, 30 node recoveries
+   action -> back ONLINE (s): min 3.23 / median 3.26 / max 3.29 (n=30)
+   broker-seen offline time (s): min 2.03 / median 2.06 / max 2.10 (n=30)
+   node reconnect_ms: min 2048.00 / median 2079.00 / max 2141.00 (n=30)
+     climate   reconnect_ms: min 2050.00 / median 2073.50 / max 2126.00 (n=10)
+     alarm     reconnect_ms: min 2048.00 / median 2080.00 / max 2090.00 (n=10)
+     lighting  reconnect_ms: min 2063.00 / median 2079.50 / max 2141.00 (n=10)
+== node_drop: 30 events, 30 node recoveries
+   action -> back ONLINE (s): min 0.04 / median 0.07 / max 0.30 (n=30)
+   broker-seen offline time (s): min 0.02 / median 0.04 / max 0.08 (n=30)
+   node reconnect_ms: min 42.00 / median 78.00 / max 166.00 (n=30)
+     climate   reconnect_ms: min 48.00 / median 62.50 / max 166.00 (n=10)
+     alarm     reconnect_ms: min 42.00 / median 77.00 / max 99.00 (n=10)
+     lighting  reconnect_ms: min 73.00 / median 81.50 / max 112.00 (n=10)
+== router_cycle: 10 events, 30 node recoveries
+   action -> back ONLINE (s): min 131.27 / median 152.17 / max 254.56 (n=30)
+   broker-seen offline time (s): min 104.32 / median 114.24 / max 130.47 (n=30)
+   node reconnect_ms: min 112082.00 / median 125065.50 / max 142552.00 (n=30)
+     climate   reconnect_ms: min 112082.00 / median 124176.50 / max 138361.00 (n=10)
+     alarm     reconnect_ms: min 122702.00 / median 125461.50 / max 142533.00 (n=10)
+     lighting  reconnect_ms: min 122713.00 / median 125781.50 / max 142552.00 (n=10)
+did not come back by itself: none

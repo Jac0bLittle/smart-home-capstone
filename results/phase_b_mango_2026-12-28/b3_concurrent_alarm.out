@@ -1,0 +1,5 @@
+pinging alarm x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 9.8  median 17.8  p95 38.2  max 55.0
+one-way estimate (RTT/2): median 8.9 ms
+samples written to b3_concurrent_alarm.csv
