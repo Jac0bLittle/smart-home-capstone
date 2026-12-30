@@ -1,0 +1,11 @@
+2026-12-29T10:42:05-05:00,far_side_move_start,owner said moving (boards relocated for far-side latency; exclude from uptime/latency soak)
+2026-12-29T10:47:43-05:00,far_side_placed,lighting=place1 (0 walls ~6-7 ft); alarm=place2 (1 wall 10-15 ft); climate=place3 bathroom (2 walls ~20 ft)
+2026-12-29T10:59:50-05:00,far_side_move_end,all 3 boards back at bench and online (owner said back 11:00:18); window 10:42:05-10:59:50
+2026-12-29T17:47:24-05:00,playback_paused,jacob paused films (msg sent 22:47:24Z); hub_now=17:47:17
+2026-12-29T18:22:29-05:00,voice_tests_prep,ms MQTT logger voice_timing_log.py PID 30905 started -> ~/results/voice_timing_2026-12-29/; tests 1 (quiet timing) and 2 (over Digger) to run inside the pause
+2026-12-29T18:25:20-05:00,voice_test1_start,quiet timing test, 10 commands (msg 23:25:20Z); hub_now=18:25:10
+2026-12-29T18:26:33-05:00,voice_test1_end,(msg 23:26:33Z)
+2026-12-29T18:28:04-05:00,voice_test2_start,20 acceptance phrases over Digger from 51:00 at soak volume (msg 23:28:04Z); hub_now=18:27:55
+2026-12-29T18:30:57-05:00,voice_test2_end,(msg 23:30:57Z)
+2026-12-29T18:31:16-05:00,voice_tests_restore,alarm disarmed + lighting brightness 80 mode auto (back to pre-test snapshot)
+2026-12-29T18:32:40-05:00,playback_resumed,pause 17:47:24-18:32:40 = 45:16; new 24h cut 00:13:27 Dec 30 EST (msg 23:32:40Z); hub_now=18:32:37
