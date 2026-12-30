@@ -1,0 +1,12 @@
+00:14:00 A over_temp: manual, heater on, sim temp 41
+00:14:02   heater on: yes (185 ms)
+00:14:03   cutoff=over_temp after 188.228515625 ms; heater 0 after 196.654052734375 ms -> PASS
+00:14:06   heater on again while still 41 C: refused (good)
+00:14:09 C hub_lost: manual, heater on, fake hub status offline (not retained)
+00:14:10   heater on: yes (191 ms)
+00:15:10   cutoff=hub_lost after 60.2040107421875 s; heater 0 after 60.222240966796875 s (expect ~60) -> PASS
+00:15:13 B max_on_time: manual, heater on at 22 C, wait up to 17 min
+00:15:14   heater on: yes (171 ms)
+00:30:14   cutoff=max_on_time after 15.003009187825521 min; heater 0 after 15.003313757324218 min (expect 15) -> PASS
+00:30:18 restored: mode=auto heater=0 setpoint=22.0
+00:30:18 VERDICT {'over_temp': True, 'over_temp_lockout': True, 'hub_lost': True, 'max_on_time': True}
