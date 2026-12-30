@@ -1,0 +1,10 @@
+00:37:02 start lighting (msg 05:37:11Z = 00:37:11 real)
+00:41:39 done lighting (00:41:49 real)
+00:46:06 start alarm (00:46:16 real)
+00:51:46 done alarm (00:51:56 real)
+00:57:06 start climate (00:57:16 real)
+01:02:31 done climate (01:02:40 real)
+01:03:10 cutting (msg 01:03:19 real)
+01:09:01 after power cut: alarm red power LED on, not on Wi-Fi (2 of 3 ESP32s answer ping); waiting for EN press
+01:09:13 alarm blue LED: off (owner)
+01:09:55 alarm EN pressed (01:09:59 real)

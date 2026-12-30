@@ -1,0 +1,17 @@
+ts,node,status
+2026-12-28T23:32:08-0500,climate,online
+2026-12-28T23:32:08-0500,alarm,online
+2026-12-28T23:32:08-0500,lighting,online
+2026-12-28T23:32:08-0500,solar,online
+2026-12-29T10:42:21-0500,lighting,offline
+2026-12-29T10:42:21-0500,lighting,online
+2026-12-29T10:43:27-0500,climate,offline
+2026-12-29T10:43:29-0500,alarm,offline
+2026-12-29T10:44:17-0500,alarm,online
+2026-12-29T10:46:14-0500,climate,online
+2026-12-29T10:58:47-0500,lighting,offline
+2026-12-29T10:58:47-0500,lighting,online
+2026-12-29T10:59:32-0500,climate,offline
+2026-12-29T10:59:38-0500,alarm,offline
+2026-12-29T10:59:43-0500,alarm,online
+2026-12-29T10:59:50-0500,climate,online

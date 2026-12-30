@@ -1,0 +1,30 @@
+2026-12-29T18:25:21.291344-05:00 smarthome python[14696]: Wake word confidence 1.00: computer turn on the lights
+2026-12-29T18:25:21.291344-05:00 smarthome python[14696]: Heard: turn on the lights
+2026-12-29T18:25:21.345997-05:00 smarthome python[14696]: The lights are on. (ok, 54 ms)
+2026-12-29T18:25:26.792049-05:00 smarthome python[14696]: Wake word confidence 1.00: computer dim the lights to thirty percent
+2026-12-29T18:25:26.792049-05:00 smarthome python[14696]: Heard: dim the lights to thirty percent
+2026-12-29T18:25:26.823343-05:00 smarthome python[14696]: The lights are at 30 percent. (ok, 31 ms)
+2026-12-29T18:25:32.542175-05:00 smarthome python[14696]: Wake word confidence 1.00: computer turn the lights red
+2026-12-29T18:25:32.542175-05:00 smarthome python[14696]: Heard: turn the lights red
+2026-12-29T18:25:32.571823-05:00 smarthome python[14696]: The lights are red. (ok, 30 ms)
+2026-12-29T18:25:37.540510-05:00 smarthome python[14696]: Wake word confidence 1.00: computer turn the lights blue
+2026-12-29T18:25:37.540510-05:00 smarthome python[14696]: Heard: turn the lights blue
+2026-12-29T18:25:37.566789-05:00 smarthome python[14696]: The lights are blue. (ok, 26 ms)
+2026-12-29T18:25:43.292819-05:00 smarthome python[14696]: Wake word confidence 1.00: computer set the brightness to fifty percent
+2026-12-29T18:25:43.292819-05:00 smarthome python[14696]: Heard: set the brightness to fifty percent
+2026-12-29T18:25:43.336427-05:00 smarthome python[14696]: The lights are at 50 percent. (ok, 44 ms)
+2026-12-29T18:25:50.051224-05:00 smarthome python[14696]: Wake word confidence 1.00: computer set the temperature to twenty two degrees
+2026-12-29T18:25:50.051224-05:00 smarthome python[14696]: Heard: set the temperature to twenty two degrees
+2026-12-29T18:25:50.064039-05:00 smarthome python[14696]: The setpoint is 22 degrees Celsius. (ok, 13 ms)
+2026-12-29T18:25:56.544794-05:00 smarthome python[14696]: Wake word confidence 1.00: computer turn the climate off
+2026-12-29T18:25:56.544794-05:00 smarthome python[14696]: Heard: turn the climate off
+2026-12-29T18:25:56.575456-05:00 smarthome python[14696]: The climate is off. (ok, 31 ms)
+2026-12-29T18:26:02.044946-05:00 smarthome python[14696]: Wake word confidence 1.00: computer put the climate on auto
+2026-12-29T18:26:02.044946-05:00 smarthome python[14696]: Heard: put the climate on auto
+2026-12-29T18:26:02.069729-05:00 smarthome python[14696]: The climate is on automatic. (ok, 25 ms)
+2026-12-29T18:26:07.542930-05:00 smarthome python[14696]: Wake word confidence 1.00: computer park the solar panel
+2026-12-29T18:26:07.542930-05:00 smarthome python[14696]: Heard: park the solar panel
+2026-12-29T18:26:07.545460-05:00 smarthome python[14696]: The solar panel is parked. (ok, 3 ms)
+2026-12-29T18:26:12.794713-05:00 smarthome python[14696]: Wake word confidence 1.00: computer track the sun
+2026-12-29T18:26:12.794713-05:00 smarthome python[14696]: Heard: track the sun
+2026-12-29T18:26:12.796200-05:00 smarthome python[14696]: The solar panel is tracking the sun. (ok, 1 ms)

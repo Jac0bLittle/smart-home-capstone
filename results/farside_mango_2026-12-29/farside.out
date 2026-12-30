@@ -1,0 +1,39 @@
+start 2026-12-29T10:49:36-05:00
+== single lighting 10:49:36
+pinging lighting x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 11.7  median 24.2  p95 369.1  max 1771.4
+one-way estimate (RTT/2): median 12.1 ms
+samples written to fs_single_lighting.csv
+== single alarm 10:51:20
+pinging alarm x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 10.4  median 33.8  p95 455.9  max 2212.2
+one-way estimate (RTT/2): median 16.9 ms
+samples written to fs_single_alarm.csv
+== single climate 10:53:04
+pinging climate x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 9.7  median 24.9  p95 61.3  max 751.2
+one-way estimate (RTT/2): median 12.4 ms
+samples written to fs_single_climate.csv
+== concurrent 10:54:49
+-- climate
+pinging climate x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 10.4  median 30.6  p95 74.4  max 598.1
+one-way estimate (RTT/2): median 15.3 ms
+samples written to fs_concurrent_climate.csv
+-- alarm
+pinging alarm x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 10.0  median 31.4  p95 122.8  max 567.2
+one-way estimate (RTT/2): median 15.7 ms
+samples written to fs_concurrent_alarm.csv
+-- lighting
+pinging lighting x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 10.7  median 31.1  p95 281.6  max 1439.9
+one-way estimate (RTT/2): median 15.5 ms
+samples written to fs_concurrent_lighting.csv
+FS_DONE 2026-12-29T10:56:33-05:00

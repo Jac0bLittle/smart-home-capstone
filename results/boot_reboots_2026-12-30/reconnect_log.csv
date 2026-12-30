@@ -1,0 +1,109 @@
+time,node,what,value
+00:25:14.139,hub/smarthome,status(ret),online
+00:25:14.139,climate/node1,status(ret),online
+00:25:14.139,alarm/node1,status(ret),online
+00:25:14.139,lighting/node1,status(ret),online
+00:25:14.139,solar/node1,status(ret),online
+00:30:15.984,hub/smarthome,ONLINE,
+00:37:09.805,lighting/node1,OFFLINE,
+00:37:09.822,lighting/node1,ONLINE,after 0.0 s offline
+00:37:09.869,lighting/node1,boot_ms,1636
+00:37:44.322,lighting/node1,OFFLINE,
+00:37:44.338,lighting/node1,ONLINE,after 0.0 s offline
+00:37:44.396,lighting/node1,boot_ms,591
+00:38:13.217,lighting/node1,OFFLINE,
+00:38:13.498,lighting/node1,ONLINE,after 0.3 s offline
+00:38:13.534,lighting/node1,boot_ms,856
+00:38:38.074,lighting/node1,OFFLINE,
+00:38:38.093,lighting/node1,ONLINE,after 0.0 s offline
+00:38:38.143,lighting/node1,boot_ms,1654
+00:39:01.019,lighting/node1,OFFLINE,
+00:39:01.036,lighting/node1,ONLINE,after 0.0 s offline
+00:39:01.098,lighting/node1,boot_ms,573
+00:39:25.657,lighting/node1,OFFLINE,
+00:39:25.672,lighting/node1,ONLINE,after 0.0 s offline
+00:39:25.715,lighting/node1,boot_ms,573
+00:39:50.452,lighting/node1,OFFLINE,
+00:39:50.471,lighting/node1,ONLINE,after 0.0 s offline
+00:39:50.535,lighting/node1,boot_ms,1020
+00:40:16.852,lighting/node1,OFFLINE,
+00:40:16.869,lighting/node1,ONLINE,after 0.0 s offline
+00:40:16.925,lighting/node1,boot_ms,1649
+00:40:41.760,lighting/node1,OFFLINE,
+00:40:41.792,lighting/node1,ONLINE,after 0.0 s offline
+00:40:41.838,lighting/node1,boot_ms,955
+00:41:07.975,lighting/node1,OFFLINE,
+00:41:07.003,lighting/node1,ONLINE,after 0.0 s offline
+00:41:08.057,lighting/node1,boot_ms,582
+00:46:15.531,alarm/node1,OFFLINE,
+00:46:15.542,alarm/node1,ONLINE,after 0.0 s offline
+00:46:15.607,alarm/node1,boot_ms,2151
+00:46:40.878,alarm/node1,OFFLINE,
+00:46:40.912,alarm/node1,ONLINE,after 0.0 s offline
+00:46:40.937,alarm/node1,boot_ms,1048
+00:47:03.790,alarm/node1,OFFLINE,
+00:47:03.802,alarm/node1,ONLINE,after 0.0 s offline
+00:47:03.846,alarm/node1,boot_ms,536
+00:47:29.151,alarm/node1,OFFLINE,
+00:47:29.162,alarm/node1,ONLINE,after 0.0 s offline
+00:47:29.438,alarm/node1,boot_ms,1838
+00:47:52.087,alarm/node1,OFFLINE,
+00:47:52.100,alarm/node1,ONLINE,after 0.0 s offline
+00:47:52.376,alarm/node1,boot_ms,1267
+00:48:16.242,alarm/node1,OFFLINE,
+00:48:16.256,alarm/node1,ONLINE,after 0.0 s offline
+00:48:16.277,alarm/node1,boot_ms,524
+00:48:48.181,alarm/node1,OFFLINE,
+00:48:48.197,alarm/node1,ONLINE,after 0.0 s offline
+00:48:48.226,alarm/node1,boot_ms,542
+00:49:14.701,alarm/node1,OFFLINE,
+00:49:14.717,alarm/node1,ONLINE,after 0.0 s offline
+00:49:14.768,alarm/node1,boot_ms,1591
+00:49:40.065,alarm/node1,OFFLINE,
+00:49:40.078,alarm/node1,ONLINE,after 0.0 s offline
+00:49:40.119,alarm/node1,boot_ms,2066
+00:50:06.444,alarm/node1,OFFLINE,
+00:50:06.478,alarm/node1,ONLINE,after 0.0 s offline
+00:50:06.537,alarm/node1,boot_ms,1676
+00:50:29.703,alarm/node1,OFFLINE,
+00:50:29.742,alarm/node1,ONLINE,after 0.0 s offline
+00:50:29.785,alarm/node1,boot_ms,575
+00:50:59.694,alarm/node1,OFFLINE,
+00:50:59.729,alarm/node1,ONLINE,after 0.0 s offline
+00:50:59.783,alarm/node1,boot_ms,937
+00:51:31.010,alarm/node1,OFFLINE,
+00:51:31.270,alarm/node1,ONLINE,after 0.3 s offline
+00:51:31.289,alarm/node1,boot_ms,1833
+00:57:12.472,climate/node1,OFFLINE,
+00:57:12.487,climate/node1,ONLINE,after 0.0 s offline
+00:57:12.529,climate/node1,boot_ms,617
+00:57:44.780,climate/node1,OFFLINE,
+00:57:44.792,climate/node1,ONLINE,after 0.0 s offline
+00:57:44.848,climate/node1,boot_ms,989
+00:58:13.556,climate/node1,OFFLINE,
+00:58:13.567,climate/node1,ONLINE,after 0.0 s offline
+00:58:13.591,climate/node1,boot_ms,559
+00:58:43.335,climate/node1,OFFLINE,
+00:58:43.351,climate/node1,ONLINE,after 0.0 s offline
+00:58:43.377,climate/node1,boot_ms,495
+00:59:08.988,climate/node1,OFFLINE,
+00:59:08.007,climate/node1,ONLINE,after 0.0 s offline
+00:59:09.060,climate/node1,boot_ms,595
+00:59:35.885,climate/node1,OFFLINE,
+00:59:35.896,climate/node1,ONLINE,after 0.0 s offline
+00:59:35.937,climate/node1,boot_ms,444
+01:00:04.901,climate/node1,OFFLINE,
+01:00:04.922,climate/node1,ONLINE,after 0.0 s offline
+01:00:04.949,climate/node1,boot_ms,568
+01:00:32.319,climate/node1,OFFLINE,
+01:00:32.329,climate/node1,ONLINE,after 0.0 s offline
+01:00:32.375,climate/node1,boot_ms,572
+01:00:59.741,climate/node1,OFFLINE,
+01:01:00.009,climate/node1,ONLINE,after 0.3 s offline
+01:01:00.058,climate/node1,boot_ms,1237
+01:01:26.530,climate/node1,OFFLINE,
+01:01:26.541,climate/node1,ONLINE,after 0.0 s offline
+01:01:26.583,climate/node1,boot_ms,588
+01:02:04.772,climate/node1,OFFLINE,
+01:02:04.782,climate/node1,ONLINE,after 0.0 s offline
+01:02:04.811,climate/node1,boot_ms,479

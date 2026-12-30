@@ -1,0 +1,640 @@
+epoch_ms,topic,payload
+1798586532687.7705,home/climate/node1/state/mode,auto
+1798586532687.8718,home/climate/node1/state/setpoint_c,22.0
+1798586532687.9536,home/climate/node1/state/heater,0
+1798586532688.0005,home/climate/node1/state/fan,0
+1798586532688.0532,home/alarm/node1/state/mode,disarmed
+1798586532688.0942,home/alarm/node1/state/door,0
+1798586532688.141,home/alarm/node1/state/gas,0
+1798586532688.179,home/alarm/node1/state/buzzer,0
+1798586532688.2236,home/lighting/node1/state/mode,auto
+1798586532688.2603,home/lighting/node1/state/power,0
+1798586532688.3042,home/lighting/node1/state/brightness,80
+1798586532688.3418,home/lighting/node1/state/color,#FFFFFF
+1798586532688.3892,home/lighting/node1/state/lux_threshold,50
+1798586532688.426,home/solar/node1/state/mode,track
+1798586532688.4707,home/solar/node1/state/pan_deg,33
+1798586532688.5137,home/solar/node1/state/tilt_deg,25
+1798586533267.0308,home/solar/node1/state/pan_deg,34
+1798586534683.4407,home/solar/node1/state/tilt_deg,26
+1798586535684.8938,home/solar/node1/state/pan_deg,35
+1798586537101.4485,home/solar/node1/state/tilt_deg,27
+1798586538101.489,home/solar/node1/state/pan_deg,36
+1798586539620.586,home/solar/node1/state/tilt_deg,28
+1798586540621.3398,home/solar/node1/state/pan_deg,37
+1798586542037.6382,home/solar/node1/state/tilt_deg,29
+1798586543038.3337,home/solar/node1/state/pan_deg,38
+1798586544555.3123,home/solar/node1/state/tilt_deg,30
+1798586545556.2327,home/solar/node1/state/pan_deg,39
+1798586547073.142,home/solar/node1/state/tilt_deg,31
+1798586548073.846,home/solar/node1/state/pan_deg,40
+1798586549590.8318,home/solar/node1/state/tilt_deg,32
+1798586550591.7795,home/solar/node1/state/pan_deg,41
+1798586552108.6667,home/solar/node1/state/tilt_deg,33
+1798586553109.475,home/solar/node1/state/pan_deg,42
+1798586554727.2385,home/solar/node1/state/tilt_deg,34
+1798586555728.0928,home/solar/node1/state/pan_deg,43
+1798586557347.9783,home/solar/node1/state/tilt_deg,35
+1798586558348.6743,home/solar/node1/state/pan_deg,44
+1798586559966.426,home/solar/node1/state/tilt_deg,36
+1798586560967.3071,home/solar/node1/state/pan_deg,45
+1798586562587.2195,home/solar/node1/state/pan_deg,46
+1798586562588.2273,home/solar/node1/state/tilt_deg,37
+1798586565106.9424,home/solar/node1/state/pan_deg,47
+1798586566107.8018,home/solar/node1/state/tilt_deg,38
+1798586567624.9397,home/solar/node1/state/pan_deg,48
+1798586568625.6711,home/solar/node1/state/tilt_deg,39
+1798586570142.6401,home/solar/node1/state/pan_deg,49
+1798586571143.5273,home/solar/node1/state/tilt_deg,40
+1798586572660.4849,home/solar/node1/state/pan_deg,50
+1798586573669.369,home/solar/node1/state/tilt_deg,41
+1798586575182.3013,home/solar/node1/state/pan_deg,51
+1798586576491.6729,home/solar/node1/state/tilt_deg,42
+1798586577700.2405,home/solar/node1/state/pan_deg,52
+1798586579513.2915,home/solar/node1/state/tilt_deg,43
+1798586580514.1309,home/solar/node1/state/pan_deg,53
+1798586582535.4028,home/solar/node1/state/tilt_deg,44
+1798586583536.0703,home/solar/node1/state/pan_deg,54
+1798586585256.9255,home/solar/node1/state/pan_deg,55
+1798586586257.8108,home/solar/node1/state/tilt_deg,45
+1798586587775.1658,home/solar/node1/state/pan_deg,57
+1798586588782.1777,home/solar/node1/state/tilt_deg,46
+1798586590293.5264,home/solar/node1/state/pan_deg,58
+1798586592107.1157,home/solar/node1/state/tilt_deg,47
+1798586593108.1477,home/solar/node1/state/pan_deg,59
+1798586595331.2737,home/solar/node1/state/pan_deg,60
+1798586596332.3113,home/solar/node1/state/tilt_deg,48
+1798586597849.4714,home/solar/node1/state/pan_deg,61
+1798586598957.3276,home/solar/node1/state/tilt_deg,49
+1798586600369.5503,home/solar/node1/state/pan_deg,62
+1798586602586.2083,home/solar/node1/state/tilt_deg,50
+1798586603587.1404,home/solar/node1/state/pan_deg,63
+1798586605406.8826,home/solar/node1/state/pan_deg,64
+1798586606413.9053,home/solar/node1/state/tilt_deg,51
+1798586607925.0444,home/solar/node1/state/pan_deg,65
+1798586610443.9294,home/solar/node1/state/pan_deg,66
+1798586610444.9604,home/solar/node1/state/tilt_deg,52
+1798586612963.7854,home/solar/node1/state/pan_deg,67
+1798586614777.495,home/solar/node1/state/tilt_deg,53
+1798586615776.6438,home/solar/node1/state/pan_deg,68
+1798586618001.9373,home/solar/node1/state/pan_deg,69
+1798586619311.6353,home/solar/node1/state/tilt_deg,54
+1798586620520.4517,home/solar/node1/state/pan_deg,70
+1798586623039.864,home/solar/node1/state/pan_deg,71
+1798586624349.1873,home/solar/node1/state/tilt_deg,55
+1798586625557.5002,home/solar/node1/state/pan_deg,72
+1798586628073.461,home/solar/node1/state/pan_deg,73
+1798586629986.8574,home/solar/node1/state/tilt_deg,56
+1798586630986.6516,home/solar/node1/state/pan_deg,74
+1798586633108.5967,home/solar/node1/state/pan_deg,75
+1798586635627.6604,home/solar/node1/state/pan_deg,76
+1798586636628.4834,home/solar/node1/state/tilt_deg,57
+1798586638145.7073,home/solar/node1/state/pan_deg,77
+1798586640664.4675,home/solar/node1/state/pan_deg,78
+1798586643185.131,home/solar/node1/state/pan_deg,79
+1798586644494.4631,home/solar/node1/state/tilt_deg,58
+1798586645705.1462,home/solar/node1/state/pan_deg,80
+1798586648223.6824,home/solar/node1/state/pan_deg,81
+1798586650742.4026,home/solar/node1/state/pan_deg,82
+1798586653263.214,home/solar/node1/state/pan_deg,83
+1798586655781.989,home/solar/node1/state/pan_deg,84
+1798586657091.2427,home/solar/node1/state/tilt_deg,59
+1798586658299.696,home/solar/node1/state/pan_deg,85
+1798586660818.2957,home/solar/node1/state/pan_deg,86
+1798586663337.2046,home/solar/node1/state/pan_deg,87
+1798586665856.1055,home/solar/node1/state/pan_deg,88
+1798586668374.7305,home/solar/node1/state/pan_deg,89
+1798586670893.278,home/solar/node1/state/pan_deg,90
+1798586673411.799,home/solar/node1/state/pan_deg,91
+1798586675930.6694,home/solar/node1/state/pan_deg,92
+1798586678449.4526,home/solar/node1/state/pan_deg,93
+1798586680970.3013,home/solar/node1/state/pan_deg,94
+1798586683489.0186,home/solar/node1/state/pan_deg,95
+1798586686007.6624,home/solar/node1/state/pan_deg,96
+1798586688526.2388,home/solar/node1/state/pan_deg,97
+1798586691044.9612,home/solar/node1/state/pan_deg,98
+1798586693563.5486,home/solar/node1/state/pan_deg,99
+1798586696082.3564,home/solar/node1/state/pan_deg,100
+1798586698601.1445,home/solar/node1/state/pan_deg,101
+1798586701119.679,home/solar/node1/state/pan_deg,102
+1798586703639.2104,home/solar/node1/state/pan_deg,103
+1798586706158.425,home/solar/node1/state/pan_deg,104
+1798586707368.9363,home/solar/node1/state/tilt_deg,58
+1798586708678.0547,home/solar/node1/state/pan_deg,105
+1798586711197.1367,home/solar/node1/state/pan_deg,106
+1798586713111.5627,home/solar/node1/state/tilt_deg,57
+1798586714112.3606,home/solar/node1/state/pan_deg,107
+1798586716234.476,home/solar/node1/state/pan_deg,108
+1798586718249.6375,home/solar/node1/state/tilt_deg,56
+1798586719250.3079,home/solar/node1/state/pan_deg,109
+1798586721271.562,home/solar/node1/state/pan_deg,110
+1798586721291.9458,home/lighting/node1/cmd/power,1
+1798586721314.1091,home/lighting/node1/state/mode,manual
+1798586721314.2424,home/lighting/node1/cmd/publish_all,voice
+1798586721345.5894,home/lighting/node1/state/power,1
+1798586721364.5034,home/lighting/node1/state/mode,manual
+1798586721364.646,home/voice/smarthome/event/heard,turn on the lights
+1798586721364.74,home/voice/smarthome/event/intent,"{""text"":""turn on the lights"",""action"":""lights_on"",""value"":null,""result"":""ok"",""reply"":""The lights are on."",""latency_ms"":54}"
+1798586721380.1367,home/lighting/node1/state/power,1
+1798586721392.26,home/lighting/node1/state/brightness,80
+1798586721407.312,home/lighting/node1/state/color,#FFFFFF
+1798586721417.562,home/lighting/node1/state/lux_threshold,50
+1798586722884.0247,home/solar/node1/state/tilt_deg,55
+1798586723884.8662,home/solar/node1/state/pan_deg,111
+1798586726309.4036,home/solar/node1/state/pan_deg,112
+1798586726792.6438,home/lighting/node1/cmd/brightness,30
+1798586726792.7808,home/lighting/node1/cmd/publish_all,voice
+1798586726822.899,home/lighting/node1/state/brightness,30
+1798586726849.5784,home/lighting/node1/state/mode,manual
+1798586726849.9653,home/voice/smarthome/event/heard,dim the lights to thirty percent
+1798586726850.1929,home/voice/smarthome/event/intent,"{""text"":""dim the lights to thirty percent"",""action"":""lights_brightness"",""value"":30,""result"":""ok"",""reply"":""The lights are at 30 percent."",""latency_ms"":31}"
+1798586726888.0474,home/lighting/node1/state/power,1
+1798586726898.7207,home/lighting/node1/state/brightness,30
+1798586726909.031,home/lighting/node1/state/color,#FFFFFF
+1798586726946.0994,home/lighting/node1/state/lux_threshold,50
+1798586727310.618,home/solar/node1/state/tilt_deg,54
+1798586728829.56,home/solar/node1/state/pan_deg,113
+1798586731348.4329,home/solar/node1/state/pan_deg,114
+1798586731349.416,home/solar/node1/state/tilt_deg,53
+1798586732542.756,home/lighting/node1/cmd/color,#FF0000
+1798586732571.719,home/lighting/node1/state/color,#FF0000
+1798586732571.8525,home/lighting/node1/cmd/publish_all,voice
+1798586732589.309,home/lighting/node1/state/mode,manual
+1798586732589.6968,home/voice/smarthome/event/heard,turn the lights red
+1798586732589.9375,home/voice/smarthome/event/intent,"{""text"":""turn the lights red"",""action"":""lights_color"",""value"":""#FF0000"",""result"":""ok"",""reply"":""The lights are red."",""latency_ms"":30}"
+1798586732604.1345,home/lighting/node1/state/power,1
+1798586732618.7651,home/lighting/node1/state/brightness,30
+1798586732630.646,home/lighting/node1/state/color,#FF0000
+1798586732640.438,home/lighting/node1/state/lux_threshold,50
+1798586733868.4497,home/solar/node1/state/pan_deg,115
+1798586735177.7026,home/solar/node1/state/tilt_deg,52
+1798586736386.1401,home/solar/node1/state/pan_deg,116
+1798586737541.0647,home/lighting/node1/cmd/color,#0000FF
+1798586737541.185,home/lighting/node1/cmd/publish_all,voice
+1798586737567.0615,home/lighting/node1/state/color,#0000FF
+1798586737579.7349,home/lighting/node1/state/mode,manual
+1798586737579.8855,home/voice/smarthome/event/heard,turn the lights blue
+1798586737579.998,home/voice/smarthome/event/intent,"{""text"":""turn the lights blue"",""action"":""lights_color"",""value"":""#0000FF"",""result"":""ok"",""reply"":""The lights are blue."",""latency_ms"":26}"
+1798586737622.6582,home/lighting/node1/state/power,1
+1798586737635.5688,home/lighting/node1/state/brightness,30
+1798586737647.3916,home/lighting/node1/state/color,#0000FF
+1798586737659.1018,home/lighting/node1/state/lux_threshold,50
+1798586738904.8728,home/solar/node1/state/pan_deg,117
+1798586738905.877,home/solar/node1/state/tilt_deg,51
+1798586741424.7205,home/solar/node1/state/pan_deg,118
+1798586742431.6875,home/solar/node1/state/tilt_deg,50
+1798586743293.4167,home/lighting/node1/cmd/brightness,50
+1798586743293.5483,home/lighting/node1/cmd/publish_all,voice
+1798586743336.0007,home/lighting/node1/state/brightness,50
+1798586743336.9268,home/voice/smarthome/event/heard,set the brightness to fifty percent
+1798586743337.045,home/voice/smarthome/event/intent,"{""text"":""set the brightness to fifty percent"",""action"":""lights_brightness"",""value"":50,""result"":""ok"",""reply"":""The lights are at 50 percent."",""latency_ms"":44}"
+1798586743377.1133,home/lighting/node1/state/mode,manual
+1798586743389.6907,home/lighting/node1/state/power,1
+1798586743408.161,home/lighting/node1/state/brightness,50
+1798586743436.9797,home/lighting/node1/state/color,#0000FF
+1798586743470.6616,home/lighting/node1/state/lux_threshold,50
+1798586743942.5725,home/solar/node1/state/pan_deg,119
+1798586745856.9375,home/solar/node1/state/tilt_deg,49
+1798586746857.699,home/solar/node1/state/pan_deg,120
+1798586748979.609,home/solar/node1/state/pan_deg,121
+1798586749980.3455,home/solar/node1/state/tilt_deg,48
+1798586750051.8423,home/climate/node1/cmd/setpoint_c,22
+1798586750051.966,home/climate/node1/cmd/publish_all,voice
+1798586750063.8228,home/climate/node1/state/setpoint_c,22.0
+1798586750072.5583,home/climate/node1/state/mode,auto
+1798586750072.711,home/voice/smarthome/event/heard,set the temperature to twenty two degrees
+1798586750072.815,home/voice/smarthome/event/intent,"{""text"":""set the temperature to twenty two degrees"",""action"":""temperature_set"",""value"":22,""result"":""ok"",""reply"":""The setpoint is 22 degrees Celsius."",""latency_ms"":13}"
+1798586750080.526,home/climate/node1/state/setpoint_c,22.0
+1798586750091.769,home/climate/node1/state/heater,0
+1798586750105.3884,home/climate/node1/state/fan,0
+1798586751497.5715,home/solar/node1/state/pan_deg,122
+1798586752498.212,home/solar/node1/state/tilt_deg,47
+1798586754015.1409,home/solar/node1/state/pan_deg,123
+1798586755425.3462,home/solar/node1/state/tilt_deg,46
+1798586756535.3943,home/solar/node1/state/pan_deg,124
+1798586756545.3706,home/climate/node1/cmd/mode,off
+1798586756545.498,home/climate/node1/cmd/publish_all,voice
+1798586756575.2444,home/climate/node1/state/mode,off
+1798586756585.589,home/climate/node1/state/mode,off
+1798586756585.7415,home/voice/smarthome/event/heard,turn the climate off
+1798586756585.856,home/voice/smarthome/event/intent,"{""text"":""turn the climate off"",""action"":""climate_off"",""value"":null,""result"":""ok"",""reply"":""The climate is off."",""latency_ms"":31}"
+1798586756593.3196,home/climate/node1/state/setpoint_c,22.0
+1798586756618.6367,home/climate/node1/state/heater,0
+1798586756658.4575,home/climate/node1/state/fan,0
+1798586758449.7175,home/solar/node1/state/tilt_deg,45
+1798586759450.5393,home/solar/node1/state/pan_deg,125
+1798586761370.749,home/solar/node1/state/tilt_deg,44
+1798586762045.5403,home/climate/node1/cmd/mode,auto
+1798586762045.707,home/climate/node1/cmd/publish_all,voice
+1798586762069.9595,home/climate/node1/state/mode,auto
+1798586762098.2742,home/climate/node1/state/mode,auto
+1798586762098.4294,home/voice/smarthome/event/heard,put the climate on auto
+1798586762098.5293,home/voice/smarthome/event/intent,"{""text"":""put the climate on auto"",""action"":""climate_auto"",""value"":null,""result"":""ok"",""reply"":""The climate is on automatic."",""latency_ms"":25}"
+1798586762108.9314,home/climate/node1/state/setpoint_c,22.0
+1798586762117.4685,home/climate/node1/state/heater,0
+1798586762126.2395,home/climate/node1/state/fan,0
+1798586762371.6255,home/solar/node1/state/pan_deg,126
+1798586764090.3032,home/solar/node1/state/pan_deg,127
+1798586765091.1116,home/solar/node1/state/tilt_deg,43
+1798586766608.2043,home/solar/node1/state/pan_deg,128
+1798586767543.4634,home/solar/node1/cmd/mode,park
+1798586767543.6128,home/solar/node1/cmd/publish_all,voice
+1798586767545.2622,home/solar/node1/state/mode,park
+1798586767546.6377,home/solar/node1/state/mode,park
+1798586767546.9424,home/voice/smarthome/event/heard,park the solar panel
+1798586767547.1223,home/voice/smarthome/event/intent,"{""text"":""park the solar panel"",""action"":""solar_park"",""value"":null,""result"":""ok"",""reply"":""The solar panel is parked."",""latency_ms"":3}"
+1798586767548.3162,home/solar/node1/state/pan_deg,128
+1798586767549.035,home/solar/node1/state/tilt_deg,42
+1798586768547.865,home/solar/node1/state/pan_deg,90
+1798586768548.8687,home/solar/node1/state/tilt_deg,45
+1798586772795.2708,home/solar/node1/cmd/mode,track
+1798586772795.4119,home/solar/node1/cmd/publish_all,voice
+1798586772797.5044,home/solar/node1/state/mode,track
+1798586772797.6863,home/solar/node1/state/mode,track
+1798586772797.877,home/voice/smarthome/event/heard,track the sun
+1798586772797.9692,home/voice/smarthome/event/intent,"{""text"":""track the sun"",""action"":""solar_track"",""value"":null,""result"":""ok"",""reply"":""The solar panel is tracking the sun."",""latency_ms"":1}"
+1798586772799.2295,home/solar/node1/state/pan_deg,90
+1798586772800.8208,home/solar/node1/state/tilt_deg,45
+1798586773799.5156,home/solar/node1/state/pan_deg,110
+1798586773800.537,home/solar/node1/state/tilt_deg,40
+1798586774799.4666,home/solar/node1/state/pan_deg,130
+1798586775800.3904,home/solar/node1/state/pan_deg,131
+1798586775801.3882,home/solar/node1/state/tilt_deg,39
+1798586776989.3237,home/solar/node1/state/pan_deg,132
+1798586777990.1956,home/solar/node1/state/tilt_deg,38
+1798586779509.4102,home/solar/node1/state/pan_deg,133
+1798586780510.0325,home/solar/node1/state/tilt_deg,37
+1798586782029.1147,home/solar/node1/state/pan_deg,134
+1798586783036.3938,home/solar/node1/state/tilt_deg,36
+1798586784547.4392,home/solar/node1/state/pan_deg,135
+1798586785655.2693,home/solar/node1/state/tilt_deg,35
+1798586787065.5627,home/solar/node1/state/pan_deg,136
+1798586788173.7256,home/solar/node1/state/tilt_deg,34
+1798586789583.7698,home/solar/node1/state/pan_deg,137
+1798586790691.451,home/solar/node1/state/tilt_deg,33
+1798586792103.651,home/solar/node1/state/pan_deg,138
+1798586793211.5427,home/solar/node1/state/tilt_deg,32
+1798586794621.6902,home/solar/node1/state/pan_deg,139
+1798586795729.241,home/solar/node1/state/tilt_deg,31
+1798586797139.217,home/solar/node1/state/pan_deg,140
+1798586798247.234,home/solar/node1/state/tilt_deg,30
+1798586799657.7798,home/solar/node1/state/pan_deg,141
+1798586800664.6746,home/solar/node1/state/tilt_deg,29
+1798586802175.54,home/solar/node1/state/pan_deg,142
+1798586803176.4421,home/solar/node1/state/tilt_deg,28
+1798586804693.921,home/solar/node1/state/pan_deg,143
+1798586805694.777,home/solar/node1/state/tilt_deg,27
+1798586807212.2437,home/solar/node1/state/pan_deg,144
+1798586808211.4531,home/solar/node1/state/tilt_deg,26
+1798586809730.8245,home/solar/node1/state/pan_deg,145
+1798586810731.4429,home/solar/node1/state/tilt_deg,25
+1798586812248.523,home/solar/node1/state/pan_deg,146
+1798586813249.613,home/solar/node1/state/tilt_deg,24
+1798586814766.6409,home/solar/node1/state/pan_deg,147
+1798586815767.315,home/solar/node1/state/tilt_deg,23
+1798586817284.6956,home/solar/node1/state/pan_deg,148
+1798586818285.4902,home/solar/node1/state/tilt_deg,22
+1798586819298.5767,home/solar/node1/state/pan_deg,146
+1798586820299.3555,home/solar/node1/state/pan_deg,128
+1798586821300.1353,home/solar/node1/state/pan_deg,108
+1798586822300.9482,home/solar/node1/state/pan_deg,88
+1798586823302.1543,home/solar/node1/state/pan_deg,68
+1798586824303.0552,home/solar/node1/state/pan_deg,48
+1798586825303.7925,home/solar/node1/state/pan_deg,33
+1798586827658.1252,home/solar/node1/state/tilt_deg,23
+1798586830076.0884,home/solar/node1/state/tilt_deg,24
+1798586832191.4597,home/solar/node1/state/pan_deg,34
+1798586833192.2996,home/solar/node1/state/tilt_deg,25
+1798586834709.3591,home/solar/node1/state/pan_deg,35
+1798586835710.0767,home/solar/node1/state/tilt_deg,26
+1798586837229.0168,home/solar/node1/state/pan_deg,36
+1798586838229.828,home/solar/node1/state/tilt_deg,27
+1798586839746.9604,home/solar/node1/state/pan_deg,37
+1798586840747.7031,home/solar/node1/state/tilt_deg,28
+1798586842264.8577,home/solar/node1/state/pan_deg,38
+1798586842265.8716,home/solar/node1/state/tilt_deg,29
+1798586844784.878,home/solar/node1/state/pan_deg,39
+1798586844785.8533,home/solar/node1/state/tilt_deg,30
+1798586847304.623,home/solar/node1/state/pan_deg,40
+1798586847305.614,home/solar/node1/state/tilt_deg,31
+1798586849824.7134,home/solar/node1/state/pan_deg,41
+1798586849825.6685,home/solar/node1/state/tilt_deg,32
+1798586852344.6128,home/solar/node1/state/pan_deg,42
+1798586852345.564,home/solar/node1/state/tilt_deg,33
+1798586854864.9219,home/solar/node1/state/pan_deg,43
+1798586855865.994,home/solar/node1/state/tilt_deg,34
+1798586857383.2275,home/solar/node1/state/pan_deg,44
+1798586858384.2046,home/solar/node1/state/tilt_deg,35
+1798586859901.4111,home/solar/node1/state/pan_deg,45
+1798586860902.4219,home/solar/node1/state/tilt_deg,36
+1798586862421.6323,home/solar/node1/state/pan_deg,46
+1798586863422.3608,home/solar/node1/state/tilt_deg,37
+1798586864939.3762,home/solar/node1/state/pan_deg,47
+1798586865940.0828,home/solar/node1/state/tilt_deg,38
+1798586867458.9976,home/solar/node1/state/pan_deg,48
+1798586868460.0552,home/solar/node1/state/tilt_deg,39
+1798586869979.462,home/solar/node1/state/pan_deg,49
+1798586871089.3064,home/solar/node1/state/tilt_deg,40
+1798586872499.514,home/solar/node1/state/pan_deg,50
+1798586873909.6577,home/solar/node1/state/tilt_deg,41
+1798586875017.3723,home/solar/node1/state/pan_deg,51
+1798586876832.8643,home/solar/node1/state/tilt_deg,42
+1798586877833.8206,home/solar/node1/state/pan_deg,52
+1798586879753.8699,home/solar/node1/state/tilt_deg,43
+1798586880754.6023,home/solar/node1/state/pan_deg,53
+1798586882573.9368,home/solar/node1/state/pan_deg,54
+1798586883574.8079,home/solar/node1/state/tilt_deg,44
+1798586885091.751,home/solar/node1/state/pan_deg,55
+1798586886092.488,home/solar/node1/state/tilt_deg,45
+1798586887609.5132,home/solar/node1/state/pan_deg,56
+1798586889120.4363,home/solar/node1/state/tilt_deg,46
+1798586890129.4292,home/solar/node1/state/pan_deg,57
+1798586892347.6523,home/solar/node1/state/tilt_deg,47
+1798586893348.5422,home/solar/node1/state/pan_deg,58
+1798586895167.9692,home/solar/node1/state/pan_deg,59
+1798586896168.7073,home/solar/node1/state/tilt_deg,48
+1798586897685.6396,home/solar/node1/state/pan_deg,60
+1798586899297.5923,home/solar/node1/state/tilt_deg,49
+1798586900298.4175,home/solar/node1/state/pan_deg,61
+1798586902724.3896,home/solar/node1/state/pan_deg,62
+1798586903725.286,home/solar/node1/state/tilt_deg,50
+1798586905242.2402,home/solar/node1/state/pan_deg,63
+1798586906853.8613,home/solar/node1/state/tilt_deg,51
+1798586907854.8252,home/solar/node1/state/pan_deg,65
+1798586909054.3154,home/lighting/node1/cmd/power,1
+1798586909095.1963,home/lighting/node1/cmd/publish_all,voice
+1798586909114.8735,home/lighting/node1/state/mode,manual
+1798586909132.0864,home/lighting/node1/state/power,1
+1798586909156.3396,home/lighting/node1/state/brightness,50
+1798586909156.794,home/voice/smarthome/event/heard,turn on the lights
+1798586909157.0593,home/voice/smarthome/event/intent,"{""text"":""turn on the lights"",""action"":""lights_on"",""value"":null,""result"":""ok"",""reply"":""The lights are on."",""latency_ms"":78}"
+1798586909175.865,home/lighting/node1/state/color,#0000FF
+1798586909235.1987,home/lighting/node1/state/lux_threshold,50
+1798586910278.9531,home/solar/node1/state/pan_deg,66
+1798586911279.7703,home/solar/node1/state/tilt_deg,52
+1798586912797.0493,home/solar/node1/state/pan_deg,67
+1798586915066.4978,home/voice/smarthome/event/heard,dim the lights to thirty percent degrees
+1798586915107.2476,home/voice/smarthome/event/intent,"{""text"":""dim the lights to thirty percent degrees"",""action"":null,""value"":null,""result"":""retry"",""reply"":"""",""latency_ms"":0}"
+1798586915215.256,home/solar/node1/state/tilt_deg,53
+1798586916214.3618,home/solar/node1/state/pan_deg,68
+1798586917835.0034,home/solar/node1/state/pan_deg,69
+1798586919849.6987,home/solar/node1/state/tilt_deg,54
+1798586920804.1128,home/lighting/node1/cmd/brightness,30
+1798586920804.2559,home/lighting/node1/cmd/publish_all,voice
+1798586920836.8623,home/lighting/node1/state/brightness,30
+1798586920850.5215,home/solar/node1/state/pan_deg,70
+1798586920857.0305,home/lighting/node1/state/mode,manual
+1798586920857.1663,home/voice/smarthome/event/heard,dim the lights to thirty percent
+1798586920857.2676,home/voice/smarthome/event/intent,"{""text"":""dim the lights to thirty percent"",""action"":""lights_brightness"",""value"":30,""result"":""ok"",""reply"":""The lights are at 30 percent."",""latency_ms"":33}"
+1798586920868.5857,home/lighting/node1/state/power,1
+1798586920900.093,home/lighting/node1/state/brightness,30
+1798586920928.1704,home/lighting/node1/state/color,#0000FF
+1798586920940.0173,home/lighting/node1/state/lux_threshold,50
+1798586922871.9731,home/solar/node1/state/pan_deg,71
+1798586924887.3237,home/solar/node1/state/tilt_deg,55
+1798586925888.3257,home/solar/node1/state/pan_deg,72
+1798586927555.9656,home/lighting/node1/cmd/brightness,80
+1798586927556.0913,home/lighting/node1/cmd/publish_all,voice
+1798586927581.5652,home/lighting/node1/state/brightness,80
+1798586927594.502,home/lighting/node1/state/mode,manual
+1798586927594.6702,home/voice/smarthome/event/heard,brighten the lights to eighty percent
+1798586927594.792,home/voice/smarthome/event/intent,"{""text"":""brighten the lights to eighty percent"",""action"":""lights_brightness"",""value"":80,""result"":""ok"",""reply"":""The lights are at 80 percent."",""latency_ms"":26}"
+1798586927606.8708,home/lighting/node1/state/power,1
+1798586927623.9229,home/lighting/node1/state/brightness,80
+1798586927634.2192,home/lighting/node1/state/color,#0000FF
+1798586927646.7197,home/lighting/node1/state/lux_threshold,50
+1798586927910.179,home/solar/node1/state/pan_deg,73
+1798586930429.3364,home/solar/node1/state/pan_deg,74
+1798586931429.9648,home/solar/node1/state/tilt_deg,56
+1798586932809.3206,home/lighting/node1/cmd/color,#FF0000
+1798586932809.44,home/lighting/node1/cmd/publish_all,voice
+1798586932826.6228,home/lighting/node1/state/color,#FF0000
+1798586932849.0837,home/lighting/node1/state/mode,manual
+1798586932849.43,home/voice/smarthome/event/heard,turn the lights red
+1798586932849.8691,home/voice/smarthome/event/intent,"{""text"":""turn the lights red"",""action"":""lights_color"",""value"":""#FF0000"",""result"":""ok"",""reply"":""The lights are red."",""latency_ms"":18}"
+1798586932861.8613,home/lighting/node1/state/power,1
+1798586932885.6426,home/lighting/node1/state/brightness,80
+1798586932917.098,home/lighting/node1/state/color,#FF0000
+1798586932930.223,home/lighting/node1/state/lux_threshold,50
+1798586932948.9185,home/solar/node1/state/pan_deg,75
+1798586935467.8047,home/solar/node1/state/pan_deg,76
+1798586937280.9297,home/solar/node1/state/tilt_deg,57
+1798586938281.7368,home/solar/node1/state/pan_deg,77
+1798586940504.1414,home/solar/node1/state/pan_deg,78
+1798586942058.8132,home/lighting/node1/cmd/color,#00FF00
+1798586942058.947,home/lighting/node1/cmd/publish_all,voice
+1798586942087.201,home/lighting/node1/state/color,#00FF00
+1798586942106.4507,home/lighting/node1/state/mode,manual
+1798586942106.5874,home/voice/smarthome/event/heard,turn the lights green
+1798586942106.6816,home/voice/smarthome/event/intent,"{""text"":""turn the lights green"",""action"":""lights_color"",""value"":""#00FF00"",""result"":""ok"",""reply"":""The lights are green."",""latency_ms"":29}"
+1798586942130.8494,home/lighting/node1/state/power,1
+1798586942139.778,home/lighting/node1/state/brightness,80
+1798586942151.2202,home/lighting/node1/state/color,#00FF00
+1798586942162.8357,home/lighting/node1/state/lux_threshold,50
+1798586943023.233,home/solar/node1/state/pan_deg,79
+1798586945541.7373,home/solar/node1/state/pan_deg,80
+1798586945542.7432,home/solar/node1/state/tilt_deg,58
+1798586947307.468,home/voice/smarthome/event/heard,turn the lights lights blue percent
+1798586947351.25,home/voice/smarthome/event/intent,"{""text"":""turn the lights lights blue percent"",""action"":null,""value"":null,""result"":""retry"",""reply"":"""",""latency_ms"":0}"
+1798586948061.7559,home/solar/node1/state/pan_deg,81
+1798586950580.3855,home/solar/node1/state/pan_deg,82
+1798586953101.163,home/solar/node1/state/pan_deg,83
+1798586955619.7725,home/solar/node1/state/pan_deg,84
+1798586957558.585,home/voice/smarthome/event/heard,make computer turn the lights blue to ten
+1798586957558.759,home/voice/smarthome/event/intent,"{""text"":""make computer turn the lights blue to ten"",""action"":null,""value"":null,""result"":""retry"",""reply"":"""",""latency_ms"":0}"
+1798586958138.5247,home/solar/node1/state/pan_deg,85
+1798586959139.1267,home/solar/node1/state/tilt_deg,59
+1798586960656.186,home/solar/node1/state/pan_deg,86
+1798586961806.692,home/lighting/node1/cmd/color,#0000FF
+1798586961806.8142,home/lighting/node1/cmd/publish_all,voice
+1798586961827.0818,home/lighting/node1/state/color,#0000FF
+1798586961841.512,home/lighting/node1/state/mode,manual
+1798586961841.6777,home/voice/smarthome/event/heard,turn the lights blue
+1798586961841.792,home/voice/smarthome/event/intent,"{""text"":""turn the lights blue"",""action"":""lights_color"",""value"":""#0000FF"",""result"":""ok"",""reply"":""The lights are blue."",""latency_ms"":21}"
+1798586961860.2546,home/lighting/node1/state/power,1
+1798586961900.1216,home/lighting/node1/state/brightness,80
+1798586961913.5115,home/lighting/node1/state/color,#0000FF
+1798586961924.4233,home/lighting/node1/state/lux_threshold,50
+1798586963175.2783,home/solar/node1/state/pan_deg,87
+1798586965693.7615,home/solar/node1/state/pan_deg,88
+1798586967808.3083,home/lighting/node1/cmd/color,#FFB46B
+1798586967808.4338,home/lighting/node1/cmd/publish_all,voice
+1798586967859.994,home/lighting/node1/state/color,#FFB46B
+1798586967860.6926,home/voice/smarthome/event/heard,make the lights warm white
+1798586967860.8044,home/voice/smarthome/event/intent,"{""text"":""make the lights warm white"",""action"":""lights_color"",""value"":""#FFB46B"",""result"":""ok"",""reply"":""The lights are warm."",""latency_ms"":52}"
+1798586967888.5146,home/lighting/node1/state/mode,manual
+1798586967901.727,home/lighting/node1/state/power,1
+1798586967923.5103,home/lighting/node1/state/brightness,80
+1798586967934.6162,home/lighting/node1/state/color,#FFB46B
+1798586967958.0017,home/lighting/node1/state/lux_threshold,50
+1798586968210.934,home/solar/node1/state/pan_deg,89
+1798586970729.7324,home/solar/node1/state/pan_deg,90
+1798586972308.8286,home/lighting/node1/cmd/color,#FFFFFF
+1798586972308.9666,home/lighting/node1/cmd/publish_all,voice
+1798586972333.298,home/lighting/node1/state/color,#FFFFFF
+1798586972344.3638,home/lighting/node1/state/mode,manual
+1798586972344.7756,home/voice/smarthome/event/heard,turn the lights white
+1798586972345.0303,home/voice/smarthome/event/intent,"{""text"":""turn the lights white"",""action"":""lights_color"",""value"":""#FFFFFF"",""result"":""ok"",""reply"":""The lights are white."",""latency_ms"":25}"
+1798586972361.0632,home/lighting/node1/state/power,1
+1798586972376.1907,home/lighting/node1/state/brightness,80
+1798586972394.0938,home/lighting/node1/state/color,#FFFFFF
+1798586972436.6538,home/lighting/node1/state/lux_threshold,50
+1798586973248.7646,home/solar/node1/state/pan_deg,91
+1798586975767.255,home/solar/node1/state/pan_deg,92
+1798586977321.2979,home/lighting/node1/cmd/brightness,50
+1798586977345.7344,home/lighting/node1/state/brightness,50
+1798586977346.3237,home/lighting/node1/cmd/publish_all,voice
+1798586977360.8083,home/lighting/node1/state/mode,manual
+1798586977361.5986,home/voice/smarthome/event/heard,set the brightness to fifty percent
+1798586977361.9058,home/voice/smarthome/event/intent,"{""text"":""set the brightness to fifty percent"",""action"":""lights_brightness"",""value"":50,""result"":""ok"",""reply"":""The lights are at 50 percent."",""latency_ms"":25}"
+1798586977370.1863,home/lighting/node1/state/power,1
+1798586977379.5671,home/lighting/node1/state/brightness,50
+1798586977399.1697,home/lighting/node1/state/color,#FFFFFF
+1798586977448.589,home/lighting/node1/state/lux_threshold,50
+1798586978286.6265,home/solar/node1/state/pan_deg,93
+1798586980805.4194,home/solar/node1/state/pan_deg,94
+1798586982808.955,home/lighting/node1/cmd/mode,auto
+1798586982809.083,home/lighting/node1/cmd/publish_all,voice
+1798586982839.3425,home/lighting/node1/state/mode,auto
+1798586982874.424,home/lighting/node1/state/mode,auto
+1798586982874.7927,home/voice/smarthome/event/heard,put the lights on auto
+1798586982875.0251,home/voice/smarthome/event/intent,"{""text"":""put the lights on auto"",""action"":""lights_auto"",""value"":null,""result"":""ok"",""reply"":""The lights are on automatic."",""latency_ms"":31}"
+1798586982890.258,home/lighting/node1/state/power,1
+1798586982900.5518,home/lighting/node1/state/brightness,50
+1798586982924.6602,home/lighting/node1/state/color,#FFFFFF
+1798586982955.5095,home/lighting/node1/state/lux_threshold,50
+1798586982998.9285,home/lighting/node1/state/power,0
+1798586983326.3674,home/solar/node1/state/pan_deg,95
+1798586985847.3184,home/solar/node1/state/pan_deg,96
+1798586987312.5906,home/lighting/node1/cmd/power,0
+1798586987312.8066,home/lighting/node1/cmd/publish_all,voice
+1798586987330.8542,home/lighting/node1/state/mode,manual
+1798586987353.2224,home/lighting/node1/state/mode,manual
+1798586987392.6372,home/lighting/node1/state/power,0
+1798586987402.553,home/lighting/node1/state/brightness,50
+1798586987403.1038,home/voice/smarthome/event/heard,turn the lights off
+1798586987403.2017,home/voice/smarthome/event/intent,"{""text"":""turn the lights off"",""action"":""lights_off"",""value"":null,""result"":""ok"",""reply"":""The lights are off."",""latency_ms"":81}"
+1798586987413.7666,home/lighting/node1/state/color,#FFFFFF
+1798586987433.327,home/lighting/node1/state/lux_threshold,50
+1798586988366.799,home/solar/node1/state/pan_deg,97
+1798586990886.4177,home/solar/node1/state/pan_deg,98
+1798586992559.9827,home/climate/node1/cmd/setpoint_c,22
+1798586992560.101,home/climate/node1/cmd/publish_all,voice
+1798586992579.0645,home/climate/node1/state/setpoint_c,22.0
+1798586992605.194,home/climate/node1/state/mode,auto
+1798586992605.3745,home/voice/smarthome/event/heard,set the temperature to twenty two degrees
+1798586992605.484,home/voice/smarthome/event/intent,"{""text"":""set the temperature to twenty two degrees"",""action"":""temperature_set"",""value"":22,""result"":""ok"",""reply"":""The setpoint is 22 degrees Celsius."",""latency_ms"":20}"
+1798586992613.4658,home/climate/node1/state/setpoint_c,22.0
+1798586992627.2039,home/climate/node1/state/heater,0
+1798586992636.948,home/climate/node1/state/fan,0
+1798586993408.3633,home/solar/node1/state/pan_deg,99
+1798586995929.0098,home/solar/node1/state/pan_deg,100
+1798586998447.6257,home/solar/node1/state/pan_deg,101
+1798586998560.3865,home/voice/smarthome/event/heard,what is the temperature
+1798586998560.5188,home/voice/smarthome/event/intent,"{""text"":""what is the temperature"",""action"":""temperature_read"",""value"":null,""result"":""ok"",""reply"":""The temperature is 22 degrees Celsius."",""latency_ms"":0}"
+1798587000966.0574,home/solar/node1/state/pan_deg,102
+1798587003484.9382,home/solar/node1/state/pan_deg,103
+1798587004569.3352,home/climate/node1/cmd/mode,off
+1798587004588.0059,home/climate/node1/state/mode,off
+1798587004588.137,home/climate/node1/cmd/publish_all,voice
+1798587004600.0173,home/climate/node1/state/mode,off
+1798587004600.173,home/voice/smarthome/event/heard,turn the climate off
+1798587004600.283,home/voice/smarthome/event/intent,"{""text"":""turn the climate off"",""action"":""climate_off"",""value"":null,""result"":""ok"",""reply"":""The climate is off."",""latency_ms"":19}"
+1798587004615.0186,home/climate/node1/state/setpoint_c,22.0
+1798587004630.7458,home/climate/node1/state/heater,0
+1798587004639.481,home/climate/node1/state/fan,0
+1798587006003.6113,home/solar/node1/state/pan_deg,104
+1798587007004.3284,home/solar/node1/state/tilt_deg,58
+1798587008521.4136,home/solar/node1/state/pan_deg,105
+1798587009562.4878,home/climate/node1/cmd/mode,auto
+1798587009562.6172,home/climate/node1/cmd/publish_all,voice
+1798587009600.1462,home/climate/node1/state/mode,auto
+1798587009601.1267,home/voice/smarthome/event/heard,put the climate on auto
+1798587009601.5847,home/voice/smarthome/event/intent,"{""text"":""put the climate on auto"",""action"":""climate_auto"",""value"":null,""result"":""ok"",""reply"":""The climate is on automatic."",""latency_ms"":39}"
+1798587009613.9104,home/climate/node1/state/mode,auto
+1798587009627.1504,home/climate/node1/state/setpoint_c,22.0
+1798587009636.1902,home/climate/node1/state/heater,0
+1798587009648.2417,home/climate/node1/state/fan,0
+1798587011042.538,home/solar/node1/state/pan_deg,106
+1798587012654.266,home/solar/node1/state/tilt_deg,57
+1798587013655.0928,home/solar/node1/state/pan_deg,107
+1798587014563.6309,home/solar/node1/cmd/mode,park
+1798587014563.7664,home/solar/node1/cmd/publish_all,voice
+1798587014565.3682,home/solar/node1/state/mode,park
+1798587014566.5193,home/solar/node1/state/mode,park
+1798587014567.073,home/voice/smarthome/event/heard,park the solar panel
+1798587014567.229,home/voice/smarthome/event/intent,"{""text"":""park the solar panel"",""action"":""solar_park"",""value"":null,""result"":""ok"",""reply"":""The solar panel is parked."",""latency_ms"":2}"
+1798587014568.7612,home/solar/node1/state/pan_deg,107
+1798587014569.8936,home/solar/node1/state/tilt_deg,57
+1798587015568.7517,home/solar/node1/state/pan_deg,90
+1798587015569.7952,home/solar/node1/state/tilt_deg,45
+1798587019065.0447,home/solar/node1/cmd/mode,track
+1798587019065.1873,home/solar/node1/cmd/publish_all,voice
+1798587019065.686,home/solar/node1/state/mode,track
+1798587019066.9502,home/solar/node1/state/mode,track
+1798587019067.254,home/voice/smarthome/event/heard,track the sun
+1798587019067.3865,home/voice/smarthome/event/intent,"{""text"":""track the sun"",""action"":""solar_track"",""value"":null,""result"":""ok"",""reply"":""The solar panel is tracking the sun."",""latency_ms"":1}"
+1798587019068.928,home/solar/node1/state/pan_deg,90
+1798587019069.5066,home/solar/node1/state/tilt_deg,45
+1798587020067.8936,home/solar/node1/state/pan_deg,109
+1798587020068.9404,home/solar/node1/state/tilt_deg,53
+1798587022131.3303,home/solar/node1/state/pan_deg,110
+1798587024563.1172,home/alarm/node1/cmd/mode,armed
+1798587024563.2744,home/alarm/node1/cmd/publish_all,voice
+1798587024581.4128,home/alarm/node1/state/mode,armed
+1798587024599.307,home/alarm/node1/state/mode,armed
+1798587024599.4612,home/voice/smarthome/event/heard,arm the alarm
+1798587024599.5637,home/voice/smarthome/event/intent,"{""text"":""arm the alarm"",""action"":""alarm_arm"",""value"":null,""result"":""ok"",""reply"":""The alarm is armed."",""latency_ms"":19}"
+1798587024608.8503,home/alarm/node1/state/door,0
+1798587024652.1301,home/solar/node1/state/pan_deg,111
+1798587024657.279,home/alarm/node1/state/gas,0
+1798587024666.4958,home/alarm/node1/state/buzzer,0
+1798587027170.9277,home/solar/node1/state/pan_deg,112
+1798587029071.6475,home/voice/smarthome/event/heard,dim arm the alarm
+1798587029072.06,home/voice/smarthome/event/intent,"{""text"":""dim arm the alarm"",""action"":null,""value"":null,""result"":""rejected"",""reply"":""I can only arm the alarm by voice."",""latency_ms"":0}"
+1798587029689.8306,home/solar/node1/state/pan_deg,113
+1798587032208.4446,home/solar/node1/state/pan_deg,114
+1798587034727.3662,home/solar/node1/state/pan_deg,115
+1798587034728.3413,home/solar/node1/state/tilt_deg,52
+1798587037247.0557,home/solar/node1/state/pan_deg,116
+1798587038455.575,home/solar/node1/state/tilt_deg,51
+1798587039764.942,home/solar/node1/state/pan_deg,117
+1798587041981.2502,home/solar/node1/state/tilt_deg,50
+1798587042982.0889,home/solar/node1/state/pan_deg,118
+1798587044803.768,home/solar/node1/state/pan_deg,119
+1798587045804.641,home/solar/node1/state/tilt_deg,49
+1798587047321.4714,home/solar/node1/state/pan_deg,120
+1798587048731.7854,home/solar/node1/state/tilt_deg,48
+1798587049839.5854,home/solar/node1/state/pan_deg,121
+1798587051955.3152,home/solar/node1/state/tilt_deg,47
+1798587052955.99,home/solar/node1/state/pan_deg,122
+1798587054878.1992,home/solar/node1/state/pan_deg,123
+1798587055878.8833,home/solar/node1/state/tilt_deg,46
+1798587057395.6997,home/solar/node1/state/pan_deg,124
+1798587058396.4258,home/solar/node1/state/tilt_deg,45
+1798587059913.4001,home/solar/node1/state/pan_deg,125
+1798587061124.1152,home/solar/node1/state/tilt_deg,44
+1798587062433.3728,home/solar/node1/state/pan_deg,126
+1798587064046.9314,home/solar/node1/state/tilt_deg,43
+1798587065047.8862,home/solar/node1/state/pan_deg,127
+1798587066867.1567,home/solar/node1/state/tilt_deg,42
+1798587067867.9253,home/solar/node1/state/pan_deg,128
+1798587069687.4287,home/solar/node1/state/tilt_deg,41
+1798587070688.1895,home/solar/node1/state/pan_deg,129
+1798587072406.8518,home/solar/node1/state/tilt_deg,40
+1798587072527.3389,home/alarm/node1/cmd/mode,disarmed
+1798587072531.266,home/lighting/node1/cmd/brightness,80
+1798587072535.3013,home/lighting/node1/cmd/mode,auto
+1798587072543.618,home/alarm/node1/state/mode,disarmed
+1798587072567.7256,home/lighting/node1/state/brightness,80
+1798587072591.7107,home/lighting/node1/state/mode,auto
+1798587073408.136,home/solar/node1/state/pan_deg,130
+1798587075026.2832,home/solar/node1/state/pan_deg,131
+1798587076026.9678,home/solar/node1/state/tilt_deg,39
+1798587077546.0457,home/solar/node1/state/pan_deg,132
+1798587078546.749,home/solar/node1/state/tilt_deg,38
+1798587080063.7695,home/solar/node1/state/pan_deg,133
+1798587081064.593,home/solar/node1/state/tilt_deg,37
+1798587082581.5698,home/solar/node1/state/pan_deg,134
+1798587083582.1956,home/solar/node1/state/tilt_deg,36
+1798587085099.2578,home/solar/node1/state/pan_deg,135

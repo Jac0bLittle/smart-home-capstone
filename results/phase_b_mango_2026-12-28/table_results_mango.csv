@@ -1,0 +1,16 @@
+metric,unit,min,median,p95,max,n,note
+"RTT climate, alone",ms,9.8,18.7,42.9,97.5,200,0 % loss
+"RTT alarm, alone",ms,9.9,15.6,31.6,310.9,200,0 % loss
+"RTT lighting, alone",ms,10.3,19.8,38.0,650.0,200,0 % loss
+"RTT climate, all 3 at once",ms,10.2,19.0,42.0,102.3,200,0 % loss
+"RTT alarm, all 3 at once",ms,9.8,17.8,38.2,55.0,200,0 % loss
+"RTT lighting, all 3 at once",ms,10.5,19.0,35.6,539.8,200,0 % loss
+RTT virtual node (no Wi-Fi),ms,0.4,1.4,2.4,2.6,200,Pi-local reference
+Broker restart: node reconnect,s,2.048,2.079,2.126,2.141,30,10 restarts x 3 boards
+Broker restart: offline seen by broker,s,2.03,2.06,2.09,2.10,30,
+Node socket drop: reconnect,s,0.042,0.078,0.112,0.166,30,10 per board
+Node socket drop: offline seen by broker,s,0.02,0.04,0.07,0.08,30,
+Router power cycle: node reconnect,s,112.1,125.1,142.5,142.6,30,10 valid cycles x 3 boards (Mango off 5 s)
+Router power cycle: offline seen by broker,s,104.3,114.2,130.4,130.5,30,
+system_check (3 real + 1 virtual node),checks,,50/50,,,,"Dec 28, before B3 and again after moving the boards"
+acl_test (node logins),checks,,27/27,,,,"Dec 28, with the voice login"

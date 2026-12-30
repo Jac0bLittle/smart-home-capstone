@@ -1,0 +1,11 @@
+n,phrase,recognized_ok,wake_to_cmd_ms,cmd_to_state_ms,wake_to_state_ms,device
+1,turn on the lights,yes,1,53,54,lighting (ESP32)
+2,dim the lights to thirty percent,yes,1,30,31,lighting (ESP32)
+3,turn the lights red,yes,1,29,30,lighting (ESP32)
+4,turn the lights blue,yes,1,26,27,lighting (ESP32)
+5,set the brightness to fifty percent,yes,1,43,43,lighting (ESP32)
+6,set the temperature to twenty two degrees,yes,1,12,13,climate (ESP32)
+7,turn the climate off,yes,1,30,31,climate (ESP32)
+8,put the climate on auto,yes,1,24,25,climate (ESP32)
+9,park the solar panel,yes,1,2,3,solar (hub-side sim)
+10,track the sun,yes,1,2,3,solar (hub-side sim)

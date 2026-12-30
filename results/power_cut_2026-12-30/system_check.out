@@ -1,0 +1,62 @@
+online: ['climate', 'alarm', 'lighting', 'solar']; testing: ['climate', 'alarm', 'lighting', 'solar']; hub alerter on
+
+[climate]
+  PASS  node online
+  PASS  ping/pong (50 ms)
+  PASS  below band turns heater on: 20.0 C -> heater 1
+  PASS  inside +/-0.5 band keeps it on: 22.3 C -> heater 1
+  PASS  above band turns it off: 22.6 C -> heater 0
+  PASS  inside band keeps it off: 21.8 C -> heater 0
+  PASS  below band again turns it on: 21.4 C -> heater 1
+  PASS  fan on above setpoint +1.5 C
+  PASS  over-temp (41 C) publishes heater_cutoff
+  PASS  hub sends over-temp alert
+  PASS  out-of-range setpoint (35) rejected
+  PASS  setpoint 23.5 accepted
+  PASS  manual mode: heater command works
+
+[alarm]
+  PASS  node online
+  PASS  ping/pong (50 ms)
+  PASS  arm command -> state armed
+    waiting out the 10 s exit delay ...
+  PASS  motion event published
+  PASS  one detection alone does not trigger
+  PASS  door open is published
+  PASS  second detection triggers the alarm
+  PASS  buzzer on
+  PASS  hub sends intruder alert
+  PASS  alert record has push_ms
+  PASS  silence turns buzzer off
+  PASS  disarm
+  PASS  gas over threshold (3 samples) -> state/gas 1
+  PASS  hub sends gas alert
+  PASS  gas clears -> state/gas 0
+
+[lighting]
+  PASS  node online
+  PASS  ping/pong (50 ms)
+  PASS  bright room: light off
+  PASS  lux change >10% published early
+  PASS  dark but no motion: stays off
+  PASS  dark + motion: light on
+  PASS  bright again: light off
+  PASS  power command switches to manual
+  PASS  manual power on
+  PASS  brightness 40
+  PASS  color #FF8800
+
+[solar]
+  PASS  node online
+  PASS  ping/pong (50 ms)
+  PASS  tracks sun to pan ~150
+  PASS  tracks sun to tilt ~70
+  PASS  holds still inside the dead band
+  PASS  stops at travel limit (170)
+  PASS  power telemetry (tracked vs fixed)
+  PASS  low light -> event/low_light 1 (10 s)
+  PASS  park -> pan 90
+  PASS  manual pan 30
+  PASS  manual angle switches mode to manual
+
+50/50 checks passed  (details: /home/capstone/results/power_cut_2026-12-30/system_check_after_cut.csv)

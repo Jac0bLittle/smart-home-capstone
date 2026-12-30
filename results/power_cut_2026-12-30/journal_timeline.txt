@@ -1,0 +1,22 @@
+2026-12-30T01:04:09.159207-05:00 smarthome kernel: Booting Linux on physical CPU 0x0000000000 [0x414fd0b1]
+2026-12-30T01:04:09.162195-05:00 smarthome kernel: rpi-rtc soc@107c000000:rpi_rtc: setting system clock to 2026-12-30T06:04:06 UTC (1798610646)
+2026-12-30T01:04:11.086750-05:00 smarthome systemd[1]: Started nodered.service - Node-RED graphical event wiring tool.
+2026-12-30T01:04:12.769719-05:00 smarthome systemd[1]: Starting NetworkManager-wait-online.service - Network Manager Wait Online...
+2026-12-30T01:04:15.839133-05:00 smarthome NetworkManager[705]: <info>  [1798610655.8391] dhcp4 (eth0): activation: beginning transaction (timeout in 45 seconds)
+2026-12-30T01:05:01.095199-05:00 smarthome NetworkManager[705]: <info>  [1798610701.0951] dhcp4 (eth0): canceled DHCP transaction
+2026-12-30T01:05:01.095208-05:00 smarthome NetworkManager[705]: <info>  [1798610701.0952] dhcp4 (eth0): activation: beginning transaction (timeout in 45 seconds)
+2026-12-30T01:05:01.095217-05:00 smarthome NetworkManager[705]: <info>  [1798610701.0952] dhcp4 (eth0): state changed no lease
+2026-12-30T01:05:01.097131-05:00 smarthome NetworkManager[705]: <info>  [1798610701.0971] dhcp4 (eth0): activation: beginning transaction (timeout in 45 seconds)
+2026-12-30T01:05:12.801653-05:00 smarthome systemd[1]: NetworkManager-wait-online.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-30T01:05:12.801807-05:00 smarthome systemd[1]: NetworkManager-wait-online.service: Failed with result 'exit-code'.
+2026-12-30T01:05:12.802040-05:00 smarthome systemd[1]: Failed to start NetworkManager-wait-online.service - Network Manager Wait Online.
+2026-12-30T01:05:12.894337-05:00 smarthome systemd[1]: Started mosquitto.service - Mosquitto MQTT Broker.
+2026-12-30T01:05:12.897333-05:00 smarthome systemd[1]: Started smarthome-alerter.service - Smart Home alert service (ntfy + email).
+2026-12-30T01:05:12.899436-05:00 smarthome systemd[1]: Started smarthome-logger.service - Smart Home MQTT logger (SQLite, 30-day history).
+2026-12-30T01:05:12.904925-05:00 smarthome systemd[1]: Started smarthome-solar-sim.service - Smart Home simulated solar tracker node (native build; stands in until the real solar ESP32 is built).
+2026-12-30T01:05:12.923669-05:00 smarthome systemd[1]: Started smarthome-voice.service - Smart Home Computer voice interface.
+2026-12-30T01:05:12.923907-05:00 smarthome systemd[1]: Reached target multi-user.target - Multi-User System.
+2026-12-30T01:05:34.077745-05:00 smarthome NetworkManager[705]: <info>  [1798610734.0777] dhcp4 (eth0): state changed new lease, address=192.168.0.10, acd pending
+2026-12-30T01:05:34.207221-05:00 smarthome NetworkManager[705]: <info>  [1798610734.2072] dhcp4 (eth0): state changed new lease, address=192.168.0.10
+2026-12-30T01:05:34.256968-05:00 smarthome NetworkManager[705]: <info>  [1798610734.2569] device (eth0): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+2026-12-30T01:05:34.257645-05:00 smarthome NetworkManager[705]: <info>  [1798610734.2576] device (eth0): Activation: successful, device activated.

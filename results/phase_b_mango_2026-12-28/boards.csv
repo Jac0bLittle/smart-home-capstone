@@ -1,0 +1,6 @@
+node,mac,ip_on_mango,rssi_dbm,uptime_at_check_s,notes
+climate,8c:94:df:f3:01:18,192.168.0.65,-7,810,same board as Dec 14; on the bench next to the Mango; wall USB power
+alarm,b4:a6:4a:77:60:3c,192.168.0.61,-12,823,same board as Dec 14
+lighting,4c:eb:d6:35:3e:64,192.168.0.48,-4,819,same board as Dec 14
+solar,virtual (Pi),n/a,-55 (fixed in native HAL),n/a,smarthome-solar-sim on the hub
+hub,88:a2:9e:bd:db:4b,192.168.0.10,n/a,n/a,Pi 5 "smarthome" on the Mango LAN port (Ethernet)

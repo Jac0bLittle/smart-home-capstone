@@ -1,0 +1,5 @@
+pinging lighting x200 every 0.5s ...
+received 200/200  loss 0.0%
+RTT ms  min 10.7  median 31.1  p95 281.6  max 1439.9
+one-way estimate (RTT/2): median 15.5 ms
+samples written to fs_concurrent_lighting.csv

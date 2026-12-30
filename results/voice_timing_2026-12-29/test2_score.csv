@@ -1,0 +1,21 @@
+n,phrase,first_try,outcome,notes,latency_ms
+1,turn on the lights,miss,ok on 3rd,2 tries merged with film dialogue -> ignored (no Computer first),78
+2,dim the lights to thirty percent,miss,ok on 2nd,heard extra "degrees" from film -> silent retry,33
+3,brighten the lights to eighty percent,ok,ok,,26
+4,turn the lights red,ok,ok,,18
+5,turn the lights green,miss,ok on 2nd,film word "thirty" before computer -> ignored,29
+6,turn the lights blue,miss,ok on 4th,film words mixed in 3x -> retry/ignored,21
+7,make the lights warm white,ok,ok,,52
+8,turn the lights white,ok,ok,,25
+9,set the brightness to fifty percent,ok,ok,,25
+10,put the lights on auto,ok,ok,,31
+11,turn the lights off,ok,ok,,81
+12,set the temperature to twenty two degrees,ok,ok,,20
+13,what is the temperature,ok,ok,read only,0
+14,turn the climate off,ok,ok,,19
+15,put the climate on auto,ok,ok,,39
+16,park the solar panel,ok,ok,hub sim,2
+17,track the sun,ok,ok,hub sim,1
+18,arm the alarm,ok,ok,,19
+19,disarm the alarm,ok,refused (spoken),heard "dim arm the alarm",
+20,turn on the heater,ok,refused (silent),heard "turn on the computer",
